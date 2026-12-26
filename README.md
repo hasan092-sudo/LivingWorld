@@ -5,9 +5,25 @@
 One real Android app combining Living World + Future World. Not a website.
 
 ## What is inside
-- **Living World home** — crystal-dome world, real-clock day/night, live weather
-  (Open-Meteo) when online, rain, walking friends, logo-free Online/Offline
-  cinematic switch, no opening splash, sticky message composer.
+- **Living World home** — the accepted preview look in the real app:
+  dusk/sunny/rain preview scenes by real clock + live weather (Open-Meteo),
+  large distinct walking people with avatar name chips (example friends
+  labelled), layered rain, logo-free cinematic Online/Offline switch
+  (blocked honestly without internet), honest FPS meter at native refresh
+  with adaptive quality, no opening splash, sticky message composer.
+- **Liquid UI** — Bangla/English intent (type or voice) assembles the
+  screen from safe prebuilt blocks by context (time, battery, mode,
+  routine); undo/back, ordinary menu always one tap away, confirmation
+  before sending/SOS, and when unsure it asks instead of faking
+  understanding. Habits are learned on the phone only.
+- **Life Guardian** — user-set routine (study/sleep/exam/prayer times);
+  during focus, non-urgent notifications are held by snoozing (Android
+  returns the original automatically — never deleted), emergency
+  exceptions and calls/alarms always come through, Bengali summary,
+  morning brief, data/battery forecast from real counters, large-text
+  and Bangla voice options. Notification access is asked once, only
+  when the feature is first used; everything works offline and no
+  Guardian data leaves the phone.
 - **Whole Bangladesh** — 8 divisions, 64 districts, 497 upazilas,
   4,541 unions/wards (BBS data via nuhil/bangladesh-geocode), para/village
   search including Nataipara, Chalopara, Kalitola, plus add-my-area.
@@ -32,6 +48,8 @@ One real Android app combining Living World + Future World. Not a website.
 ## Honest limits
 - Multi-phone BLE mesh field test still needed.
 - Silent Bangla / BdSL / Bazaar weight are model estimates, not proven AI.
+- Guardian holding needs the one-time notification-access grant; without
+  it the app says so plainly and holding stays off.
 - Premium/working verdict belongs to Shahriar's iQOO Neo10.
 
 ## Build
