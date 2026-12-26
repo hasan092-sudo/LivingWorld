@@ -785,14 +785,17 @@ public class MainActivity extends Activity {
     void placesScreen(){
         header("Places — whole Bangladesh",
             "8 divisions · 64 districts · "+places.upazilaCount()+" upazilas · "
-            +places.unionCount()+" unions/wards · para search (partial, add yours).");
+            +places.unionCount()+" unions/wards · "
+            +String.format("%,d",places.villageCount())+" BBS villages · "
+            +String.format("%,d",places.areaCount())+" areas/paras "
+            +"(GeoNames + OpenStreetMap). Para level still partial — add yours.");
         LinearLayout sc=card("Search any place",null);
-        EditText q=input(sc,"Type: Nataipara, Chalopara, Kalitola, Mirpur, Gangni…");
+        EditText q=input(sc,"Search English or Bangla: Nataipara, নাতাইপাড়া, Mirpur, মিরপুর…");
         LinearLayout results=new LinearLayout(this); results.setOrientation(LinearLayout.VERTICAL);
         sc.addView(results);
         btn(sc,"Search",v->{
             results.removeAllViews();
-            List<String> hits=places.search(q.getText().toString(),30);
+            List<String> hits=places.search(q.getText().toString(),40);
             if(hits.isEmpty()) results.addView(tv("Not found — add it below as your area.",13,GOLD,false));
             for(String hit:hits){
                 TextView t=tv("📍 "+hit,14,TXT,false); t.setPadding(dp(8),dp(10),dp(8),dp(10));
@@ -812,10 +815,8 @@ public class MainActivity extends Activity {
         LinearLayout dcur=new LinearLayout(this); dc.addView(dcur);
         for(int i=0;i<places.districts.size();i++){ final Places.District d=places.districts.get(i);
             if(i%3==0&&i>0){ dcur=new LinearLayout(this); dc.addView(dcur); }
-            chip(dcur,d.name,v->{ homeDistrict=d.name; store.kvSet("district",d.name);
-                List<String> ps=places.paras.get(d.name);
-                if(ps!=null&&!ps.isEmpty()){ homePara=ps.get(0); store.kvSet("para",homePara); }
-                fetchWeather(); toast("Home district: "+d.name); show(7); });
+            int[] cnt=places.districtCounts.get(d.name);
+            chip(dcur,d.name+" ("+(cnt==null?0:cnt[0]+cnt[1])+")",v->browseDistrict(d.name));
         }
         LinearLayout ac=card("Add my area","Your para/village missing? Add it — saved on your phone, shared by packet.");
         EditText area=input(ac,"Your para / village name");
@@ -829,11 +830,51 @@ public class MainActivity extends Activity {
             "Home para → nearby friends → faster courier toward destination para → "
             + "para-first SOS/report alerts → district board. Exact home never shown.");
     }
+    void browseDistrict(String district){
+        body.removeAllViews();
+        int[] cnt=places.districtCounts.get(district);
+        header(district,"Browse hierarchy — "
+            +(cnt==null?0:cnt[0])+" villages · "+(cnt==null?0:cnt[1])+" areas/paras. Tap a place to set home.");
+        LinearLayout bc=card("Upazilas in "+district,null);
+        LinearLayout cur=new LinearLayout(this); bc.addView(cur);
+        int i=0;
+        for(Map.Entry<String,Integer> e:places.upazilaCounts(district).entrySet()){
+            final String up=e.getKey();
+            if(i%2==0&&i>0){ cur=new LinearLayout(this); bc.addView(cur); }
+            chip(cur,up+" ("+e.getValue()+")",v->browseUpazila(district,up));
+            i++;
+        }
+        LinearLayout lc=card("Villages & areas (first 60 — search for any)",null);
+        for(String hit:places.browse(district,null,60)){
+            TextView t=tv("📍 "+hit,13,TXT,false); t.setPadding(dp(8),dp(8),dp(8),dp(8));
+            t.setOnClickListener(x->setHomeFromHit(hit)); lc.addView(t);
+        }
+        LinearLayout nav2=card(null,null);
+        chip(nav2,"← All districts",v->show(7));
+        chip(nav2,"Set "+district+" as home district",v->{
+            homeDistrict=district; store.kvSet("district",district);
+            fetchWeather(); toast("Home district: "+district); show(7); });
+        ((ScrollView)root.getChildAt(0)).scrollTo(0,0);
+    }
+    void browseUpazila(String district,String upazila){
+        body.removeAllViews();
+        header(upazila+", "+district,"Villages & areas — tap to set home para.");
+        LinearLayout lc=card("Places (first 80 — search for any)",null);
+        for(String hit:places.browse(district,upazila,80)){
+            TextView t=tv("📍 "+hit,13,TXT,false); t.setPadding(dp(8),dp(8),dp(8),dp(8));
+            t.setOnClickListener(x->setHomeFromHit(hit)); lc.addView(t);
+        }
+        LinearLayout nav2=card(null,null);
+        chip(nav2,"← "+district,v->browseDistrict(district));
+        ((ScrollView)root.getChildAt(0)).scrollTo(0,0);
+    }
     void setHomeFromHit(String hit){
         String[] parts=hit.split(" › ");
         for(Places.District d:places.districts)
             for(String part:parts) if(part.equals(d.name)){ homeDistrict=d.name; store.kvSet("district",d.name); }
-        String last=parts[parts.length-1].replace(" (para)","");
+        String last=parts[parts.length-1];
+        int cut=last.indexOf(" ("); if(cut>0) last=last.substring(0,cut);
+        last=last.trim();
         homePara=last; store.kvSet("para",last); fetchWeather();
         toast("Home: "+homePara+", "+homeDistrict); show(0);
     }

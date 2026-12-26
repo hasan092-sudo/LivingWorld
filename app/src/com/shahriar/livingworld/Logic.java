@@ -3,8 +3,13 @@ import java.security.MessageDigest;
 import java.util.*;
 
 public class Logic {
-    public static final String VERSION = "1.1.0";
+    public static final String VERSION = "1.1.1";
     public static final String[] CHANGELOG = {
+        "v1.1.1 — Maximum areas: 102,439 BBS villages/mauzas with Bangla names "
+        + "and 26,647 areas/paras/localities (GeoNames + OpenStreetMap) across all "
+        + "64 districts, deduplicated, no invented names. Browse division → district "
+        + "→ upazila → village with counts at every level; search partial English or "
+        + "Bangla with full locality path. Para level still partial — add-my-area stays.",
         "v1.1.0 — Accepted Living World look in the real app: preview dusk/sunny/rain "
         + "scenes by real time and weather, large distinct walking people with avatar "
         + "name chips, premium glass everywhere, cinematic logo-free Online/Offline "

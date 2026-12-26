@@ -24,10 +24,18 @@ One real Android app combining Living World + Future World. Not a website.
   and Bangla voice options. Notification access is asked once, only
   when the feature is first used; everything works offline and no
   Guardian data leaves the phone.
-- **Whole Bangladesh** — 8 divisions, 64 districts, 497 upazilas,
-  4,541 unions/wards (BBS data via nuhil/bangladesh-geocode), para/village
-  search including Nataipara, Chalopara, Kalitola, plus add-my-area.
-  Para coverage is partial and labelled; upazila level is complete.
+- **Whole Bangladesh, maximum areas** — 8 divisions, 64 districts,
+  497 upazilas, 4,541 unions/wards (BBS via nuhil/bangladesh-geocode),
+  **102,439 BBS villages/mauzas** with Bangla names (BBS list via
+  github.com/IamLazy007/bdvillages) and **26,647 areas/paras/localities**
+  from GeoNames (CC BY 4.0) + OpenStreetMap place nodes
+  (© OpenStreetMap contributors, ODbL), deduplicated, assigned to
+  division/district/upazila, no invented names. Every district has
+  villages (Bogura 2,975 villages + 514 areas; Dhaka 3,178 + 1,136;
+  Cumilla 3,844 + 772). Browse hierarchy with counts at every level;
+  search partial English or Bangla with full locality path;
+  add-my-area for anything still missing. Para level is still partial
+  (not every para exists in open data) and labelled as such.
 - **No central database** — signed packets stored in SQLite on the phone,
   Bluetooth LE mesh gossip, free public relay (ntfy) via internet phones,
   auto-route (no manual network choice), queued/carrying/delivered,

@@ -7,7 +7,7 @@ export PATH=$JAVA_HOME/bin:$PATH
 SDK=$HOME/workspace/toolchain/android-sdk
 BT=$SDK/build-tools/35.0.0
 AJAR=$SDK/platforms/android-34/android.jar
-VER=1.1.0; CODE=2
+VER=1.1.1; CODE=3
 OUT=../LivingWorld-v$VER.apk
 MAIN_VER=$(sed -n 's/.*public static final String VERSION = "\([0-9.]*\)".*/\1/p' \
   src/com/shahriar/livingworld/Logic.java | head -1)
