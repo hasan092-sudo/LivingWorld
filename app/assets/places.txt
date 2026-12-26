@@ -1,0 +1,5102 @@
+D|Khulna|Bagerhat|22.651568|89.785938
+D|Chattogram|Bandarban|22.1953275|92.2183773
+D|Barishal|Barguna|22.159182|90.125581
+D|Barishal|Barishal|22.7004179|90.3731568
+D|Barishal|Bhola|22.685923|90.648179
+D|Rajshahi|Bogura|24.8465228|89.377755
+D|Chattogram|Brahmanbaria|23.9570904|91.1119286
+D|Chattogram|Chandpur|23.2332585|90.6712912
+D|Rajshahi|Chapainababganj|24.5965034|88.2775122
+D|Chattogram|Chattogram|22.335109|91.834073
+D|Khulna|Chuadanga|23.6401961|88.841841
+D|Chattogram|Cox's Bazar|21.44315751|91.97381741
+D|Chattogram|Cumilla|23.4682747|91.1788135
+D|Dhaka|Dhaka|23.7115253|90.4111451
+D|Rangpur|Dinajpur|25.6217061|88.6354504
+D|Dhaka|Faridpur|23.6070822|89.8429406
+D|Chattogram|Feni|23.023231|91.3840844
+D|Rangpur|Gaibandha|25.328751|89.528088
+D|Dhaka|Gazipur|24.0022858|90.4264283
+D|Dhaka|Gopalganj|23.0050857|89.8266059
+D|Sylhet|Habiganj|24.374945|91.41553
+D|Mymensingh|Jamalpur|24.937533|89.937775
+D|Khulna|Jashore|23.16643|89.2081126
+D|Barishal|Jhalokati|22.6422689|90.2003932
+D|Khulna|Jhenaidah|23.5448176|89.1539213
+D|Rajshahi|Joypurhat|25.09636876|89.04004280
+D|Chattogram|Khagrachhari|23.119285|91.984663
+D|Khulna|Khulna|22.815774|89.568679
+D|Dhaka|Kishoreganj|24.444937|90.776575
+D|Rangpur|Kurigram|25.805445|89.636174
+D|Khulna|Kushtia|23.901258|89.120482
+D|Chattogram|Lakshmipur|22.942477|90.841184
+D|Rangpur|Lalmonirhat|25.9165451|89.4532409
+D|Dhaka|Madaripur|23.164102|90.1896805
+D|Khulna|Magura|23.487337|89.419956
+D|Dhaka|Manikganj|23.8602262|90.0018293
+D|Khulna|Meherpur|23.762213|88.631821
+D|Sylhet|Moulvibazar|24.482934|91.777417
+D|Dhaka|Munshiganj|23.5435742|90.5354327
+D|Mymensingh|Mymensingh|24.7465670|90.4072093
+D|Rajshahi|Naogaon|24.83256191|88.92485205
+D|Khulna|Narail|23.172534|89.512672
+D|Dhaka|Narayanganj|23.63366|90.496482
+D|Dhaka|Narsingdi|23.932233|90.71541
+D|Rajshahi|Natore|24.420556|89.000282
+D|Mymensingh|Netrakona|24.870955|90.727887
+D|Rangpur|Nilphamari|25.931794|88.856006
+D|Chattogram|Noakhali|22.869563|91.099398
+D|Rajshahi|Pabna|23.998524|89.233645
+D|Rangpur|Panchagarh|26.3411|88.5541606
+D|Barishal|Patuakhali|22.3596316|90.3298712
+D|Barishal|Pirojpur|22.5781398|89.9983909
+D|Dhaka|Rajbari|23.7574305|89.6444665
+D|Rajshahi|Rajshahi|24.37230298|88.56307623
+D|Chattogram|Rangamati|22.65561018|92.17541121
+D|Rangpur|Rangpur|25.7558096|89.244462
+D|Khulna|Satkhira|22.7180905|89.0687033
+D|Dhaka|Shariatpur|23.2060195|90.3477725
+D|Mymensingh|Sherpur|25.0204933|90.0152966
+D|Rajshahi|Sirajganj|24.4533978|89.7006815
+D|Sylhet|Sunamganj|25.0658042|91.3950115
+D|Sylhet|Sylhet|24.8897956|91.8697894
+D|Dhaka|Tangail|24.264145|89.918029
+D|Rangpur|Thakurgaon|26.0336945|88.4616834
+U|Jashore|Abhaynagar
+U|Bogura|Adamdighi
+U|Cumilla|Adarsha Sadar
+U|Lalmonirhat|Aditmari
+U|Barishal|Agailjhara
+U|Habiganj|Ajmiriganj
+U|Brahmanbaria|Akhaura
+U|Joypurhat|Akkelpur
+U|Chuadanga|Alamdanga
+U|Faridpur|Alfadanga
+U|Bandarban|Alikadam
+U|Barguna|Amtali
+U|Chattogram|Anwara
+U|Narayanganj|Araihazar
+U|Satkhira|Ashashuni
+U|Brahmanbaria|Ashuganj
+U|Pabna|Atgharia
+U|Panchagarh|Atowari
+U|Netrakona|Atpara
+U|Naogaon|Atrai
+U|Kishoreganj|Austagram
+U|Barishal|Babuganj
+U|Naogaon|Badalgachhi
+U|Rangpur|Badarganj
+U|Natore|Bagatipara
+U|Bagerhat|Bagerhat Sadar
+U|Rajshahi|Bagha
+U|Rangamati|Baghaichhari
+U|Jashore|Bagharpara
+U|Rajshahi|Bagmara
+U|Habiganj|Bahubal
+U|Kishoreganj|Bajitpur
+U|Barishal|Bakerganj
+U|Jamalpur|Bakshiganj
+U|Sylhet|Balaganj
+U|Thakurgaon|Baliadangi
+U|Rajbari|Baliakandi
+U|Barguna|Bamna
+U|Barishal|Banaripara
+U|Brahmanbaria|Banchharampur
+U|Narayanganj|Bandar
+U|Bandarban|Bandarban Sadar
+U|Habiganj|Baniachong
+U|Chattogram|Banshkhali
+U|Natore|Baraigram
+U|Moulvibazar|Baralekha
+U|Barguna|Barguna Sadar
+U|Netrakona|Barhatta
+U|Barishal|Barishal Sadar (Kotwali)
+U|Rangamati|Barkal
+U|Cumilla|Barura
+U|Tangail|Basail
+U|Khulna|Batiaghata
+U|Patuakhali|Bauphal
+U|Sylhet|Beanibazar
+U|Noakhali|Begumganj
+U|Narsingdi|Belabo
+U|Rangamati|Belaichhari
+U|Sirajganj|Belkuchi
+U|Pabna|Bera
+U|Barguna|Betagi
+U|Kishoreganj|Bhairab
+U|Mymensingh|Bhaluka
+U|Pirojpur|Bhandaria
+U|Faridpur|Bhanga
+U|Pabna|Bhangura
+U|Shariatpur|Bhedarganj
+U|Kushtia|Bheramara
+U|Bhola|Bhola Sadar
+U|Chapainababganj|Bholahat
+U|Tangail|Bhuanpur
+U|Thakurgaon|Bhulli
+U|Kurigram|Bhurungamari
+U|Brahmanbaria|Bijoynagar
+U|Dinajpur|Birampur
+U|Dinajpur|Birganj
+U|Dinajpur|Birol
+U|Sunamganj|Bishwambharpur
+U|Sylhet|Bishwanath
+U|Chattogram|Boalkhali
+U|Faridpur|Boalmari
+U|Dinajpur|Bochaganj
+U|Panchagarh|Boda
+U|Bogura|Bogura Sadar
+U|Bhola|Borhanuddin
+U|Brahmanbaria|Brahmanbaria Sadar
+U|Cumilla|Brahmanpara
+U|Cumilla|Burichang
+U|Cox's Bazar|Chakaria
+U|Chattogram|Chandanaish
+U|Cumilla|Chandina
+U|Chandpur|Chandpur Sadar
+U|Chapainababganj|Chapainawabganj Sadar
+U|Faridpur|Char Bhadrasan
+U|Bhola|Charfasson
+U|Rajshahi|Charghat
+U|Noakhali|Chatkhil
+U|Pabna|Chatmohar
+U|Cumilla|Chauddagram
+U|Jashore|Chaugachha
+U|Feni|Chhagalnaiya
+U|Sunamganj|Chhatak
+U|Kurigram|Chilmari
+U|Dinajpur|Chirirbandar
+U|Bagerhat|Chitalmari
+U|Sirajganj|Chouhali
+U|Chuadanga|Chuadanga Sadar
+U|Habiganj|Chunarughat
+U|Noakhali|Companiganj
+U|Sylhet|Companiganj
+U|Cox's Bazar|Coxs Bazar Sadar
+U|Khulna|Dacope
+U|Feni|Daganbhuiyan
+U|Sylhet|Dakkhin Surma
+U|Shariatpur|Damudya
+U|Chuadanga|Damurhuda
+U|Madaripur|Dasar
+U|Patuakhali|Dashmina
+U|Cumilla|Daudkandi
+U|Bhola|Daulatkhan
+U|Kushtia|Daulatpur
+U|Manikganj|Daulatpur
+U|Satkhira|Debhata
+U|Cumilla|Debidwar
+U|Panchagarh|Debiganj
+U|Tangail|Delduar
+U|Sunamganj|Derai
+U|Jamalpur|Dewanganj
+U|Naogaon|Dhamoirhat
+U|Dhaka|Dhamrai
+U|Tangail|Dhanbari
+U|Sunamganj|Dharmapasha
+U|Mymensingh|Dhobaura
+U|Bogura|Dhunat
+U|Khulna|Dighalia
+U|Khagrachhari|Dighinala
+U|Nilphamari|Dimla
+U|Dinajpur|Dinajpur Sadar
+U|Dhaka|Dohar
+U|Nilphamari|Domar
+U|Sunamganj|Dowarabazar
+U|Patuakhali|Dumki
+U|Khulna|Dumuria
+U|Bogura|Dupchachia
+U|Rajshahi|Durgapur
+U|Netrakona|Durgapur
+U|Cox's Bazar|Eidgaon
+U|Bagerhat|Fakirhat
+U|Chandpur|Faridganj
+U|Pabna|Faridpur
+U|Faridpur|Faridpur Sadar
+U|Chattogram|Fatikchhari
+U|Sylhet|Fenchuganj
+U|Feni|Feni Sadar
+U|Dinajpur|Fulbari
+U|Mymensingh|Fulbaria
+U|Gaibandha|Fulchhari
+U|Feni|Fulgazi
+U|Mymensingh|Fulpur
+U|Bogura|Gabtali
+U|Mymensingh|Gafargaon
+U|Gaibandha|Gaibandha Sadar
+U|Patuakhali|Galachipa
+U|Rangpur|Gangachara
+U|Meherpur|Gangni
+U|Barishal|Gaurnadi
+U|Munshiganj|Gazaria
+U|Gazipur|Gazipur Sadar
+U|Tangail|Ghatail
+U|Manikganj|Ghior
+U|Dinajpur|Ghoraghat
+U|Rajbari|Goalanda
+U|Gaibandha|Gobindaganj
+U|Rajshahi|Godagari
+U|Sylhet|Golapganj
+U|Chapainababganj|Gomastapur
+U|Gopalganj|Gopalganj Sadar
+U|Tangail|Gopalpur
+U|Shariatpur|Gosairhat
+U|Mymensingh|Gouripur
+U|Sylhet|Gowainghat
+U|Khagrachhari|Guimara
+U|Natore|Gurudaspur
+U|Habiganj|Habiganj Sadar
+U|Chandpur|Haimchar
+U|Chandpur|Hajiganj
+U|Dinajpur|Hakimpur
+U|Mymensingh|Haluaghat
+U|Jhenaidah|Harinakundu
+U|Thakurgaon|Haripur
+U|Manikganj|Harirampur
+U|Chattogram|Hathazari
+U|Lalmonirhat|Hatibandha
+U|Noakhali|Hatiya
+U|Barishal|Hijla
+U|Cumilla|Homna
+U|Kishoreganj|Hossainpur
+U|Pirojpur|Indurkani
+U|Pabna|Ishwardi
+U|Mymensingh|Ishwarganj
+U|Jamalpur|Islampur
+U|Kishoreganj|Itna
+U|Sunamganj|Jagannathpur
+U|Sylhet|Jaintapur
+U|Nilphamari|Jaldhaka
+U|Sunamganj|Jamalganj
+U|Jamalpur|Jamalpur Sadar
+U|Jashore|Jashore Sadar
+U|Jhalokati|Jhalokathi Sadar
+U|Jhenaidah|Jhenaidah Sadar
+U|Sherpur|Jhenaigati
+U|Jashore|Jhikargachha
+U|Chuadanga|Jibannagar
+U|Joypurhat|Joypurhat Sadar
+U|Rangamati|Jurachhari
+U|Moulvibazar|Juri
+U|Noakhali|Kabirhat
+U|Chandpur|Kachua
+U|Bagerhat|Kachua
+U|Bogura|Kahaloo
+U|Dinajpur|Kaharole
+U|Joypurhat|Kalai
+U|Patuakhali|Kalapara
+U|Satkhira|Kalaroa
+U|Narail|Kalia
+U|Gazipur|Kaliakair
+U|Satkhira|Kaliganj
+U|Jhenaidah|Kaliganj
+U|Gazipur|Kaliganj
+U|Lalmonirhat|Kaliganj
+U|Tangail|Kalihati
+U|Madaripur|Kalkini
+U|Netrakona|Kalmakanda
+U|Rajbari|Kalukhali
+U|Moulvibazar|Kamalganj
+U|Lakshmipur|Kamalnagar
+U|Sirajganj|Kamarkhanda
+U|Sylhet|Kanaighat
+U|Jhalokati|Kanthalia
+U|Gazipur|Kapasia
+U|Rangamati|Kaptai
+U|Kishoreganj|Karimganj
+U|Chattogram|Karnaphuli
+U|Brahmanbaria|Kasba
+U|Gopalganj|Kashiani
+U|Kishoreganj|Katiadi
+U|Rangpur|Kaunia
+U|Rangamati|Kawkhali
+U|Pirojpur|Kawkhali
+U|Sirajganj|Kazipur
+U|Netrakona|Kendua
+U|Dhaka|Keraniganj
+U|Jashore|Keshabpur
+U|Khagrachhari|Khagrachhari Sadar
+U|Netrakona|Khaliajuri
+U|Dinajpur|Khansama
+U|Joypurhat|Khetlal
+U|Kushtia|Khoksa
+U|Nilphamari|Kishoreganj
+U|Kishoreganj|Kishoreganj Sadar
+U|Gopalganj|Kotalipara
+U|Jhenaidah|Kotchandpur
+U|Khulna|Koyra
+U|Moulvibazar|Kulaura
+U|Kishoreganj|Kuliarchar
+U|Kushtia|Kumarkhali
+U|Kurigram|Kurigram Sadar
+U|Kushtia|Kushtia Sadar
+U|Cox's Bazar|Kutubdia
+U|Habiganj|Lakhai
+U|Khagrachhari|Lakkhichhari
+U|Cumilla|Laksam
+U|Lakshmipur|Lakshmipur Sadar
+U|Cumilla|Lalmai
+U|Bhola|Lalmohan
+U|Lalmonirhat|Lalmonirhat Sadar
+U|Natore|Lalpur
+U|Bandarban|Lama
+U|Rangamati|Langadu
+U|Chattogram|Lohagara
+U|Narail|Lohagara
+U|Munshiganj|Louhajang
+U|Netrakona|Madan
+U|Jamalpur|Madarganj
+U|Madaripur|Madaripur Sadar
+U|Habiganj|Madhabpur
+U|Faridpur|Madhukhali
+U|Tangail|Madhupur
+U|Sunamganj|Madhyanagar
+U|Magura|Magura Sadar
+U|Naogaon|Mahadebpur
+U|Khagrachhari|Mahalchhari
+U|Cox's Bazar|Maheshkhali
+U|Jhenaidah|Maheshpur
+U|Naogaon|Manda
+U|Khagrachhari|Manikchhari
+U|Manikganj|Manikganj Sadar
+U|Jashore|Manirampur
+U|Narsingdi|Manohardi
+U|Cumilla|Manoharganj
+U|Pirojpur|Mathbaria
+U|Khagrachhari|Matiranga
+U|Chandpur|Matlab Dakkhin
+U|Chandpur|Matlab Uttar
+U|Cumilla|Meghna
+U|Barishal|Mehendiganj
+U|Meherpur|Meherpur Sadar
+U|Jamalpur|Melandaha
+U|Kushtia|Mirpur
+U|Chattogram|Mirsarai
+U|Patuakhali|Mirzaganj
+U|Tangail|Mirzapur
+U|Kishoreganj|Mithamain
+U|Rangpur|Mithapukur
+U|Magura|Mohammadpur
+U|Netrakona|Mohanganj
+U|Rajshahi|Mohanpur
+U|Bagerhat|Mollahat
+U|Bagerhat|Mongla
+U|Bhola|Monpura
+U|Bagerhat|Morelganj
+U|Moulvibazar|Moulvibazar Sadar
+U|Meherpur|Mujibnagar
+U|Gopalganj|Muksudpur
+U|Mymensingh|Muktagachha
+U|Barishal|Muladi
+U|Munshiganj|Munshiganj Sadar
+U|Cumilla|Muradnagar
+U|Mymensingh|Mymensingh Sadar
+U|Dinajpur|Nababganj
+U|Habiganj|Nabiganj
+U|Brahmanbaria|Nabinagar
+U|Chapainababganj|Nachole
+U|Faridpur|Nagarkanda
+U|Tangail|Nagarpur
+U|Kurigram|Nageshwari
+U|Bandarban|Naikkhongchhari
+U|Sherpur|Nakla
+U|Jhalokati|Nalchhity
+U|Natore|Naldanga
+U|Sherpur|Nalitabari
+U|Mymensingh|Nandail
+U|Bogura|Nandigram
+U|Cumilla|Nangalkot
+U|Rangamati|Naniarchar
+U|Naogaon|Naogaon Sadar
+U|Narail|Narail Sadar
+U|Narayanganj|Narayanganj Sadar
+U|Shariatpur|Naria
+U|Narsingdi|Narsingdi Sadar
+U|Brahmanbaria|Nasirnagar
+U|Natore|Natore Sadar
+U|Dhaka|Nawabganj
+U|Pirojpur|Nazirpur
+U|Pirojpur|Nesarabad (Swarupkathi)
+U|Netrakona|Netrakona Sadar
+U|Naogaon|Niamatpur
+U|Kishoreganj|Nikli
+U|Nilphamari|Nilphamari Sadar
+U|Noakhali|Noakhali Sadar
+U|Sylhet|Osmaninagar
+U|Rajshahi|Paba
+U|Pabna|Pabna Sadar
+U|Khulna|Paikgachha
+U|Kishoreganj|Pakundia
+U|Narsingdi|Palash
+U|Gaibandha|Palashbari
+U|Panchagarh|Panchagarh Sadar
+U|Joypurhat|Panchbibi
+U|Khagrachhari|Panchhari
+U|Rajbari|Pangsha
+U|Feni|Parashuram
+U|Dinajpur|Parbatipur
+U|Lalmonirhat|Patgram
+U|Barguna|Patharghata
+U|Chattogram|Patiya
+U|Naogaon|Patnitala
+U|Patuakhali|Patuakhali Sadar
+U|Cox's Bazar|Pekua
+U|Kurigram|Phulbari
+U|Khulna|Phultala
+U|Rangpur|Pirgachha
+U|Thakurgaon|Pirganj
+U|Rangpur|Pirganj
+U|Pirojpur|Pirojpur Sadar
+U|Naogaon|Porsha
+U|Netrakona|Purbadhala
+U|Rajshahi|Puthia
+U|Lakshmipur|Raipur
+U|Narsingdi|Raipura
+U|Jhalokati|Rajapur
+U|Kurigram|Rajarhat
+U|Rangamati|Rajasthali
+U|Rajbari|Rajbari Sadar
+U|Kurigram|Rajibpur
+U|Moulvibazar|Rajnagar
+U|Madaripur|Rajoir
+U|Lakshmipur|Ramganj
+U|Khagrachhari|Ramgarh
+U|Lakshmipur|Ramgati
+U|Bagerhat|Rampal
+U|Cox's Bazar|Ramu
+U|Patuakhali|Rangabali
+U|Rangamati|Rangamati Sadar
+U|Rangpur|Rangpur Sadar
+U|Chattogram|Rangunia
+U|Naogaon|Raninagar
+U|Thakurgaon|Ranishankail
+U|Chattogram|Raozan
+U|Sirajganj|Rayganj
+U|Kurigram|Roumari
+U|Bandarban|Rowangchhari
+U|Thakurgaon|Ruhia
+U|Bandarban|Ruma
+U|Narayanganj|Rupganj
+U|Khulna|Rupsa
+U|Cumilla|Sadar Dakkhin
+U|Faridpur|Sadarpur
+U|Gaibandha|Sadullapur
+U|Gaibandha|Saghata
+U|Nilphamari|Saidpur
+U|Tangail|Sakhipur
+U|Faridpur|Saltha
+U|Chattogram|Sandwip
+U|Pabna|Santhia
+U|Naogaon|Sapahar
+U|Brahmanbaria|Sarail
+U|Bogura|Sariakandi
+U|Jamalpur|Sarishabari
+U|Chattogram|Satkania
+U|Satkhira|Satkhira Sadar
+U|Manikganj|Saturia
+U|Dhaka|Savar
+U|Noakhali|Senbag
+U|Sirajganj|Shahjadpur
+U|Chandpur|Shahrasti
+U|Jhenaidah|Shailkupa
+U|Bogura|Shajahanpur
+U|Magura|Shalikha
+U|Sunamganj|Shalla
+U|Sunamganj|Shantiganj
+U|Bagerhat|Sharankhola
+U|Shariatpur|Shariatpur Sadar
+U|Jashore|Sharsha
+U|Habiganj|Shayestaganj
+U|Bogura|Sherpur
+U|Sherpur|Sherpur Sadar
+U|Manikganj|Shibalay
+U|Madaripur|Shibchar
+U|Bogura|Shibganj
+U|Chapainababganj|Shibganj
+U|Narsingdi|Shibpur
+U|Satkhira|Shyamnagar
+U|Manikganj|Singair
+U|Natore|Singra
+U|Munshiganj|Sirajdikhan
+U|Sirajganj|Sirajganj Sadar
+U|Chattogram|Sitakunda
+U|Feni|Sonagazi
+U|Noakhali|Sonaimuri
+U|Narayanganj|Sonargaon
+U|Bogura|Sonatala
+U|Sherpur|Sreebardi
+U|Moulvibazar|Sreemangal
+U|Munshiganj|Sreenagar
+U|Magura|Sreepur
+U|Gazipur|Sreepur
+U|Noakhali|Subarnachar
+U|Pabna|Sujanagar
+U|Sunamganj|Sunamganj Sadar
+U|Gaibandha|Sundarganj
+U|Sylhet|Sylhet Sadar
+U|Sunamganj|Tahirpur
+U|Satkhira|Tala
+U|Barguna|Taltali
+U|Tangail|Tangail Sadar
+U|Rajshahi|Tanore
+U|Rangpur|Taraganj
+U|Kishoreganj|Tarail
+U|Mymensingh|Tarakanda
+U|Sirajganj|Tarash
+U|Bhola|Tazumuddin
+U|Cox's Bazar|Teknaf
+U|Panchagarh|Tentulia
+U|Khulna|Terokhada
+U|Thakurgaon|Thakurgaon Sadar
+U|Bandarban|Thanchi
+U|Cumilla|Titas
+U|Munshiganj|Tongibari
+U|Mymensingh|Trishal
+U|Gopalganj|Tungipara
+U|Barishal|Ujirpur
+U|Cox's Bazar|Ukhia
+U|Kurigram|Ulipur
+U|Sirajganj|Ullapara
+U|Shariatpur|Zajira
+U|Sylhet|Zakiganj
+N|Cumilla|Debidwar|Subil
+N|Cumilla|Debidwar|North Gunaighor
+N|Cumilla|Debidwar|South Gunaighor
+N|Cumilla|Debidwar|Boroshalghor
+N|Cumilla|Debidwar|Rajameher
+N|Cumilla|Debidwar|Yousufpur
+N|Cumilla|Debidwar|Rasulpur
+N|Cumilla|Debidwar|Fatehabad
+N|Cumilla|Debidwar|Elahabad
+N|Cumilla|Debidwar|Jafargonj
+N|Cumilla|Debidwar|Dhampti
+N|Cumilla|Debidwar|Mohanpur
+N|Cumilla|Debidwar|Vani
+N|Cumilla|Debidwar|Barkamta
+N|Cumilla|Debidwar|Sultanpur
+N|Cumilla|Barura|Aganagar
+N|Cumilla|Barura|Bhabanipur
+N|Cumilla|Barura|North Khoshbas
+N|Cumilla|Barura|South Khoshbas
+N|Cumilla|Barura|Jhalam
+N|Cumilla|Barura|Chitodda
+N|Cumilla|Barura|North Shilmuri
+N|Cumilla|Barura|South Shilmuri
+N|Cumilla|Barura|Galimpur
+N|Cumilla|Barura|Shakpur
+N|Cumilla|Barura|Bhaukshar
+N|Cumilla|Barura|Adda
+N|Cumilla|Barura|Adra
+N|Cumilla|Barura|Payalgacha
+N|Cumilla|Barura|Laxmipur
+N|Cumilla|Brahmanpara|Shidli
+N|Cumilla|Brahmanpara|Chandla
+N|Cumilla|Brahmanpara|Shashidal
+N|Cumilla|Brahmanpara|Dulalpur
+N|Cumilla|Brahmanpara|Brahmanpara Sadar
+N|Cumilla|Brahmanpara|Shahebabad
+N|Cumilla|Brahmanpara|Malapara
+N|Cumilla|Brahmanpara|Madhabpur
+N|Cumilla|Chandina|Shuhilpur
+N|Cumilla|Chandina|Bataghashi
+N|Cumilla|Chandina|Joag
+N|Cumilla|Chandina|Borcarai
+N|Cumilla|Chandina|Madhaiya
+N|Cumilla|Chandina|Dollai Nowabpur
+N|Cumilla|Chandina|Mohichial
+N|Cumilla|Chandina|Gollai
+N|Cumilla|Chandina|Keronkhal
+N|Cumilla|Chandina|Maijkhar
+N|Cumilla|Chandina|Etberpur
+N|Cumilla|Chandina|Barera
+N|Cumilla|Chandina|Borcoit
+N|Cumilla|Chauddagram|Sreepur
+N|Cumilla|Chauddagram|Kashinagar
+N|Cumilla|Chauddagram|Kalikapur
+N|Cumilla|Chauddagram|Shuvapur
+N|Cumilla|Chauddagram|Ghulpasha
+N|Cumilla|Chauddagram|Moonshirhat
+N|Cumilla|Chauddagram|Batisha
+N|Cumilla|Chauddagram|Kankapait
+N|Cumilla|Chauddagram|Cheora
+N|Cumilla|Chauddagram|Jagannatdighi
+N|Cumilla|Chauddagram|Goonabati
+N|Cumilla|Chauddagram|Alkara
+N|Cumilla|Daudkandi|Doulotpur
+N|Cumilla|Daudkandi|Daudkandi
+N|Cumilla|Daudkandi|North Eliotgonj
+N|Cumilla|Daudkandi|South Eliotgonj
+N|Cumilla|Daudkandi|Zinglatoli
+N|Cumilla|Daudkandi|Sundolpur
+N|Cumilla|Daudkandi|Gouripur
+N|Cumilla|Daudkandi|East Mohammadpur
+N|Cumilla|Daudkandi|West Mohammadpur
+N|Cumilla|Daudkandi|Goalmari
+N|Cumilla|Daudkandi|Maruka
+N|Cumilla|Daudkandi|Betessor
+N|Cumilla|Daudkandi|Podua
+N|Cumilla|Daudkandi|West Passgacia
+N|Cumilla|Daudkandi|Baropara
+N|Cumilla|Homna|Mathabanga
+N|Cumilla|Homna|Gagutiea
+N|Cumilla|Homna|Asadpur
+N|Cumilla|Homna|Chanderchor
+N|Cumilla|Homna|Vashania
+N|Cumilla|Homna|Nilokhi
+N|Cumilla|Homna|Garmora
+N|Cumilla|Homna|Joypur
+N|Cumilla|Homna|Dulalpur
+N|Cumilla|Laksam|Bakoi
+N|Cumilla|Laksam|Mudafargonj
+N|Cumilla|Laksam|Kandirpar
+N|Cumilla|Laksam|Gobindapur
+N|Cumilla|Laksam|Uttarda
+N|Cumilla|Laksam|Laksam Purba
+N|Cumilla|Laksam|Azgora
+N|Cumilla|Muradnagar|Sreekil
+N|Cumilla|Muradnagar|Akubpur
+N|Cumilla|Muradnagar|Andicot
+N|Cumilla|Muradnagar|Purbadair (East)
+N|Cumilla|Muradnagar|Purbadair (West)
+N|Cumilla|Muradnagar|Bangara (East)
+N|Cumilla|Muradnagar|Bangara (West)
+N|Cumilla|Muradnagar|Chapitala
+N|Cumilla|Muradnagar|Camalla
+N|Cumilla|Muradnagar|Jatrapur
+N|Cumilla|Muradnagar|Ramachandrapur (North)
+N|Cumilla|Muradnagar|Ramachandrapur (South)
+N|Cumilla|Muradnagar|Muradnagar Sadar
+N|Cumilla|Muradnagar|Nobipur (East)
+N|Cumilla|Muradnagar|Nobipur (West)
+N|Cumilla|Muradnagar|Damgar
+N|Cumilla|Muradnagar|Jahapur
+N|Cumilla|Muradnagar|Salikandi
+N|Cumilla|Muradnagar|Darura
+N|Cumilla|Muradnagar|Paharpur
+N|Cumilla|Muradnagar|Babutipara
+N|Cumilla|Muradnagar|Tanki
+N|Cumilla|Nangalkot|Bangadda
+N|Cumilla|Nangalkot|Paria
+N|Cumilla|Nangalkot|Raykot
+N|Cumilla|Nangalkot|Mokara
+N|Cumilla|Nangalkot|Makrabpur
+N|Cumilla|Nangalkot|Heshakhal
+N|Cumilla|Nangalkot|Adra
+N|Cumilla|Nangalkot|Judda
+N|Cumilla|Nangalkot|Dhalua
+N|Cumilla|Nangalkot|Doulkha
+N|Cumilla|Nangalkot|Boxgonj
+N|Cumilla|Nangalkot|Satbaria
+N|Cumilla|Adarsha Sadar|Kalirbazer
+N|Cumilla|Adarsha Sadar|North Durgapur
+N|Cumilla|Adarsha Sadar|South Durgapur
+N|Cumilla|Adarsha Sadar|Amratoli
+N|Cumilla|Adarsha Sadar|Panchthubi
+N|Cumilla|Adarsha Sadar|Jagannatpur
+N|Cumilla|Meghna|Chandanpur
+N|Cumilla|Meghna|Chalibanga
+N|Cumilla|Meghna|Radanagar
+N|Cumilla|Meghna|Manikarchar
+N|Cumilla|Meghna|Barakanda
+N|Cumilla|Meghna|Govindapur
+N|Cumilla|Meghna|Luterchar
+N|Cumilla|Meghna|Vaorkhola
+N|Cumilla|Manoharganj|Baishgaon
+N|Cumilla|Manoharganj|Shoroshpur
+N|Cumilla|Manoharganj|Hasnabad
+N|Cumilla|Manoharganj|Jholam (North)
+N|Cumilla|Manoharganj|Jholam (South)
+N|Cumilla|Manoharganj|Moishatua
+N|Cumilla|Manoharganj|Lokkhanpur
+N|Cumilla|Manoharganj|Khela
+N|Cumilla|Manoharganj|Uttarhowla
+N|Cumilla|Manoharganj|Natherpetua
+N|Cumilla|Manoharganj|Bipulashar
+N|Cumilla|Sadar Dakkhin|Chuwara
+N|Cumilla|Sadar Dakkhin|Baropara
+N|Cumilla|Sadar Dakkhin|Jorkanoneast
+N|Cumilla|Sadar Dakkhin|Goliara
+N|Cumilla|Sadar Dakkhin|Jorkanonwest
+N|Cumilla|Sadar Dakkhin|Bagmara (North)
+N|Cumilla|Sadar Dakkhin|Bagmara (South)
+N|Cumilla|Sadar Dakkhin|Bhuloin (North)
+N|Cumilla|Sadar Dakkhin|Bhuloin (South)
+N|Cumilla|Sadar Dakkhin|Belgor (North)
+N|Cumilla|Sadar Dakkhin|Belgor (South)
+N|Cumilla|Sadar Dakkhin|Perul (North)
+N|Cumilla|Sadar Dakkhin|Perul (South)
+N|Cumilla|Sadar Dakkhin|Bijoypur
+N|Cumilla|Titas|Satani
+N|Cumilla|Titas|Jagatpur
+N|Cumilla|Titas|Balorampur
+N|Cumilla|Titas|Karikandi
+N|Cumilla|Titas|Kalakandi
+N|Cumilla|Titas|Vitikandi
+N|Cumilla|Titas|Narayandia
+N|Cumilla|Titas|Zearkandi
+N|Cumilla|Titas|Majidpur
+N|Cumilla|Burichang|Moynamoti
+N|Cumilla|Burichang|Varella
+N|Cumilla|Burichang|Mokam
+N|Cumilla|Burichang|Burichang Sadar
+N|Cumilla|Burichang|Bakshimul
+N|Cumilla|Burichang|Pirjatrapur
+N|Cumilla|Burichang|Sholonal
+N|Cumilla|Burichang|Rajapur
+N|Cumilla|Lalmai|Bagmara (North)
+N|Cumilla|Lalmai|Bagmara (South)
+N|Cumilla|Lalmai|Bhuloin (North)
+N|Cumilla|Lalmai|Bhuloin (South)
+N|Cumilla|Lalmai|Belgor (North)
+N|Cumilla|Lalmai|Belgor (South)
+N|Cumilla|Lalmai|Perul (North)
+N|Cumilla|Lalmai|Perul (South)
+N|Feni|Chhagalnaiya|Mohamaya
+N|Feni|Chhagalnaiya|Pathannagar
+N|Feni|Chhagalnaiya|Subhapur
+N|Feni|Chhagalnaiya|Radhanagar
+N|Feni|Chhagalnaiya|Gopal
+N|Feni|Feni Sadar|Sarishadi
+N|Feni|Feni Sadar|Panchgachia
+N|Feni|Feni Sadar|Dhormapur
+N|Feni|Feni Sadar|Kazirbag
+N|Feni|Feni Sadar|Kalidah
+N|Feni|Feni Sadar|Baligaon
+N|Feni|Feni Sadar|Dholia
+N|Feni|Feni Sadar|Lemua
+N|Feni|Feni Sadar|Chonua
+N|Feni|Feni Sadar|Motobi
+N|Feni|Feni Sadar|Fazilpur
+N|Feni|Feni Sadar|Forhadnogor
+N|Feni|Sonagazi|Charmozlishpur
+N|Feni|Sonagazi|Bogadana
+N|Feni|Sonagazi|Motigonj
+N|Feni|Sonagazi|Mongolkandi
+N|Feni|Sonagazi|Chardorbesh
+N|Feni|Sonagazi|Chorchandia
+N|Feni|Sonagazi|Sonagazi
+N|Feni|Sonagazi|Amirabad
+N|Feni|Sonagazi|Nababpur
+N|Feni|Fulgazi|Fulgazi
+N|Feni|Fulgazi|Munshirhat
+N|Feni|Fulgazi|Dorbarpur
+N|Feni|Fulgazi|Anandopur
+N|Feni|Fulgazi|Amzadhat
+N|Feni|Fulgazi|Gmhat
+N|Feni|Parashuram|Mizanagar
+N|Feni|Parashuram|Ctholia
+N|Feni|Parashuram|Boxmahmmud
+N|Feni|Daganbhuiyan|Sindurpur
+N|Feni|Daganbhuiyan|Rajapur
+N|Feni|Daganbhuiyan|Purbachandrapur
+N|Feni|Daganbhuiyan|Ramnagar
+N|Feni|Daganbhuiyan|Yeakubpur
+N|Feni|Daganbhuiyan|Daganbhuiyan
+N|Feni|Daganbhuiyan|Matubhuiyan
+N|Feni|Daganbhuiyan|Jayloskor
+N|Brahmanbaria|Brahmanbaria Sadar|Basudeb
+N|Brahmanbaria|Brahmanbaria Sadar|Machihata
+N|Brahmanbaria|Brahmanbaria Sadar|Sultanpur
+N|Brahmanbaria|Brahmanbaria Sadar|Ramrail
+N|Brahmanbaria|Brahmanbaria Sadar|Sadekpur
+N|Brahmanbaria|Brahmanbaria Sadar|Talsahar
+N|Brahmanbaria|Brahmanbaria Sadar|Natai
+N|Brahmanbaria|Brahmanbaria Sadar|Natai
+N|Brahmanbaria|Brahmanbaria Sadar|Shuhilpur
+N|Brahmanbaria|Brahmanbaria Sadar|Bodhal
+N|Brahmanbaria|Brahmanbaria Sadar|Majlishpur
+N|Brahmanbaria|Kasba|Mulagram
+N|Brahmanbaria|Kasba|Mehari
+N|Brahmanbaria|Kasba|Badair
+N|Brahmanbaria|Kasba|Kharera
+N|Brahmanbaria|Kasba|Benauty
+N|Brahmanbaria|Kasba|Gopinathpur
+N|Brahmanbaria|Kasba|Kasbaw
+N|Brahmanbaria|Kasba|Kuti
+N|Brahmanbaria|Kasba|Kayempur
+N|Brahmanbaria|Kasba|Bayek
+N|Brahmanbaria|Nasirnagar|Chatalpar
+N|Brahmanbaria|Nasirnagar|Bhalakut
+N|Brahmanbaria|Nasirnagar|Kunda
+N|Brahmanbaria|Nasirnagar|Goalnagar
+N|Brahmanbaria|Nasirnagar|Nasirnagar
+N|Brahmanbaria|Nasirnagar|Burishwar
+N|Brahmanbaria|Nasirnagar|Fandauk
+N|Brahmanbaria|Nasirnagar|Goniauk
+N|Brahmanbaria|Nasirnagar|Chapartala
+N|Brahmanbaria|Nasirnagar|Dharnondol
+N|Brahmanbaria|Nasirnagar|Haripur
+N|Brahmanbaria|Nasirnagar|Purbabhag
+N|Brahmanbaria|Nasirnagar|Gokarna
+N|Brahmanbaria|Sarail|Auraol
+N|Brahmanbaria|Sarail|Pakshimuul
+N|Brahmanbaria|Sarail|Chunta
+N|Brahmanbaria|Sarail|Kalikaccha
+N|Brahmanbaria|Sarail|Panishor
+N|Brahmanbaria|Sarail|Sarail
+N|Brahmanbaria|Sarail|Noagoun
+N|Brahmanbaria|Sarail|Shahajadapur
+N|Brahmanbaria|Sarail|Shahbazpur
+N|Brahmanbaria|Ashuganj|Ashuganj
+N|Brahmanbaria|Ashuganj|Charchartala
+N|Brahmanbaria|Ashuganj|Durgapur
+N|Brahmanbaria|Ashuganj|Araishidha
+N|Brahmanbaria|Ashuganj|Talshaharw
+N|Brahmanbaria|Ashuganj|Sarifpur
+N|Brahmanbaria|Ashuganj|Lalpur
+N|Brahmanbaria|Ashuganj|Tarua
+N|Brahmanbaria|Akhaura|Monionda
+N|Brahmanbaria|Akhaura|Dharkhar
+N|Brahmanbaria|Akhaura|Mogra
+N|Brahmanbaria|Akhaura|Akhauran
+N|Brahmanbaria|Akhaura|Akhauras
+N|Brahmanbaria|Nabinagar|Barail
+N|Brahmanbaria|Nabinagar|Birgaon
+N|Brahmanbaria|Nabinagar|Krishnanagar
+N|Brahmanbaria|Nabinagar|Nathghar
+N|Brahmanbaria|Nabinagar|Biddayakut
+N|Brahmanbaria|Nabinagar|Nabinagare
+N|Brahmanbaria|Nabinagar|Nabinagarw
+N|Brahmanbaria|Nabinagar|Bitghar
+N|Brahmanbaria|Nabinagar|Shibpur
+N|Brahmanbaria|Nabinagar|Sreerampur
+N|Brahmanbaria|Nabinagar|Jinudpur
+N|Brahmanbaria|Nabinagar|Laurfatehpur
+N|Brahmanbaria|Nabinagar|Ibrahimpur
+N|Brahmanbaria|Nabinagar|Satmura
+N|Brahmanbaria|Nabinagar|Shamogram
+N|Brahmanbaria|Nabinagar|Rasullabad
+N|Brahmanbaria|Nabinagar|Barikandi
+N|Brahmanbaria|Nabinagar|Salimganj
+N|Brahmanbaria|Nabinagar|Ratanpur
+N|Brahmanbaria|Nabinagar|Kaitala (North)
+N|Brahmanbaria|Nabinagar|Kaitala (South)
+N|Brahmanbaria|Banchharampur|Tazkhali
+N|Brahmanbaria|Banchharampur|Pahariya Kandi
+N|Brahmanbaria|Banchharampur|Dariadulat
+N|Brahmanbaria|Banchharampur|Sonarampur
+N|Brahmanbaria|Banchharampur|Darikandi
+N|Brahmanbaria|Banchharampur|Saifullyakandi
+N|Brahmanbaria|Banchharampur|Bancharampur
+N|Brahmanbaria|Banchharampur|Ayabpur
+N|Brahmanbaria|Banchharampur|Fardabad
+N|Brahmanbaria|Banchharampur|Rupushdi
+N|Brahmanbaria|Banchharampur|Salimabad
+N|Brahmanbaria|Banchharampur|Ujanchar
+N|Brahmanbaria|Banchharampur|Manikpur
+N|Brahmanbaria|Bijoynagar|Bhudanty
+N|Brahmanbaria|Bijoynagar|Chandura
+N|Brahmanbaria|Bijoynagar|Ichapura
+N|Brahmanbaria|Bijoynagar|Champaknagar
+N|Brahmanbaria|Bijoynagar|Harashpur
+N|Brahmanbaria|Bijoynagar|Pattan
+N|Brahmanbaria|Bijoynagar|Singerbil
+N|Brahmanbaria|Bijoynagar|Bishupor
+N|Brahmanbaria|Bijoynagar|Charislampur
+N|Brahmanbaria|Bijoynagar|Paharpur
+N|Rangamati|Rangamati Sadar|Jibtali
+N|Rangamati|Rangamati Sadar|Sapchari
+N|Rangamati|Rangamati Sadar|Kutukchari
+N|Rangamati|Rangamati Sadar|Bandukbhanga
+N|Rangamati|Rangamati Sadar|Balukhali
+N|Rangamati|Rangamati Sadar|Mogban
+N|Rangamati|Kaptai|Raikhali
+N|Rangamati|Kaptai|Kaptai
+N|Rangamati|Kaptai|Wagga
+N|Rangamati|Kaptai|Chandraghona
+N|Rangamati|Kaptai|Chitmorom
+N|Rangamati|Kawkhali|Ghagra
+N|Rangamati|Kawkhali|Fatikchari
+N|Rangamati|Kawkhali|Betbunia
+N|Rangamati|Kawkhali|Kalampati
+N|Rangamati|Baghaichhari|Sajek
+N|Rangamati|Baghaichhari|Amtali
+N|Rangamati|Baghaichhari|Bongoltali
+N|Rangamati|Baghaichhari|Rupokari
+N|Rangamati|Baghaichhari|Marisha
+N|Rangamati|Baghaichhari|Khedarmara
+N|Rangamati|Baghaichhari|Sharoyatali
+N|Rangamati|Baghaichhari|Baghaichari
+N|Rangamati|Barkal|Subalong
+N|Rangamati|Barkal|Barkal
+N|Rangamati|Barkal|Bushanchara
+N|Rangamati|Barkal|Aimachara
+N|Rangamati|Barkal|Borohorina
+N|Rangamati|Langadu|Langad
+N|Rangamati|Langadu|Maeinimukh
+N|Rangamati|Langadu|Vasannadam
+N|Rangamati|Langadu|Bogachattar
+N|Rangamati|Langadu|Gulshakhali
+N|Rangamati|Langadu|Kalapakujja
+N|Rangamati|Langadu|Atarakchara
+N|Rangamati|Rajasthali|Ghilachari
+N|Rangamati|Rajasthali|Gaindya
+N|Rangamati|Rajasthali|Bangalhalia
+N|Rangamati|Belaichhari|Kengrachari
+N|Rangamati|Belaichhari|Belaichari
+N|Rangamati|Belaichhari|Farua
+N|Rangamati|Jurachhari|Juraichari
+N|Rangamati|Jurachhari|Banajogichara
+N|Rangamati|Jurachhari|Moidong
+N|Rangamati|Jurachhari|Dumdumya
+N|Rangamati|Naniarchar|Sabekkhong
+N|Rangamati|Naniarchar|Naniarchar
+N|Rangamati|Naniarchar|Burighat
+N|Rangamati|Naniarchar|Ghilachhari
+N|Noakhali|Noakhali Sadar|Charmatua
+N|Noakhali|Noakhali Sadar|Dadpur
+N|Noakhali|Noakhali Sadar|Noannoi
+N|Noakhali|Noakhali Sadar|Kadirhanif
+N|Noakhali|Noakhali Sadar|Binodpur
+N|Noakhali|Noakhali Sadar|Dharmapur
+N|Noakhali|Noakhali Sadar|Aujbalia
+N|Noakhali|Noakhali Sadar|Kaladara
+N|Noakhali|Noakhali Sadar|Ashwadia
+N|Noakhali|Noakhali Sadar|Newajpur
+N|Noakhali|Noakhali Sadar|East Charmatua
+N|Noakhali|Noakhali Sadar|Andarchar
+N|Noakhali|Noakhali Sadar|Noakhali
+N|Noakhali|Companiganj|Sirajpur
+N|Noakhali|Companiganj|Charparboti
+N|Noakhali|Companiganj|Charhazari
+N|Noakhali|Companiganj|Charkakra
+N|Noakhali|Companiganj|Charfakira
+N|Noakhali|Companiganj|Musapur
+N|Noakhali|Companiganj|Charelahi
+N|Noakhali|Companiganj|Rampur
+N|Noakhali|Begumganj|Amanullapur
+N|Noakhali|Begumganj|Gopalpur
+N|Noakhali|Begumganj|Jirtali
+N|Noakhali|Begumganj|Kutubpur
+N|Noakhali|Begumganj|Alyearpur
+N|Noakhali|Begumganj|Chayani
+N|Noakhali|Begumganj|Rajganj
+N|Noakhali|Begumganj|Eklashpur
+N|Noakhali|Begumganj|Begumganj
+N|Noakhali|Begumganj|Mirwarishpur
+N|Noakhali|Begumganj|Narottampur
+N|Noakhali|Begumganj|Durgapur
+N|Noakhali|Begumganj|Rasulpur
+N|Noakhali|Begumganj|Hajipur
+N|Noakhali|Begumganj|Sharifpur
+N|Noakhali|Begumganj|Kadirpur
+N|Noakhali|Hatiya|Sukhchar
+N|Noakhali|Hatiya|Nolchira
+N|Noakhali|Hatiya|Charishwar
+N|Noakhali|Hatiya|Charking
+N|Noakhali|Hatiya|Tomoroddi
+N|Noakhali|Hatiya|Sonadiya
+N|Noakhali|Hatiya|Burirchar
+N|Noakhali|Hatiya|Jahajmara
+N|Noakhali|Hatiya|Nijhumdwi
+N|Noakhali|Subarnachar|Charjabbar
+N|Noakhali|Subarnachar|Charbata
+N|Noakhali|Subarnachar|Charclerk
+N|Noakhali|Subarnachar|Charwapda
+N|Noakhali|Subarnachar|Charjubilee
+N|Noakhali|Subarnachar|Charaman Ullah
+N|Noakhali|Subarnachar|East Charbata
+N|Noakhali|Subarnachar|Mohammadpur
+N|Noakhali|Kabirhat|Narottampur
+N|Noakhali|Kabirhat|Dhanshiri
+N|Noakhali|Kabirhat|Sundalpur
+N|Noakhali|Kabirhat|Ghoshbag
+N|Noakhali|Kabirhat|Chaprashirhat
+N|Noakhali|Kabirhat|Dhanshalik
+N|Noakhali|Kabirhat|Batoiya
+N|Noakhali|Senbag|Chhatarpaia
+N|Noakhali|Senbag|Kesharpar
+N|Noakhali|Senbag|Dumurua
+N|Noakhali|Senbag|Kadra
+N|Noakhali|Senbag|Arjuntala
+N|Noakhali|Senbag|Kabilpur
+N|Noakhali|Senbag|Mohammadpur
+N|Noakhali|Senbag|Nabipur
+N|Noakhali|Senbag|Bejbagh
+N|Noakhali|Chatkhil|Sahapur
+N|Noakhali|Chatkhil|Ramnarayanpur
+N|Noakhali|Chatkhil|Porokote
+N|Noakhali|Chatkhil|Badalkot
+N|Noakhali|Chatkhil|Panchgaon
+N|Noakhali|Chatkhil|Hat-Pukuria Ghatlabag
+N|Noakhali|Chatkhil|Noakhala
+N|Noakhali|Chatkhil|Khilpara
+N|Noakhali|Chatkhil|Mohammadpur
+N|Noakhali|Sonaimuri|Joyag
+N|Noakhali|Sonaimuri|Nodona
+N|Noakhali|Sonaimuri|Chashirhat
+N|Noakhali|Sonaimuri|Barogaon
+N|Noakhali|Sonaimuri|Ambarnagor
+N|Noakhali|Sonaimuri|Nateshwar
+N|Noakhali|Sonaimuri|Bajra
+N|Noakhali|Sonaimuri|Sonapur
+N|Noakhali|Sonaimuri|Deoti
+N|Noakhali|Sonaimuri|Amishapara
+N|Chandpur|Haimchar|Gazipur
+N|Chandpur|Haimchar|Algidurgapur (North)
+N|Chandpur|Haimchar|Algidurgapur (South)
+N|Chandpur|Haimchar|Nilkamal
+N|Chandpur|Haimchar|Haimchar
+N|Chandpur|Haimchar|Charbhairabi
+N|Chandpur|Kachua|Pathair
+N|Chandpur|Kachua|Bitara
+N|Chandpur|Kachua|Shohodebpur (East)
+N|Chandpur|Kachua|Shohodebpur (West)
+N|Chandpur|Kachua|Kachua (North)
+N|Chandpur|Kachua|Kachua (South)
+N|Chandpur|Kachua|Gohat (North)
+N|Chandpur|Kachua|Kadla
+N|Chandpur|Kachua|Ashrafpur
+N|Chandpur|Kachua|Gohat (South)
+N|Chandpur|Kachua|Sachar
+N|Chandpur|Kachua|Koroia
+N|Chandpur|Shahrasti|Tamta (South)
+N|Chandpur|Shahrasti|Tamta (North)
+N|Chandpur|Shahrasti|Meher (North)
+N|Chandpur|Shahrasti|Meher (South)
+N|Chandpur|Shahrasti|Suchipara (North)
+N|Chandpur|Shahrasti|Suchipara (South)
+N|Chandpur|Shahrasti|Chitoshi (East)
+N|Chandpur|Shahrasti|Raysree (South)
+N|Chandpur|Shahrasti|Raysree (North)
+N|Chandpur|Shahrasti|Chitoshiwest
+N|Chandpur|Chandpur Sadar|Bishnapur
+N|Chandpur|Chandpur Sadar|Ashikati
+N|Chandpur|Chandpur Sadar|Shahmahmudpur
+N|Chandpur|Chandpur Sadar|Kalyanpur
+N|Chandpur|Chandpur Sadar|Rampur
+N|Chandpur|Chandpur Sadar|Maishadi
+N|Chandpur|Chandpur Sadar|Tarpurchandi
+N|Chandpur|Chandpur Sadar|Baghadi
+N|Chandpur|Chandpur Sadar|Laxmipur Model
+N|Chandpur|Chandpur Sadar|Hanarchar
+N|Chandpur|Chandpur Sadar|Chandra
+N|Chandpur|Chandpur Sadar|Rajrajeshwar
+N|Chandpur|Chandpur Sadar|Ibrahimpur
+N|Chandpur|Chandpur Sadar|Balia
+N|Chandpur|Matlab Dakkhin|Nayergaon (North)
+N|Chandpur|Matlab Dakkhin|Nayergaon (South)
+N|Chandpur|Matlab Dakkhin|Khadergaon
+N|Chandpur|Matlab Dakkhin|Narayanpur
+N|Chandpur|Matlab Dakkhin|Upadi (South)
+N|Chandpur|Matlab Dakkhin|Upadi (North)
+N|Chandpur|Hajiganj|Rajargaon (North)
+N|Chandpur|Hajiganj|Bakila
+N|Chandpur|Hajiganj|Kalocho (North)
+N|Chandpur|Hajiganj|Hajiganj Sadar
+N|Chandpur|Hajiganj|Kalocho (South)
+N|Chandpur|Hajiganj|Barkul (East)
+N|Chandpur|Hajiganj|Barkul (West)
+N|Chandpur|Hajiganj|Hatila (East)
+N|Chandpur|Hajiganj|Hatila (West)
+N|Chandpur|Hajiganj|Gandharbapur (North)
+N|Chandpur|Hajiganj|Gandharbapur (South)
+N|Chandpur|Matlab Uttar|Satnal
+N|Chandpur|Matlab Uttar|Banganbari
+N|Chandpur|Matlab Uttar|Sadullapur
+N|Chandpur|Matlab Uttar|Durgapur
+N|Chandpur|Matlab Uttar|Kalakanda
+N|Chandpur|Matlab Uttar|Mohanpur
+N|Chandpur|Matlab Uttar|Eklaspur
+N|Chandpur|Matlab Uttar|Jahirabad
+N|Chandpur|Matlab Uttar|Fatehpur (East)
+N|Chandpur|Matlab Uttar|Fatehpur (West)
+N|Chandpur|Matlab Uttar|Farajikandi
+N|Chandpur|Matlab Uttar|Islamabad
+N|Chandpur|Matlab Uttar|Sultanabad
+N|Chandpur|Matlab Uttar|Gazra
+N|Chandpur|Faridganj|Balithuba (West)
+N|Chandpur|Faridganj|Balithuba (East)
+N|Chandpur|Faridganj|Subidpur (East)
+N|Chandpur|Faridganj|Subidpur (West)
+N|Chandpur|Faridganj|Gupti (West)
+N|Chandpur|Faridganj|Gupti (East)
+N|Chandpur|Faridganj|Paikpara (North)
+N|Chandpur|Faridganj|Paikpara (South)
+N|Chandpur|Faridganj|Gobindapur (North)
+N|Chandpur|Faridganj|Gobindapur (South)
+N|Chandpur|Faridganj|Chardukhia (East)
+N|Chandpur|Faridganj|Chardukhia (West)
+N|Chandpur|Faridganj|Faridgonj (South)
+N|Chandpur|Faridganj|Rupsha (South)
+N|Chandpur|Faridganj|Rupsha (North)
+N|Lakshmipur|Lakshmipur Sadar|Hamsadi (North)
+N|Lakshmipur|Lakshmipur Sadar|Hamsadi (South)
+N|Lakshmipur|Lakshmipur Sadar|Dalalbazar
+N|Lakshmipur|Lakshmipur Sadar|Charruhita
+N|Lakshmipur|Lakshmipur Sadar|Parbotinagar
+N|Lakshmipur|Lakshmipur Sadar|Bangakha
+N|Lakshmipur|Lakshmipur Sadar|Dattapara
+N|Lakshmipur|Lakshmipur Sadar|Basikpur
+N|Lakshmipur|Lakshmipur Sadar|Chandrogonj
+N|Lakshmipur|Lakshmipur Sadar|Nourthjoypur
+N|Lakshmipur|Lakshmipur Sadar|Hazirpara
+N|Lakshmipur|Lakshmipur Sadar|Charshahi
+N|Lakshmipur|Lakshmipur Sadar|Digli
+N|Lakshmipur|Lakshmipur Sadar|Laharkandi
+N|Lakshmipur|Lakshmipur Sadar|Vobanigonj
+N|Lakshmipur|Lakshmipur Sadar|Kusakhali
+N|Lakshmipur|Lakshmipur Sadar|Sakchor
+N|Lakshmipur|Lakshmipur Sadar|Tearigonj
+N|Lakshmipur|Lakshmipur Sadar|Tumchor
+N|Lakshmipur|Lakshmipur Sadar|Charramoni Mohon
+N|Lakshmipur|Kamalnagar|Charkalkini
+N|Lakshmipur|Kamalnagar|Shaheberhat
+N|Lakshmipur|Kamalnagar|Char Martin
+N|Lakshmipur|Kamalnagar|Char Folcon
+N|Lakshmipur|Kamalnagar|Patarirhat
+N|Lakshmipur|Kamalnagar|Hajirhat
+N|Lakshmipur|Kamalnagar|Char Kadira
+N|Lakshmipur|Kamalnagar|Torabgonj
+N|Lakshmipur|Kamalnagar|Charlorench
+N|Lakshmipur|Raipur|North Char Ababil
+N|Lakshmipur|Raipur|North Char Bangshi
+N|Lakshmipur|Raipur|Char Mohana
+N|Lakshmipur|Raipur|Sonapur
+N|Lakshmipur|Raipur|Charpata
+N|Lakshmipur|Raipur|Bamni
+N|Lakshmipur|Raipur|South Char Bangshi
+N|Lakshmipur|Raipur|South Char Ababil
+N|Lakshmipur|Raipur|Raipur
+N|Lakshmipur|Raipur|Keora
+N|Lakshmipur|Ramgati|Char Poragacha
+N|Lakshmipur|Ramgati|Charbadam
+N|Lakshmipur|Ramgati|Char Abdullah
+N|Lakshmipur|Ramgati|Alxendar
+N|Lakshmipur|Ramgati|Char Algi
+N|Lakshmipur|Ramgati|Char Ramiz
+N|Lakshmipur|Ramgati|Borokheri
+N|Lakshmipur|Ramgati|Chargazi
+N|Lakshmipur|Ramganj|Kanchanpur
+N|Lakshmipur|Ramganj|Noagaon
+N|Lakshmipur|Ramganj|Bhadur
+N|Lakshmipur|Ramganj|Ichhapur
+N|Lakshmipur|Ramganj|Chandipur
+N|Lakshmipur|Ramganj|Lamchar
+N|Lakshmipur|Ramganj|Darbeshpur
+N|Lakshmipur|Ramganj|Karpara
+N|Lakshmipur|Ramganj|Bholakot
+N|Lakshmipur|Ramganj|Bhatra
+N|Chattogram|Rangunia|Rajanagar
+N|Chattogram|Rangunia|Hosnabad
+N|Chattogram|Rangunia|Swanirbor Rangunia
+N|Chattogram|Rangunia|Mariumnagar
+N|Chattogram|Rangunia|Parua
+N|Chattogram|Rangunia|Pomra
+N|Chattogram|Rangunia|Betagi
+N|Chattogram|Rangunia|Sharafbhata
+N|Chattogram|Rangunia|Shilok
+N|Chattogram|Rangunia|Chandraghona
+N|Chattogram|Rangunia|Kodala
+N|Chattogram|Rangunia|Islampur
+N|Chattogram|Rangunia|South Rajanagar
+N|Chattogram|Rangunia|Lalanagar
+N|Chattogram|Sitakunda|Kumira
+N|Chattogram|Sitakunda|Banshbaria
+N|Chattogram|Sitakunda|Barabkunda
+N|Chattogram|Sitakunda|Bariadyala
+N|Chattogram|Sitakunda|Muradpur
+N|Chattogram|Sitakunda|Saidpur
+N|Chattogram|Sitakunda|Salimpur
+N|Chattogram|Sitakunda|Sonaichhari
+N|Chattogram|Sitakunda|Bhatiari
+N|Chattogram|Mirsarai|Korerhat
+N|Chattogram|Mirsarai|Hinguli
+N|Chattogram|Mirsarai|Jorarganj
+N|Chattogram|Mirsarai|Dhoom
+N|Chattogram|Mirsarai|Osmanpur
+N|Chattogram|Mirsarai|Ichakhali
+N|Chattogram|Mirsarai|Katachhara
+N|Chattogram|Mirsarai|Durgapur
+N|Chattogram|Mirsarai|Mirsharai
+N|Chattogram|Mirsarai|Mithanala
+N|Chattogram|Mirsarai|Maghadia
+N|Chattogram|Mirsarai|Khaiyachhara
+N|Chattogram|Mirsarai|Mayani
+N|Chattogram|Mirsarai|Haitkandi
+N|Chattogram|Mirsarai|Wahedpur
+N|Chattogram|Mirsarai|Saherkhali
+N|Chattogram|Patiya|Asia
+N|Chattogram|Patiya|Kachuai
+N|Chattogram|Patiya|Kasiais
+N|Chattogram|Patiya|Kusumpura
+N|Chattogram|Patiya|Kelishahar
+N|Chattogram|Patiya|Kolagaon
+N|Chattogram|Patiya|Kharana
+N|Chattogram|Patiya|Char Patharghata
+N|Chattogram|Patiya|Char Lakshya
+N|Chattogram|Patiya|Chanhara
+N|Chattogram|Patiya|Janglukhain
+N|Chattogram|Patiya|Jiri
+N|Chattogram|Patiya|Juldha
+N|Chattogram|Patiya|Dakkhin Bhurshi
+N|Chattogram|Patiya|Dhalghat
+N|Chattogram|Patiya|Bara Uthan
+N|Chattogram|Patiya|Baralia
+N|Chattogram|Patiya|Bhatikhain
+N|Chattogram|Patiya|Sikalbaha
+N|Chattogram|Patiya|Sobhandandi
+N|Chattogram|Patiya|Habilasdwi
+N|Chattogram|Patiya|Haidgaon
+N|Chattogram|Sandwip|Rahmatpur
+N|Chattogram|Sandwip|Harispur
+N|Chattogram|Sandwip|Kalapania
+N|Chattogram|Sandwip|Amanullah
+N|Chattogram|Sandwip|Santoshpur
+N|Chattogram|Sandwip|Gachhua
+N|Chattogram|Sandwip|Bauria
+N|Chattogram|Sandwip|Haramia
+N|Chattogram|Sandwip|Magdhara
+N|Chattogram|Sandwip|Maitbhanga
+N|Chattogram|Sandwip|Sarikait
+N|Chattogram|Sandwip|Musapur
+N|Chattogram|Sandwip|Azimpur
+N|Chattogram|Sandwip|Urirchar
+N|Chattogram|Banshkhali|Pukuria
+N|Chattogram|Banshkhali|Sadhanpur
+N|Chattogram|Banshkhali|Khankhanabad
+N|Chattogram|Banshkhali|Baharchhara
+N|Chattogram|Banshkhali|Kalipur
+N|Chattogram|Banshkhali|Bailchhari
+N|Chattogram|Banshkhali|Katharia
+N|Chattogram|Banshkhali|Saral
+N|Chattogram|Banshkhali|Silk
+N|Chattogram|Banshkhali|Chambal
+N|Chattogram|Banshkhali|Gandamara
+N|Chattogram|Banshkhali|Sekherkhil
+N|Chattogram|Banshkhali|Puichhari
+N|Chattogram|Banshkhali|Chhanua
+N|Chattogram|Boalkhali|Kandhurkhil
+N|Chattogram|Boalkhali|Pashchim Gamdandi
+N|Chattogram|Boalkhali|Purba Gomdandi
+N|Chattogram|Boalkhali|Sakpura
+N|Chattogram|Boalkhali|Saroatali
+N|Chattogram|Boalkhali|Popadia
+N|Chattogram|Boalkhali|Charandwi
+N|Chattogram|Boalkhali|Sreepur-Kharandwi
+N|Chattogram|Boalkhali|Amuchia
+N|Chattogram|Boalkhali|Ahla Karaldenga
+N|Chattogram|Anwara|Boirag
+N|Chattogram|Anwara|Barasat
+N|Chattogram|Anwara|Raipur
+N|Chattogram|Anwara|Battali
+N|Chattogram|Anwara|Barumchara
+N|Chattogram|Anwara|Baroakhan
+N|Chattogram|Anwara|Anwara
+N|Chattogram|Anwara|Chatari
+N|Chattogram|Anwara|Paraikora
+N|Chattogram|Anwara|Haildhar
+N|Chattogram|Anwara|Juidandi
+N|Chattogram|Chandanaish|Kanchanabad
+N|Chattogram|Chandanaish|Joara
+N|Chattogram|Chandanaish|Barkal
+N|Chattogram|Chandanaish|Barama
+N|Chattogram|Chandanaish|Bailtali
+N|Chattogram|Chandanaish|Satbaria
+N|Chattogram|Chandanaish|Hashimpur
+N|Chattogram|Chandanaish|Dohazari
+N|Chattogram|Chandanaish|Dhopachhari
+N|Chattogram|Satkania|Charati
+N|Chattogram|Satkania|Khagaria
+N|Chattogram|Satkania|Nalua
+N|Chattogram|Satkania|Kanchana
+N|Chattogram|Satkania|Amilaisi
+N|Chattogram|Satkania|Eochiai
+N|Chattogram|Satkania|Madarsa
+N|Chattogram|Satkania|Dhemsa
+N|Chattogram|Satkania|Paschim Dhemsa
+N|Chattogram|Satkania|Keochia
+N|Chattogram|Satkania|Kaliais
+N|Chattogram|Satkania|Bazalia
+N|Chattogram|Satkania|Puranagar
+N|Chattogram|Satkania|Sadaha
+N|Chattogram|Satkania|Satkania
+N|Chattogram|Satkania|Sonakania
+N|Chattogram|Lohagara|Padua
+N|Chattogram|Lohagara|Barahatia
+N|Chattogram|Lohagara|Amirabad
+N|Chattogram|Lohagara|Charamba
+N|Chattogram|Lohagara|Kalauzan
+N|Chattogram|Lohagara|Lohagara
+N|Chattogram|Lohagara|Putibila
+N|Chattogram|Lohagara|Chunati
+N|Chattogram|Lohagara|Adhunagar
+N|Chattogram|Hathazari|Farhadabad
+N|Chattogram|Hathazari|Dhalai
+N|Chattogram|Hathazari|Mirjapur
+N|Chattogram|Hathazari|Nangolmora
+N|Chattogram|Hathazari|Gomanmordan
+N|Chattogram|Hathazari|Chipatali
+N|Chattogram|Hathazari|Mekhal
+N|Chattogram|Hathazari|Garduara
+N|Chattogram|Hathazari|Fathepur
+N|Chattogram|Hathazari|Chikondandi
+N|Chattogram|Hathazari|Uttar Madrasha
+N|Chattogram|Hathazari|Dakkin Madrasha
+N|Chattogram|Hathazari|Sikarpur
+N|Chattogram|Hathazari|Budirchar
+N|Chattogram|Hathazari|Hathazari
+N|Chattogram|Fatikchhari|Dharmapur
+N|Chattogram|Fatikchhari|Baganbazar
+N|Chattogram|Fatikchhari|Dantmara
+N|Chattogram|Fatikchhari|Narayanhat
+N|Chattogram|Fatikchhari|Bhujpur
+N|Chattogram|Fatikchhari|Harualchari
+N|Chattogram|Fatikchhari|Paindong
+N|Chattogram|Fatikchhari|Kanchannagor
+N|Chattogram|Fatikchhari|Sunderpur
+N|Chattogram|Fatikchhari|Suabil
+N|Chattogram|Fatikchhari|Abdullapur
+N|Chattogram|Fatikchhari|Samitirhat
+N|Chattogram|Fatikchhari|Jafathagar
+N|Chattogram|Fatikchhari|Bokhtapur
+N|Chattogram|Fatikchhari|Roshangiri
+N|Chattogram|Fatikchhari|Nanupur
+N|Chattogram|Fatikchhari|Lelang
+N|Chattogram|Fatikchhari|Daulatpur
+N|Chattogram|Raozan|Raozan
+N|Chattogram|Raozan|Bagoan
+N|Chattogram|Raozan|Binajuri
+N|Chattogram|Raozan|Chikdair
+N|Chattogram|Raozan|Dabua
+N|Chattogram|Raozan|Purbagujra
+N|Chattogram|Raozan|Paschim Gujra
+N|Chattogram|Raozan|Gohira
+N|Chattogram|Raozan|Holdia
+N|Chattogram|Raozan|Kodolpur
+N|Chattogram|Raozan|Noapara
+N|Chattogram|Raozan|Pahartali
+N|Chattogram|Raozan|Urkirchar
+N|Chattogram|Raozan|Nowajushpur
+N|Chattogram|Karnaphuli|Char Patharghata
+N|Chattogram|Karnaphuli|Char Lakshya
+N|Chattogram|Karnaphuli|Juldha
+N|Chattogram|Karnaphuli|Barauthan
+N|Chattogram|Karnaphuli|Sikalbaha
+N|Cox's Bazar|Coxs Bazar Sadar|Islamabad
+N|Cox's Bazar|Coxs Bazar Sadar|Islampur
+N|Cox's Bazar|Coxs Bazar Sadar|Pokkhali
+N|Cox's Bazar|Coxs Bazar Sadar|Eidgaon
+N|Cox's Bazar|Coxs Bazar Sadar|Jalalabad
+N|Cox's Bazar|Coxs Bazar Sadar|Chowfaldandi
+N|Cox's Bazar|Coxs Bazar Sadar|Varuakhali
+N|Cox's Bazar|Coxs Bazar Sadar|Pmkhali
+N|Cox's Bazar|Coxs Bazar Sadar|Khurushkhul
+N|Cox's Bazar|Coxs Bazar Sadar|Jhilongjha
+N|Cox's Bazar|Chakaria|Kakhara
+N|Cox's Bazar|Chakaria|Kaiar Bil
+N|Cox's Bazar|Chakaria|Konakhali
+N|Cox's Bazar|Chakaria|Khuntakhali
+N|Cox's Bazar|Chakaria|Chiringa
+N|Cox's Bazar|Chakaria|Demusia
+N|Cox's Bazar|Chakaria|Dulahazara
+N|Cox's Bazar|Chakaria|Paschim Bara Bheola
+N|Cox's Bazar|Chakaria|Badarkhali
+N|Cox's Bazar|Chakaria|Bamobil Chari
+N|Cox's Bazar|Chakaria|Baraitali
+N|Cox's Bazar|Chakaria|Bheola Manik Char
+N|Cox's Bazar|Chakaria|Saharbil
+N|Cox's Bazar|Chakaria|Surajpur Manikpur
+N|Cox's Bazar|Chakaria|Harbang
+N|Cox's Bazar|Chakaria|Fashiakhali
+N|Cox's Bazar|Kutubdia|Ali Akbar Deil
+N|Cox's Bazar|Kutubdia|Uttar Dhurung
+N|Cox's Bazar|Kutubdia|Kaiyarbil
+N|Cox's Bazar|Kutubdia|Dakshi Dhurung
+N|Cox's Bazar|Kutubdia|Baragho
+N|Cox's Bazar|Kutubdia|Lemsikhali
+N|Cox's Bazar|Ukhia|Rajapalong
+N|Cox's Bazar|Ukhia|Jaliapalong
+N|Cox's Bazar|Ukhia|Holdiapalong
+N|Cox's Bazar|Ukhia|Ratnapalong
+N|Cox's Bazar|Ukhia|Palongkhali
+N|Cox's Bazar|Maheshkhali|Boro Moheshkhali
+N|Cox's Bazar|Maheshkhali|Choto Moheshkhali
+N|Cox's Bazar|Maheshkhali|Shaplapur
+N|Cox's Bazar|Maheshkhali|Kutubjum
+N|Cox's Bazar|Maheshkhali|Hoanak
+N|Cox's Bazar|Maheshkhali|Kalarmarchhara
+N|Cox's Bazar|Maheshkhali|Matarbari
+N|Cox's Bazar|Maheshkhali|Dhalghata
+N|Cox's Bazar|Pekua|Ujantia
+N|Cox's Bazar|Pekua|Taitong
+N|Cox's Bazar|Pekua|Pekua
+N|Cox's Bazar|Pekua|Barabakia
+N|Cox's Bazar|Pekua|Magnama
+N|Cox's Bazar|Pekua|Rajakhali
+N|Cox's Bazar|Pekua|Shilkhali
+N|Cox's Bazar|Ramu|Fotekharkul
+N|Cox's Bazar|Ramu|Rajarkul
+N|Cox's Bazar|Ramu|Rashidnagar
+N|Cox's Bazar|Ramu|Khuniapalong
+N|Cox's Bazar|Ramu|Eidghar
+N|Cox's Bazar|Ramu|Chakmarkul
+N|Cox's Bazar|Ramu|Kacchapia
+N|Cox's Bazar|Ramu|Kauwarkho
+N|Cox's Bazar|Ramu|Dakkhin Mithachhari
+N|Cox's Bazar|Ramu|Jouarianala
+N|Cox's Bazar|Ramu|Garjoniya
+N|Cox's Bazar|Teknaf|Subrang
+N|Cox's Bazar|Teknaf|Baharchara
+N|Cox's Bazar|Teknaf|Hnila
+N|Cox's Bazar|Teknaf|Whykong
+N|Cox's Bazar|Teknaf|Saintmartin
+N|Cox's Bazar|Teknaf|Teknaf Sadar
+N|Khagrachhari|Khagrachhari Sadar|Khagrachhari Sadar
+N|Khagrachhari|Khagrachhari Sadar|Golabari
+N|Khagrachhari|Khagrachhari Sadar|Parachara
+N|Khagrachhari|Khagrachhari Sadar|Kamalchari
+N|Khagrachhari|Dighinala|Merung
+N|Khagrachhari|Dighinala|Boalkhali
+N|Khagrachhari|Dighinala|Kabakhali
+N|Khagrachhari|Dighinala|Dighinala
+N|Khagrachhari|Dighinala|Babuchara
+N|Khagrachhari|Panchhari|Logang
+N|Khagrachhari|Panchhari|Changi
+N|Khagrachhari|Panchhari|Panchari
+N|Khagrachhari|Panchhari|Latiban
+N|Khagrachhari|Lakkhichhari|Dullyatali
+N|Khagrachhari|Lakkhichhari|Barmachari
+N|Khagrachhari|Lakkhichhari|Laxmichhari
+N|Khagrachhari|Mahalchhari|Bhaibonchara
+N|Khagrachhari|Mahalchhari|Mahalchari
+N|Khagrachhari|Mahalchhari|Mobachari
+N|Khagrachhari|Mahalchhari|Kayanghat
+N|Khagrachhari|Mahalchhari|Maischari
+N|Khagrachhari|Manikchhari|Manikchari
+N|Khagrachhari|Manikchhari|Batnatali
+N|Khagrachhari|Manikchhari|Jogyachola
+N|Khagrachhari|Manikchhari|Tintahari
+N|Khagrachhari|Ramgarh|Ramgarh
+N|Khagrachhari|Ramgarh|Patachara
+N|Khagrachhari|Ramgarh|Hafchari
+N|Khagrachhari|Matiranga|Taindong
+N|Khagrachhari|Matiranga|Tabalchari
+N|Khagrachhari|Matiranga|Barnal
+N|Khagrachhari|Matiranga|Gomti
+N|Khagrachhari|Matiranga|Balchari
+N|Khagrachhari|Matiranga|Matiranga
+N|Khagrachhari|Matiranga|Guimara
+N|Khagrachhari|Matiranga|Amtali
+N|Bandarban|Bandarban Sadar|Rajbila
+N|Bandarban|Bandarban Sadar|Tongkaboty
+N|Bandarban|Bandarban Sadar|Suwalok
+N|Bandarban|Bandarban Sadar|Bandarban Sadar
+N|Bandarban|Bandarban Sadar|Kuhalong
+N|Bandarban|Alikadam|Alikadam Sadar
+N|Bandarban|Alikadam|Chwekhyong
+N|Bandarban|Naikkhongchhari|Naikhyongchari Sadar
+N|Bandarban|Naikkhongchhari|Gumdhum
+N|Bandarban|Naikkhongchhari|Baishari
+N|Bandarban|Naikkhongchhari|Sonaychari
+N|Bandarban|Naikkhongchhari|Duwchari
+N|Bandarban|Rowangchhari|Rowangchari Sadar
+N|Bandarban|Rowangchhari|Taracha
+N|Bandarban|Rowangchhari|Alekyong
+N|Bandarban|Rowangchhari|Nawapotong
+N|Bandarban|Lama|Gajalia
+N|Bandarban|Lama|Lama Sadar
+N|Bandarban|Lama|Fasiakhali
+N|Bandarban|Lama|Fythong
+N|Bandarban|Lama|Rupushipara
+N|Bandarban|Lama|Sarai
+N|Bandarban|Lama|Aziznagar
+N|Bandarban|Ruma|Paind
+N|Bandarban|Ruma|Ruma Sadar
+N|Bandarban|Ruma|Ramakreprangsa
+N|Bandarban|Ruma|Galanggya
+N|Bandarban|Thanchi|Remakre
+N|Bandarban|Thanchi|Tind
+N|Bandarban|Thanchi|Thanchi Sadar
+N|Bandarban|Thanchi|Balipara
+N|Sirajganj|Belkuchi|Rajapur
+N|Sirajganj|Belkuchi|Baradhul
+N|Sirajganj|Belkuchi|Belkuchi Sadar
+N|Sirajganj|Belkuchi|Dhukuriabera
+N|Sirajganj|Belkuchi|Doulatpur
+N|Sirajganj|Belkuchi|Bhangabari
+N|Sirajganj|Chouhali|Baghutia
+N|Sirajganj|Chouhali|Gharjan
+N|Sirajganj|Chouhali|Khaskaulia
+N|Sirajganj|Chouhali|Khaspukuria
+N|Sirajganj|Chouhali|Omarpur
+N|Sirajganj|Chouhali|Sadia Chandpur
+N|Sirajganj|Chouhali|Sthal
+N|Sirajganj|Kamarkhanda|Bhadraghat
+N|Sirajganj|Kamarkhanda|Jamtail
+N|Sirajganj|Kamarkhanda|Jhawail
+N|Sirajganj|Kamarkhanda|Roydaulatpur
+N|Sirajganj|Kazipur|Chalitadangha
+N|Sirajganj|Kazipur|Chargirish
+N|Sirajganj|Kazipur|Gandail
+N|Sirajganj|Kazipur|Kazipur Sadar
+N|Sirajganj|Kazipur|Khasrajbari
+N|Sirajganj|Kazipur|Maijbari
+N|Sirajganj|Kazipur|Monsur Nagar
+N|Sirajganj|Kazipur|Natuarpara
+N|Sirajganj|Kazipur|Nishchintapur
+N|Sirajganj|Kazipur|Sonamukhi
+N|Sirajganj|Kazipur|Subhagacha
+N|Sirajganj|Kazipur|Tekani
+N|Sirajganj|Rayganj|Brommogacha
+N|Sirajganj|Rayganj|Chandaikona
+N|Sirajganj|Rayganj|Dhamainagar
+N|Sirajganj|Rayganj|Dhangora
+N|Sirajganj|Rayganj|Dhubil
+N|Sirajganj|Rayganj|Ghurka
+N|Sirajganj|Rayganj|Nalka
+N|Sirajganj|Rayganj|Pangashi
+N|Sirajganj|Rayganj|Sonakhara
+N|Sirajganj|Shahjadpur|Beltail
+N|Sirajganj|Shahjadpur|Jalalpur
+N|Sirajganj|Shahjadpur|Kayempure
+N|Sirajganj|Shahjadpur|Garadah
+N|Sirajganj|Shahjadpur|Potazia
+N|Sirajganj|Shahjadpur|Rupbati
+N|Sirajganj|Shahjadpur|Gala
+N|Sirajganj|Shahjadpur|Porzona
+N|Sirajganj|Shahjadpur|Habibullah Nagar
+N|Sirajganj|Shahjadpur|Khukni
+N|Sirajganj|Shahjadpur|Koizuri
+N|Sirajganj|Shahjadpur|Sonatoni
+N|Sirajganj|Shahjadpur|Narina
+N|Sirajganj|Sirajganj Sadar|Bagbati
+N|Sirajganj|Sirajganj Sadar|Ratankandi
+N|Sirajganj|Sirajganj Sadar|Bohuli
+N|Sirajganj|Sirajganj Sadar|Sheyalkol
+N|Sirajganj|Sirajganj Sadar|Khokshabari
+N|Sirajganj|Sirajganj Sadar|Songacha
+N|Sirajganj|Sirajganj Sadar|Mesra
+N|Sirajganj|Sirajganj Sadar|Kowakhola
+N|Sirajganj|Sirajganj Sadar|Kaliahoripur
+N|Sirajganj|Sirajganj Sadar|Soydabad
+N|Sirajganj|Tarash|Baruhas
+N|Sirajganj|Tarash|Talam
+N|Sirajganj|Tarash|Soguna
+N|Sirajganj|Tarash|Magura Binod
+N|Sirajganj|Tarash|Naogaon
+N|Sirajganj|Tarash|Tarash Sadar
+N|Sirajganj|Tarash|Madhainagar
+N|Sirajganj|Tarash|Deshigram
+N|Sirajganj|Ullapara|Ullapara Sadar
+N|Sirajganj|Ullapara|Ramkrisnopur
+N|Sirajganj|Ullapara|Bangala
+N|Sirajganj|Ullapara|Udhunia
+N|Sirajganj|Ullapara|Boropangashi
+N|Sirajganj|Ullapara|Durga Nagar
+N|Sirajganj|Ullapara|Purnimagati
+N|Sirajganj|Ullapara|Salanga
+N|Sirajganj|Ullapara|Hatikumrul
+N|Sirajganj|Ullapara|Borohor
+N|Sirajganj|Ullapara|Ponchocroshi
+N|Sirajganj|Ullapara|Salo
+N|Sirajganj|Ullapara|Mohonpur
+N|Pabna|Sujanagar|Vaina
+N|Pabna|Sujanagar|Tantibonda
+N|Pabna|Sujanagar|Manikhat
+N|Pabna|Sujanagar|Dulai
+N|Pabna|Sujanagar|Ahammadpur
+N|Pabna|Sujanagar|Raninagar
+N|Pabna|Sujanagar|Satbaria
+N|Pabna|Sujanagar|Hatkhali
+N|Pabna|Sujanagar|Nazirganj
+N|Pabna|Sujanagar|Sagorkandi
+N|Pabna|Ishwardi|Sara
+N|Pabna|Ishwardi|Pakshi
+N|Pabna|Ishwardi|Muladuli
+N|Pabna|Ishwardi|Dashuria
+N|Pabna|Ishwardi|Silimpur
+N|Pabna|Ishwardi|Sahapur
+N|Pabna|Ishwardi|Luxmikunda
+N|Pabna|Bhangura|Bhangura
+N|Pabna|Bhangura|Khanmarich
+N|Pabna|Bhangura|Ashtamanisha
+N|Pabna|Bhangura|Dilpasar
+N|Pabna|Bhangura|Parbhangura
+N|Pabna|Pabna Sadar|Maligachha
+N|Pabna|Pabna Sadar|Malanchi
+N|Pabna|Pabna Sadar|Gayeshpur
+N|Pabna|Pabna Sadar|Ataikula
+N|Pabna|Pabna Sadar|Chartarapur
+N|Pabna|Pabna Sadar|Sadullahpur
+N|Pabna|Pabna Sadar|Bharara
+N|Pabna|Pabna Sadar|Dogachi
+N|Pabna|Pabna Sadar|Hemayetpur
+N|Pabna|Pabna Sadar|Dapunia
+N|Pabna|Bera|Haturia Nakalia
+N|Pabna|Bera|Notun Varenga
+N|Pabna|Bera|Koitola
+N|Pabna|Bera|Chakla
+N|Pabna|Bera|Jatsakhini
+N|Pabna|Bera|Puran Varenga
+N|Pabna|Bera|Ruppur
+N|Pabna|Bera|Masumdia
+N|Pabna|Bera|Dhalar Char
+N|Pabna|Atgharia|Majhpara
+N|Pabna|Atgharia|Chandba
+N|Pabna|Atgharia|Debottar
+N|Pabna|Atgharia|Ekdanta
+N|Pabna|Atgharia|Laxshmipur
+N|Pabna|Chatmohar|Handial
+N|Pabna|Chatmohar|Chhaikola
+N|Pabna|Chatmohar|Nimaichara
+N|Pabna|Chatmohar|Gunaigachha
+N|Pabna|Chatmohar|Parshadanga
+N|Pabna|Chatmohar|Failjana
+N|Pabna|Chatmohar|Mulgram
+N|Pabna|Chatmohar|Haripur
+N|Pabna|Chatmohar|Mothurapur
+N|Pabna|Chatmohar|Bilchalan
+N|Pabna|Chatmohar|Danthia Bamangram
+N|Pabna|Santhia|Nagdemra
+N|Pabna|Santhia|Dhulauri
+N|Pabna|Santhia|Bhulbaria
+N|Pabna|Santhia|Dhopadaha
+N|Pabna|Santhia|Karamja
+N|Pabna|Santhia|Kashinathpur
+N|Pabna|Santhia|Gaurigram
+N|Pabna|Santhia|Nandanpur
+N|Pabna|Santhia|Khetupara
+N|Pabna|Santhia|Ar-Ataikula
+N|Pabna|Faridpur|Brilahiribari
+N|Pabna|Faridpur|Pungali
+N|Pabna|Faridpur|Faridpur
+N|Pabna|Faridpur|Hadal
+N|Pabna|Faridpur|Banwarinagar
+N|Pabna|Faridpur|Demra
+N|Bogura|Kahaloo|Birkedar
+N|Bogura|Kahaloo|Kalai
+N|Bogura|Kahaloo|Paikar
+N|Bogura|Kahaloo|Narhatta
+N|Bogura|Kahaloo|Murail
+N|Bogura|Kahaloo|Kahaloo
+N|Bogura|Kahaloo|Durgapur
+N|Bogura|Kahaloo|Jamgaon
+N|Bogura|Kahaloo|Malancha
+N|Bogura|Bogura Sadar|Fapore
+N|Bogura|Bogura Sadar|Shabgram
+N|Bogura|Bogura Sadar|Nishindara
+N|Bogura|Bogura Sadar|Erulia
+N|Bogura|Bogura Sadar|Rajapur
+N|Bogura|Bogura Sadar|Shakharia
+N|Bogura|Bogura Sadar|Sekherkola
+N|Bogura|Bogura Sadar|Gokul
+N|Bogura|Bogura Sadar|Noongola
+N|Bogura|Bogura Sadar|Lahiripara
+N|Bogura|Bogura Sadar|Namuja
+N|Bogura|Sariakandi|Sariakandi Sadar
+N|Bogura|Sariakandi|Narchi
+N|Bogura|Sariakandi|Bohail
+N|Bogura|Sariakandi|Chaluabari
+N|Bogura|Sariakandi|Chandanbaisha
+N|Bogura|Sariakandi|Hatfulbari
+N|Bogura|Sariakandi|Hatsherpur
+N|Bogura|Sariakandi|Karnibari
+N|Bogura|Sariakandi|Kazla
+N|Bogura|Sariakandi|Kutubpur
+N|Bogura|Sariakandi|Kamalpur
+N|Bogura|Sariakandi|Bhelabari
+N|Bogura|Shajahanpur|Asekpur
+N|Bogura|Shajahanpur|Madla
+N|Bogura|Shajahanpur|Majhira
+N|Bogura|Shajahanpur|Aria
+N|Bogura|Shajahanpur|Kharna
+N|Bogura|Shajahanpur|Khottapara
+N|Bogura|Shajahanpur|Chopinagar
+N|Bogura|Shajahanpur|Amrul
+N|Bogura|Shajahanpur|Gohail
+N|Bogura|Dupchachia|Zianagar
+N|Bogura|Dupchachia|Chamrul
+N|Bogura|Dupchachia|Dupchanchia
+N|Bogura|Dupchachia|Gunahar
+N|Bogura|Dupchachia|Gobindapur
+N|Bogura|Dupchachia|Talora
+N|Bogura|Adamdighi|Chhatiangram
+N|Bogura|Adamdighi|Nasaratpur
+N|Bogura|Adamdighi|Adamdighi
+N|Bogura|Adamdighi|Kundagram
+N|Bogura|Adamdighi|Chapapur
+N|Bogura|Adamdighi|Shantahar
+N|Bogura|Nandigram|Burail
+N|Bogura|Nandigram|Nandigram
+N|Bogura|Nandigram|Bhatra
+N|Bogura|Nandigram|Thalta Majhgram
+N|Bogura|Nandigram|Bhatgram
+N|Bogura|Sonatala|Sonatala
+N|Bogura|Sonatala|Balua
+N|Bogura|Sonatala|Zorgacha
+N|Bogura|Sonatala|Digdair
+N|Bogura|Sonatala|Madhupur
+N|Bogura|Sonatala|Pakulla
+N|Bogura|Sonatala|Tekani Chukinagar
+N|Bogura|Dhunat|Nimgachi
+N|Bogura|Dhunat|Kalerpara
+N|Bogura|Dhunat|Chikashi
+N|Bogura|Dhunat|Gossainbari
+N|Bogura|Dhunat|Bhandarbari
+N|Bogura|Dhunat|Gopalnagar
+N|Bogura|Dhunat|Mothurapur
+N|Bogura|Dhunat|Chowkibari
+N|Bogura|Dhunat|Elangi
+N|Bogura|Dhunat|Dhunat Sadar
+N|Bogura|Gabtali|Baliadighi
+N|Bogura|Gabtali|Dakshinpara
+N|Bogura|Gabtali|Durgahata
+N|Bogura|Gabtali|Kagail
+N|Bogura|Gabtali|Sonarai
+N|Bogura|Gabtali|Rameshwarpur
+N|Bogura|Gabtali|Naruamala
+N|Bogura|Gabtali|Nepaltali
+N|Bogura|Gabtali|Gabtali
+N|Bogura|Gabtali|Mahishaban
+N|Bogura|Gabtali|Nasipur
+N|Bogura|Sherpur|Mirzapur
+N|Bogura|Sherpur|Khamarkandi
+N|Bogura|Sherpur|Garidaha
+N|Bogura|Sherpur|Kusumbi
+N|Bogura|Sherpur|Bishalpur
+N|Bogura|Sherpur|Shimabari
+N|Bogura|Sherpur|Shahbondegi
+N|Bogura|Sherpur|Sughat
+N|Bogura|Sherpur|Khanpur
+N|Bogura|Sherpur|Bhabanipur
+N|Bogura|Shibganj|Moidanhatta
+N|Bogura|Shibganj|Kichok
+N|Bogura|Shibganj|Atmul
+N|Bogura|Shibganj|Pirob
+N|Bogura|Shibganj|Majhihatta
+N|Bogura|Shibganj|Buriganj
+N|Bogura|Shibganj|Bihar
+N|Bogura|Shibganj|Shibganj
+N|Bogura|Shibganj|Deuly
+N|Bogura|Shibganj|Sayedpur
+N|Bogura|Shibganj|Mokamtala
+N|Bogura|Shibganj|Raynagar
+N|Rajshahi|Paba|Darsanpara
+N|Rajshahi|Paba|Hujuripara
+N|Rajshahi|Paba|Damkura
+N|Rajshahi|Paba|Horipur
+N|Rajshahi|Paba|Horogram
+N|Rajshahi|Paba|Harian
+N|Rajshahi|Paba|Borgachi
+N|Rajshahi|Paba|Parila
+N|Rajshahi|Durgapur|Naopara
+N|Rajshahi|Durgapur|Kismatgankoir
+N|Rajshahi|Durgapur|Pananagar
+N|Rajshahi|Durgapur|Deluabari
+N|Rajshahi|Durgapur|Jhaluka
+N|Rajshahi|Durgapur|Maria
+N|Rajshahi|Durgapur|Joynogor
+N|Rajshahi|Mohanpur|Dhuroil
+N|Rajshahi|Mohanpur|Ghasigram
+N|Rajshahi|Mohanpur|Raighati
+N|Rajshahi|Mohanpur|Mougachi
+N|Rajshahi|Mohanpur|Baksimoil
+N|Rajshahi|Mohanpur|Jahanabad
+N|Rajshahi|Charghat|Yousufpur
+N|Rajshahi|Charghat|Solua
+N|Rajshahi|Charghat|Sardah
+N|Rajshahi|Charghat|Nimpara
+N|Rajshahi|Charghat|Charghat
+N|Rajshahi|Charghat|Vialuxmipur
+N|Rajshahi|Puthia|Puthia
+N|Rajshahi|Puthia|Belpukuria
+N|Rajshahi|Puthia|Baneswar
+N|Rajshahi|Puthia|Valukgachi
+N|Rajshahi|Puthia|Shilmaria
+N|Rajshahi|Puthia|Jewpara
+N|Rajshahi|Bagha|Bajubagha
+N|Rajshahi|Bagha|Gorgori
+N|Rajshahi|Bagha|Pakuria
+N|Rajshahi|Bagha|Monigram
+N|Rajshahi|Bagha|Bausa
+N|Rajshahi|Bagha|Arani
+N|Rajshahi|Godagari|Godagari
+N|Rajshahi|Godagari|Mohonpur
+N|Rajshahi|Godagari|Pakri
+N|Rajshahi|Godagari|Risikul
+N|Rajshahi|Godagari|Gogram
+N|Rajshahi|Godagari|Matikata
+N|Rajshahi|Godagari|Dewpara
+N|Rajshahi|Godagari|Basudebpur
+N|Rajshahi|Godagari|Asariadaha
+N|Rajshahi|Tanore|Kalma
+N|Rajshahi|Tanore|Badhair
+N|Rajshahi|Tanore|Panchandar
+N|Rajshahi|Tanore|Saranjai
+N|Rajshahi|Tanore|Talondo
+N|Rajshahi|Tanore|Kamargaon
+N|Rajshahi|Tanore|Chanduria
+N|Rajshahi|Bagmara|Gobindopara
+N|Rajshahi|Bagmara|Nordas
+N|Rajshahi|Bagmara|Dippur
+N|Rajshahi|Bagmara|Borobihanoli
+N|Rajshahi|Bagmara|Auchpara
+N|Rajshahi|Bagmara|Sreepur
+N|Rajshahi|Bagmara|Basupara
+N|Rajshahi|Bagmara|Kacharikoalipara
+N|Rajshahi|Bagmara|Suvodanga
+N|Rajshahi|Bagmara|Mariaup
+N|Rajshahi|Bagmara|Ganipur
+N|Rajshahi|Bagmara|Zhikara
+N|Rajshahi|Bagmara|Gualkandi
+N|Rajshahi|Bagmara|Hamirkutsa
+N|Rajshahi|Bagmara|Jogipara
+N|Rajshahi|Bagmara|Sonadanga
+N|Natore|Natore Sadar|Brahmapur
+N|Natore|Natore Sadar|Madhnagar
+N|Natore|Natore Sadar|Khajura
+N|Natore|Natore Sadar|Piprul
+N|Natore|Natore Sadar|Biprobelghoria
+N|Natore|Natore Sadar|Chhatni
+N|Natore|Natore Sadar|Tebaria
+N|Natore|Natore Sadar|Dighapatia
+N|Natore|Natore Sadar|Luxmipurkholabaria
+N|Natore|Natore Sadar|Barahorispur
+N|Natore|Natore Sadar|Kaphuria
+N|Natore|Natore Sadar|Halsa
+N|Natore|Singra|Sukash
+N|Natore|Singra|Dahia
+N|Natore|Singra|Italy
+N|Natore|Singra|Kalam
+N|Natore|Singra|Chamari
+N|Natore|Singra|Hatiandaha
+N|Natore|Singra|Lalore
+N|Natore|Singra|Sherkole
+N|Natore|Singra|Tajpur
+N|Natore|Singra|Chaugram
+N|Natore|Singra|Chhatardighi
+N|Natore|Singra|Ramanandakhajura
+N|Natore|Baraigram|Joari
+N|Natore|Baraigram|Baraigram
+N|Natore|Baraigram|Zonail
+N|Natore|Baraigram|Nagor
+N|Natore|Baraigram|Majgoan
+N|Natore|Baraigram|Gopalpur
+N|Natore|Baraigram|Chandai
+N|Natore|Bagatipara|Panka
+N|Natore|Bagatipara|Jamnagor
+N|Natore|Bagatipara|Bagatipara
+N|Natore|Bagatipara|Dayarampur
+N|Natore|Bagatipara|Faguardiar
+N|Natore|Lalpur|Lalpur
+N|Natore|Lalpur|Iswardi
+N|Natore|Lalpur|Chongdhupoil
+N|Natore|Lalpur|Arbab
+N|Natore|Lalpur|Bilmaria
+N|Natore|Lalpur|Duaria
+N|Natore|Lalpur|Oalia
+N|Natore|Lalpur|Durduria
+N|Natore|Lalpur|Arjunpur
+N|Natore|Lalpur|Kadimchilan
+N|Natore|Gurudaspur|Nazirpur
+N|Natore|Gurudaspur|Biaghat
+N|Natore|Gurudaspur|Khubjipur
+N|Natore|Gurudaspur|Dharabarisha
+N|Natore|Gurudaspur|Moshindha
+N|Natore|Gurudaspur|Chapila
+N|Joypurhat|Akkelpur|Rukindipur
+N|Joypurhat|Akkelpur|Sonamukhi
+N|Joypurhat|Akkelpur|Tilakpur
+N|Joypurhat|Akkelpur|Raikali
+N|Joypurhat|Akkelpur|Gopinathpur
+N|Joypurhat|Kalai|Matrai
+N|Joypurhat|Kalai|Ahammedabad
+N|Joypurhat|Kalai|Punot
+N|Joypurhat|Kalai|Zindarpur
+N|Joypurhat|Kalai|Udaipur
+N|Joypurhat|Khetlal|Alampur
+N|Joypurhat|Khetlal|Borail
+N|Joypurhat|Khetlal|Tulshiganga
+N|Joypurhat|Khetlal|Mamudpur
+N|Joypurhat|Khetlal|Boratara
+N|Joypurhat|Panchbibi|Bagjana
+N|Joypurhat|Panchbibi|Dharanji
+N|Joypurhat|Panchbibi|Aymarasulpur
+N|Joypurhat|Panchbibi|Balighata
+N|Joypurhat|Panchbibi|Atapur
+N|Joypurhat|Panchbibi|Mohammadpur
+N|Joypurhat|Panchbibi|Aolai
+N|Joypurhat|Panchbibi|Kusumba
+N|Joypurhat|Joypurhat Sadar|Amdai
+N|Joypurhat|Joypurhat Sadar|Bamb
+N|Joypurhat|Joypurhat Sadar|Dogachi
+N|Joypurhat|Joypurhat Sadar|Puranapail
+N|Joypurhat|Joypurhat Sadar|Jamalpur
+N|Joypurhat|Joypurhat Sadar|Chakborkat
+N|Joypurhat|Joypurhat Sadar|Mohammadabad
+N|Joypurhat|Joypurhat Sadar|Dhalahar
+N|Joypurhat|Joypurhat Sadar|Bhadsha
+N|Chapainababganj|Chapainawabganj Sadar|Alatuli
+N|Chapainababganj|Chapainawabganj Sadar|Baroghoria
+N|Chapainababganj|Chapainawabganj Sadar|Moharajpur
+N|Chapainababganj|Chapainawabganj Sadar|Ranihati
+N|Chapainababganj|Chapainawabganj Sadar|Baliadanga
+N|Chapainababganj|Chapainawabganj Sadar|Gobratola
+N|Chapainababganj|Chapainawabganj Sadar|Jhilim
+N|Chapainababganj|Chapainawabganj Sadar|Char Anupnagar
+N|Chapainababganj|Chapainawabganj Sadar|Debinagar
+N|Chapainababganj|Chapainawabganj Sadar|Shahjahanpur
+N|Chapainababganj|Chapainawabganj Sadar|Islampur
+N|Chapainababganj|Chapainawabganj Sadar|Charbagdanga
+N|Chapainababganj|Chapainawabganj Sadar|Narayanpur
+N|Chapainababganj|Chapainawabganj Sadar|Sundarpur
+N|Chapainababganj|Gomastapur|Radhanagar
+N|Chapainababganj|Gomastapur|Rahanpur
+N|Chapainababganj|Gomastapur|Boalia
+N|Chapainababganj|Gomastapur|Bangabari
+N|Chapainababganj|Gomastapur|Parbotipur
+N|Chapainababganj|Gomastapur|Chowdala
+N|Chapainababganj|Gomastapur|Gomostapur
+N|Chapainababganj|Gomastapur|Alinagar
+N|Chapainababganj|Nachole|Fhotepur
+N|Chapainababganj|Nachole|Kosba
+N|Chapainababganj|Nachole|Nezampur
+N|Chapainababganj|Nachole|Nachol
+N|Chapainababganj|Bholahat|Bholahat
+N|Chapainababganj|Bholahat|Jambaria
+N|Chapainababganj|Bholahat|Gohalbari
+N|Chapainababganj|Bholahat|Daldoli
+N|Chapainababganj|Shibganj|Binodpur
+N|Chapainababganj|Shibganj|Chakkirti
+N|Chapainababganj|Shibganj|Daipukuria
+N|Chapainababganj|Shibganj|Dhainagar
+N|Chapainababganj|Shibganj|Durlovpur
+N|Chapainababganj|Shibganj|Ghorapakhia
+N|Chapainababganj|Shibganj|Mobarakpur
+N|Chapainababganj|Shibganj|Monakasha
+N|Chapainababganj|Shibganj|Noyalavanga
+N|Chapainababganj|Shibganj|Panka
+N|Chapainababganj|Shibganj|Chatrajitpur
+N|Chapainababganj|Shibganj|Shahabajpur
+N|Chapainababganj|Shibganj|Shyampur
+N|Chapainababganj|Shibganj|Kansat
+N|Chapainababganj|Shibganj|Ujirpur
+N|Naogaon|Mahadebpur|1nomohadevpur
+N|Naogaon|Mahadebpur|Hatur
+N|Naogaon|Mahadebpur|Khajur
+N|Naogaon|Mahadebpur|Chandas
+N|Naogaon|Mahadebpur|Enayetpur
+N|Naogaon|Mahadebpur|Sofapur
+N|Naogaon|Mahadebpur|Uttargram
+N|Naogaon|Mahadebpur|Cheragpur
+N|Naogaon|Mahadebpur|Vimpur
+N|Naogaon|Mahadebpur|Roygon
+N|Naogaon|Badalgachhi|Badalgachi
+N|Naogaon|Badalgachhi|Mothurapur
+N|Naogaon|Badalgachhi|Paharpur
+N|Naogaon|Badalgachhi|Mithapur
+N|Naogaon|Badalgachhi|Kola
+N|Naogaon|Badalgachhi|Bilashbari
+N|Naogaon|Badalgachhi|Adhaipur
+N|Naogaon|Badalgachhi|Balubhara
+N|Naogaon|Patnitala|Patnitala
+N|Naogaon|Patnitala|Nirmail
+N|Naogaon|Patnitala|Dibar
+N|Naogaon|Patnitala|Akbarpur
+N|Naogaon|Patnitala|Matindar
+N|Naogaon|Patnitala|Krishnapur
+N|Naogaon|Patnitala|Patichrara
+N|Naogaon|Patnitala|Nazipur
+N|Naogaon|Patnitala|Ghasnagar
+N|Naogaon|Patnitala|Amair
+N|Naogaon|Patnitala|Shihara
+N|Naogaon|Dhamoirhat|Dhamoirhat
+N|Naogaon|Dhamoirhat|Alampur
+N|Naogaon|Dhamoirhat|Umar
+N|Naogaon|Dhamoirhat|Aranagar
+N|Naogaon|Dhamoirhat|Jahanpur
+N|Naogaon|Dhamoirhat|Isabpur
+N|Naogaon|Dhamoirhat|Khelna
+N|Naogaon|Dhamoirhat|Agradigun
+N|Naogaon|Niamatpur|Hajinagar
+N|Naogaon|Niamatpur|Chandannagar
+N|Naogaon|Niamatpur|Bhabicha
+N|Naogaon|Niamatpur|Niamatpur
+N|Naogaon|Niamatpur|Rasulpur
+N|Naogaon|Niamatpur|Paroil
+N|Naogaon|Niamatpur|Sremantapur
+N|Naogaon|Niamatpur|Bahadurpur
+N|Naogaon|Manda|Varsho
+N|Naogaon|Manda|Valain
+N|Naogaon|Manda|Paranpur
+N|Naogaon|Manda|Manda
+N|Naogaon|Manda|Goneshpur
+N|Naogaon|Manda|Moinom
+N|Naogaon|Manda|Proshadpur
+N|Naogaon|Manda|Kosomba
+N|Naogaon|Manda|Tetulia
+N|Naogaon|Manda|Nurullabad
+N|Naogaon|Manda|Kalikapur
+N|Naogaon|Manda|Kashopara
+N|Naogaon|Manda|Koshob
+N|Naogaon|Manda|Bisnopur
+N|Naogaon|Atrai|Shahagola
+N|Naogaon|Atrai|Bhonpara
+N|Naogaon|Atrai|Ahsanganj
+N|Naogaon|Atrai|Panchupur
+N|Naogaon|Atrai|Bisha
+N|Naogaon|Atrai|Maniary
+N|Naogaon|Atrai|Kalikapur
+N|Naogaon|Atrai|Hatkalupara
+N|Naogaon|Raninagar|Khatteshawr
+N|Naogaon|Raninagar|Kashimpur
+N|Naogaon|Raninagar|Gona
+N|Naogaon|Raninagar|Paroil
+N|Naogaon|Raninagar|Borgoca
+N|Naogaon|Raninagar|Kaligram
+N|Naogaon|Raninagar|Ekdala
+N|Naogaon|Raninagar|Mirat
+N|Naogaon|Naogaon Sadar|Barshail
+N|Naogaon|Naogaon Sadar|Kritipur
+N|Naogaon|Naogaon Sadar|Baktiarpur
+N|Naogaon|Naogaon Sadar|Tilakpur
+N|Naogaon|Naogaon Sadar|Hapaniya
+N|Naogaon|Naogaon Sadar|Dubalhati
+N|Naogaon|Naogaon Sadar|Boalia
+N|Naogaon|Naogaon Sadar|Hashaigari
+N|Naogaon|Naogaon Sadar|Chandipur
+N|Naogaon|Naogaon Sadar|Bolihar
+N|Naogaon|Naogaon Sadar|Shekerpur
+N|Naogaon|Naogaon Sadar|Shailgachhi
+N|Naogaon|Porsha|Nitpur
+N|Naogaon|Porsha|Tetulia
+N|Naogaon|Porsha|Chhaor
+N|Naogaon|Porsha|Ganguria
+N|Naogaon|Porsha|Ghatnagar
+N|Naogaon|Porsha|Moshidpur
+N|Naogaon|Sapahar|Sapahar
+N|Naogaon|Sapahar|Tilna
+N|Naogaon|Sapahar|Aihai
+N|Naogaon|Sapahar|Shironti
+N|Naogaon|Sapahar|Goala
+N|Naogaon|Sapahar|Patari
+N|Jashore|Manirampur|Nehalpur
+N|Jashore|Manirampur|Hariharnagar
+N|Jashore|Manirampur|Haridaskati
+N|Jashore|Manirampur|Shyamkur
+N|Jashore|Manirampur|Rohita
+N|Jashore|Manirampur|Maswimnagar
+N|Jashore|Manirampur|Manoharpur
+N|Jashore|Manirampur|Manirampur
+N|Jashore|Manirampur|Bhojgati
+N|Jashore|Manirampur|Durbadanga
+N|Jashore|Manirampur|Dhakuria
+N|Jashore|Manirampur|Jhanpa
+N|Jashore|Manirampur|Chaluahati
+N|Jashore|Manirampur|Khedapara
+N|Jashore|Manirampur|Khanpur
+N|Jashore|Manirampur|Kultia
+N|Jashore|Manirampur|Kashimnagar
+N|Jashore|Abhaynagar|Baghutia
+N|Jashore|Abhaynagar|Chalishia
+N|Jashore|Abhaynagar|Sundoli
+N|Jashore|Abhaynagar|Siddhipasha
+N|Jashore|Abhaynagar|Sreedharpur
+N|Jashore|Abhaynagar|Subharara
+N|Jashore|Abhaynagar|Prambag
+N|Jashore|Abhaynagar|Payra
+N|Jashore|Bagharpara|Jaharpur
+N|Jashore|Bagharpara|Jamdia
+N|Jashore|Bagharpara|Darajhat
+N|Jashore|Bagharpara|Dhalgram
+N|Jashore|Bagharpara|Narikelbaria
+N|Jashore|Bagharpara|Bandabilla
+N|Jashore|Bagharpara|Basuari
+N|Jashore|Bagharpara|Roypur
+N|Jashore|Bagharpara|Dohakula
+N|Jashore|Chaugachha|Chougachha
+N|Jashore|Chaugachha|Jagadishpur
+N|Jashore|Chaugachha|Dhuliani
+N|Jashore|Chaugachha|Narayanpur
+N|Jashore|Chaugachha|Patibila
+N|Jashore|Chaugachha|Pashapole
+N|Jashore|Chaugachha|Fulsara
+N|Jashore|Chaugachha|Singhajhuli
+N|Jashore|Chaugachha|Sukpukhuria
+N|Jashore|Chaugachha|Swarupdaha
+N|Jashore|Chaugachha|Hakimpur
+N|Jashore|Jhikargachha|Gangananda
+N|Jashore|Jhikargachha|Gadkhali
+N|Jashore|Jhikargachha|Jhikargachha
+N|Jashore|Jhikargachha|Nabharan
+N|Jashore|Jhikargachha|Nibaskhola
+N|Jashore|Jhikargachha|Panisara
+N|Jashore|Jhikargachha|Bankra
+N|Jashore|Jhikargachha|Shankarpur
+N|Jashore|Jhikargachha|Shimulia
+N|Jashore|Jhikargachha|Hajirbagh
+N|Jashore|Jhikargachha|Magura
+N|Jashore|Keshabpur|Sufalakati
+N|Jashore|Keshabpur|Sagardari
+N|Jashore|Keshabpur|Majidpur
+N|Jashore|Keshabpur|Mongolkot
+N|Jashore|Keshabpur|Bidyanandakati
+N|Jashore|Keshabpur|Panjia
+N|Jashore|Keshabpur|Trimohini
+N|Jashore|Keshabpur|Gaurighona
+N|Jashore|Keshabpur|Keshabpur
+N|Jashore|Jashore Sadar|Lebutala
+N|Jashore|Jashore Sadar|Ichhali
+N|Jashore|Jashore Sadar|Arabpur
+N|Jashore|Jashore Sadar|Upasahar
+N|Jashore|Jashore Sadar|Kachua
+N|Jashore|Jashore Sadar|Kashimpur
+N|Jashore|Jashore Sadar|Chanchra
+N|Jashore|Jashore Sadar|Churamankati
+N|Jashore|Jashore Sadar|Narendrapur
+N|Jashore|Jashore Sadar|Noapara
+N|Jashore|Jashore Sadar|Fathehpur
+N|Jashore|Jashore Sadar|Basundia
+N|Jashore|Jashore Sadar|Ramnagar
+N|Jashore|Jashore Sadar|Haibatpur
+N|Jashore|Jashore Sadar|Dearamodel
+N|Jashore|Sharsha|Ulshi
+N|Jashore|Sharsha|Sharsha
+N|Jashore|Sharsha|Lakshmanpur
+N|Jashore|Sharsha|Benapole
+N|Jashore|Sharsha|Bahadurpur
+N|Jashore|Sharsha|Bagachra
+N|Jashore|Sharsha|Putkhali
+N|Jashore|Sharsha|Nizampur
+N|Jashore|Sharsha|Dihi
+N|Jashore|Sharsha|Goga
+N|Jashore|Sharsha|Kayba
+N|Satkhira|Ashashuni|Anulia
+N|Satkhira|Ashashuni|Assasuni
+N|Satkhira|Ashashuni|Kadakati
+N|Satkhira|Ashashuni|Kulla
+N|Satkhira|Ashashuni|Khajra
+N|Satkhira|Ashashuni|Durgapur
+N|Satkhira|Ashashuni|Pratapnagar
+N|Satkhira|Ashashuni|Budhhata
+N|Satkhira|Ashashuni|Baradal
+N|Satkhira|Ashashuni|Sreeula
+N|Satkhira|Ashashuni|Sobhnali
+N|Satkhira|Debhata|Kulia
+N|Satkhira|Debhata|Debhata
+N|Satkhira|Debhata|Noapara
+N|Satkhira|Debhata|Parulia
+N|Satkhira|Debhata|Sakhipur
+N|Satkhira|Kalaroa|Kushadanga
+N|Satkhira|Kalaroa|Keralkata
+N|Satkhira|Kalaroa|Keragachhi
+N|Satkhira|Kalaroa|Kaila
+N|Satkhira|Kalaroa|Jallabad
+N|Satkhira|Kalaroa|Jogikhali
+N|Satkhira|Kalaroa|Langaljhara
+N|Satkhira|Kalaroa|Sonabaria
+N|Satkhira|Kalaroa|Helatala
+N|Satkhira|Kalaroa|Chandanpur
+N|Satkhira|Kalaroa|Deara
+N|Satkhira|Kalaroa|Joynagar
+N|Satkhira|Satkhira Sadar|Shibpur
+N|Satkhira|Satkhira Sadar|Labsa
+N|Satkhira|Satkhira Sadar|Bhomra
+N|Satkhira|Satkhira Sadar|Brahmarajpur
+N|Satkhira|Satkhira Sadar|Balli
+N|Satkhira|Satkhira Sadar|Banshdaha
+N|Satkhira|Satkhira Sadar|Baikari
+N|Satkhira|Satkhira Sadar|Fingri
+N|Satkhira|Satkhira Sadar|Dhulihar
+N|Satkhira|Satkhira Sadar|Jhaudanga
+N|Satkhira|Satkhira Sadar|Ghona
+N|Satkhira|Satkhira Sadar|Kuskhali
+N|Satkhira|Satkhira Sadar|Alipur
+N|Satkhira|Satkhira Sadar|Agardari
+N|Satkhira|Shyamnagar|Atulia
+N|Satkhira|Shyamnagar|Ishwaripur
+N|Satkhira|Shyamnagar|Kaikhali
+N|Satkhira|Shyamnagar|Kashimari
+N|Satkhira|Shyamnagar|Nurnagar
+N|Satkhira|Shyamnagar|Padmapukur
+N|Satkhira|Shyamnagar|Burigoalini
+N|Satkhira|Shyamnagar|Bhurulia
+N|Satkhira|Shyamnagar|Munshiganj
+N|Satkhira|Shyamnagar|Ramjannagar
+N|Satkhira|Shyamnagar|Shyamnagar
+N|Satkhira|Shyamnagar|Gabura
+N|Satkhira|Tala|Sarulia
+N|Satkhira|Tala|Magura
+N|Satkhira|Tala|Nagarghata
+N|Satkhira|Tala|Dhandia
+N|Satkhira|Tala|Tentulia
+N|Satkhira|Tala|Tala
+N|Satkhira|Tala|Jalalpur
+N|Satkhira|Tala|Khesra
+N|Satkhira|Tala|Khalishkhali
+N|Satkhira|Tala|Khalilnagar
+N|Satkhira|Tala|Kumira
+N|Satkhira|Tala|Islamkati
+N|Satkhira|Kaliganj|Kushlia
+N|Satkhira|Kaliganj|Champaphul
+N|Satkhira|Kaliganj|Tarali
+N|Satkhira|Kaliganj|Dakshin Sreepur
+N|Satkhira|Kaliganj|Dhalbaria
+N|Satkhira|Kaliganj|Nalta
+N|Satkhira|Kaliganj|Bishnupur
+N|Satkhira|Kaliganj|Bharasimla
+N|Satkhira|Kaliganj|Mathureshpur
+N|Satkhira|Kaliganj|Ratanpur
+N|Satkhira|Kaliganj|Mautala
+N|Satkhira|Kaliganj|Krishnanagar
+N|Meherpur|Mujibnagar|Dariapur
+N|Meherpur|Mujibnagar|Monakhali
+N|Meherpur|Mujibnagar|Bagowan
+N|Meherpur|Mujibnagar|Mohajanpur
+N|Meherpur|Meherpur Sadar|Amjhupi
+N|Meherpur|Meherpur Sadar|Pirojpur
+N|Meherpur|Meherpur Sadar|Kutubpur
+N|Meherpur|Meherpur Sadar|Amdah
+N|Meherpur|Meherpur Sadar|Buripota
+N|Meherpur|Gangni|Tentulbaria
+N|Meherpur|Gangni|Kazipur
+N|Meherpur|Gangni|Bamondi
+N|Meherpur|Gangni|Motmura
+N|Meherpur|Gangni|Sholotaka
+N|Meherpur|Gangni|Shaharbati
+N|Meherpur|Gangni|Dhankolla
+N|Meherpur|Gangni|Raipur
+N|Meherpur|Gangni|Kathuli
+N|Narail|Narail Sadar|Sheikhati
+N|Narail|Narail Sadar|Tularampur
+N|Narail|Narail Sadar|Kalora
+N|Narail|Narail Sadar|Shahabad
+N|Narail|Narail Sadar|Bashgram
+N|Narail|Narail Sadar|Habokhali
+N|Narail|Narail Sadar|Maijpara
+N|Narail|Narail Sadar|Bisali
+N|Narail|Narail Sadar|Chandiborpur
+N|Narail|Narail Sadar|Bhadrabila
+N|Narail|Narail Sadar|Auria
+N|Narail|Narail Sadar|Singasholpur
+N|Narail|Narail Sadar|Mulia
+N|Narail|Lohagara|Lohagora
+N|Narail|Lohagara|Kashipur
+N|Narail|Lohagara|Naldi
+N|Narail|Lohagara|Noagram
+N|Narail|Lohagara|Lahuria
+N|Narail|Lohagara|Mallikpur
+N|Narail|Lohagara|Salnagar
+N|Narail|Lohagara|Lakshmipasha
+N|Narail|Lohagara|Joypur
+N|Narail|Lohagara|Kotakol
+N|Narail|Lohagara|Digholia
+N|Narail|Lohagara|Itna
+N|Narail|Kalia|Jaynagor
+N|Narail|Kalia|Pahordanga
+N|Narail|Kalia|Babrahasla
+N|Narail|Kalia|Salamabad
+N|Narail|Kalia|Baioshona
+N|Narail|Kalia|Chacuri
+N|Narail|Kalia|Hamidpur
+N|Narail|Kalia|Peroli
+N|Narail|Kalia|Khashial
+N|Narail|Kalia|Purulia
+N|Narail|Kalia|Kalabaria
+N|Narail|Kalia|Mauli
+N|Narail|Kalia|Boronaleliasabad
+N|Narail|Kalia|Panchgram
+N|Chuadanga|Chuadanga Sadar|Alukdia
+N|Chuadanga|Chuadanga Sadar|Mominpur
+N|Chuadanga|Chuadanga Sadar|Titudah
+N|Chuadanga|Chuadanga Sadar|Shankarchandra
+N|Chuadanga|Chuadanga Sadar|Begumpur
+N|Chuadanga|Chuadanga Sadar|Kutubpur
+N|Chuadanga|Chuadanga Sadar|Padmabila
+N|Chuadanga|Alamdanga|Bhangbaria
+N|Chuadanga|Alamdanga|Baradi
+N|Chuadanga|Alamdanga|Gangni
+N|Chuadanga|Alamdanga|Khadimpur
+N|Chuadanga|Alamdanga|Jehala
+N|Chuadanga|Alamdanga|Belgachi
+N|Chuadanga|Alamdanga|Dauki
+N|Chuadanga|Alamdanga|Jamjami
+N|Chuadanga|Alamdanga|Nagdah
+N|Chuadanga|Alamdanga|Kashkorara
+N|Chuadanga|Alamdanga|Chitla
+N|Chuadanga|Alamdanga|Kalidashpur
+N|Chuadanga|Alamdanga|Kumari
+N|Chuadanga|Alamdanga|Hardi
+N|Chuadanga|Alamdanga|Ailhash
+N|Chuadanga|Damurhuda|Damurhuda
+N|Chuadanga|Damurhuda|Karpashdanga
+N|Chuadanga|Damurhuda|Natipota
+N|Chuadanga|Damurhuda|Hawli
+N|Chuadanga|Damurhuda|Kurulgachhi
+N|Chuadanga|Damurhuda|Perkrishnopur Madna
+N|Chuadanga|Damurhuda|Juranpur
+N|Chuadanga|Jibannagar|Uthali
+N|Chuadanga|Jibannagar|Andulbaria
+N|Chuadanga|Jibannagar|Banka
+N|Chuadanga|Jibannagar|Shimanto
+N|Chuadanga|Jibannagar|Raypur
+N|Chuadanga|Jibannagar|Hasadah
+N|Kushtia|Kushtia Sadar|Hatash Haripur
+N|Kushtia|Kushtia Sadar|Barkhada
+N|Kushtia|Kushtia Sadar|Mazampur
+N|Kushtia|Kushtia Sadar|Bottail
+N|Kushtia|Kushtia Sadar|Alampur
+N|Kushtia|Kushtia Sadar|Ziaraakhi
+N|Kushtia|Kushtia Sadar|Ailchara
+N|Kushtia|Kushtia Sadar|Patikabari
+N|Kushtia|Kushtia Sadar|Jhaudia
+N|Kushtia|Kushtia Sadar|Ujangram
+N|Kushtia|Kushtia Sadar|Abdulpur
+N|Kushtia|Kushtia Sadar|Harinarayanpur
+N|Kushtia|Kushtia Sadar|Monohardia
+N|Kushtia|Kushtia Sadar|Goswami Durgapur
+N|Kushtia|Kumarkhali|Kaya
+N|Kushtia|Kumarkhali|Jagonnathpur
+N|Kushtia|Kumarkhali|Sadki
+N|Kushtia|Kumarkhali|Shelaidah
+N|Kushtia|Kumarkhali|Nandolalpur
+N|Kushtia|Kumarkhali|Chapra
+N|Kushtia|Kumarkhali|Bagulat
+N|Kushtia|Kumarkhali|Jaduboyra
+N|Kushtia|Kumarkhali|Chadpur
+N|Kushtia|Kumarkhali|Panti
+N|Kushtia|Kumarkhali|Charsadipur
+N|Kushtia|Khoksa|Khoksa
+N|Kushtia|Khoksa|Osmanpur
+N|Kushtia|Khoksa|Janipur
+N|Kushtia|Khoksa|Shimulia
+N|Kushtia|Khoksa|Joyntihazra
+N|Kushtia|Khoksa|Ambaria
+N|Kushtia|Khoksa|Bethbaria
+N|Kushtia|Khoksa|Shomospur
+N|Kushtia|Khoksa|Gopgram
+N|Kushtia|Mirpur|Chithalia
+N|Kushtia|Mirpur|Bahalbaria
+N|Kushtia|Mirpur|Talbaria
+N|Kushtia|Mirpur|Baruipara
+N|Kushtia|Mirpur|Fulbaria
+N|Kushtia|Mirpur|Amla
+N|Kushtia|Mirpur|Sadarpur
+N|Kushtia|Mirpur|Chhatian
+N|Kushtia|Mirpur|Poradaha
+N|Kushtia|Mirpur|Kursha
+N|Kushtia|Mirpur|Ambaria
+N|Kushtia|Mirpur|Dhubail
+N|Kushtia|Mirpur|Malihad
+N|Kushtia|Daulatpur|Daulatpur
+N|Kushtia|Daulatpur|Adabaria
+N|Kushtia|Daulatpur|Hogolbaria
+N|Kushtia|Daulatpur|Boalia
+N|Kushtia|Daulatpur|Philipnagor
+N|Kushtia|Daulatpur|Aria
+N|Kushtia|Daulatpur|Khalishakundi
+N|Kushtia|Daulatpur|Chilmary
+N|Kushtia|Daulatpur|Mothurapur
+N|Kushtia|Daulatpur|Pragpur
+N|Kushtia|Daulatpur|Piarpur
+N|Kushtia|Daulatpur|Moricha
+N|Kushtia|Daulatpur|Refaitpur
+N|Kushtia|Daulatpur|Ramkrishnopur
+N|Kushtia|Bheramara|Dharampur
+N|Kushtia|Bheramara|Bahirchar
+N|Kushtia|Bheramara|Mukarimpur
+N|Kushtia|Bheramara|Juniadah
+N|Kushtia|Bheramara|Chandgram
+N|Kushtia|Bheramara|Bahadurpur
+N|Magura|Shalikha|Dhaneshwargati
+N|Magura|Shalikha|Talkhari
+N|Magura|Shalikha|Arpara
+N|Magura|Shalikha|Shatakhali
+N|Magura|Shalikha|Shalikha
+N|Magura|Shalikha|Bunagati
+N|Magura|Shalikha|Gongarampur
+N|Magura|Sreepur|Goyespur
+N|Magura|Sreepur|Sreekol
+N|Magura|Sreepur|Dariapur
+N|Magura|Sreepur|Kadirpara
+N|Magura|Sreepur|Shobdalpur
+N|Magura|Sreepur|Sreepur
+N|Magura|Sreepur|Nakol
+N|Magura|Sreepur|Amalshar
+N|Magura|Magura Sadar|Hazipur
+N|Magura|Magura Sadar|Atharokhada
+N|Magura|Magura Sadar|Kosundi
+N|Magura|Magura Sadar|Bogia
+N|Magura|Magura Sadar|Hazrapur
+N|Magura|Magura Sadar|Raghobdair
+N|Magura|Magura Sadar|Jagdal
+N|Magura|Magura Sadar|Chawlia
+N|Magura|Magura Sadar|Satrijitpur
+N|Magura|Magura Sadar|Baroilpolita
+N|Magura|Magura Sadar|Kuchiamora
+N|Magura|Magura Sadar|Gopalgram
+N|Magura|Magura Sadar|Moghi
+N|Magura|Mohammadpur|Digha
+N|Magura|Mohammadpur|Nohata
+N|Magura|Mohammadpur|Palashbaria
+N|Magura|Mohammadpur|Babukhali
+N|Magura|Mohammadpur|Balidia
+N|Magura|Mohammadpur|Binodpur
+N|Magura|Mohammadpur|Mohammadpur
+N|Magura|Mohammadpur|Rajapur
+N|Khulna|Paikgachha|Horidhali
+N|Khulna|Paikgachha|Goroikhali
+N|Khulna|Paikgachha|Kopilmuni
+N|Khulna|Paikgachha|Lota
+N|Khulna|Paikgachha|Deluti
+N|Khulna|Paikgachha|Loskor
+N|Khulna|Paikgachha|Godaipur
+N|Khulna|Paikgachha|Raruli
+N|Khulna|Paikgachha|Chandkhali
+N|Khulna|Paikgachha|Soladana
+N|Khulna|Phultala|Fultola
+N|Khulna|Phultala|Damodar
+N|Khulna|Phultala|Atra Gilatola
+N|Khulna|Phultala|Jamira
+N|Khulna|Dighalia|Senhati
+N|Khulna|Dighalia|Gajirhat
+N|Khulna|Dighalia|Barakpur
+N|Khulna|Dighalia|Aronghata
+N|Khulna|Dighalia|Jogipol
+N|Khulna|Dighalia|Digholia
+N|Khulna|Rupsa|Aichgati
+N|Khulna|Rupsa|Srifoltola
+N|Khulna|Rupsa|Noihati
+N|Khulna|Rupsa|Tsb
+N|Khulna|Rupsa|Ghatvog
+N|Khulna|Terokhada|Terokhada
+N|Khulna|Terokhada|Chagladoho
+N|Khulna|Terokhada|Barasat
+N|Khulna|Terokhada|Sochiadaho
+N|Khulna|Terokhada|Modhupur
+N|Khulna|Terokhada|Ajgora
+N|Khulna|Dumuria|Dumuria
+N|Khulna|Dumuria|Magurghona
+N|Khulna|Dumuria|Vandarpara
+N|Khulna|Dumuria|Sahos
+N|Khulna|Dumuria|Rudaghora
+N|Khulna|Dumuria|Ghutudia
+N|Khulna|Dumuria|Shovna
+N|Khulna|Dumuria|Khornia
+N|Khulna|Dumuria|Atlia
+N|Khulna|Dumuria|Dhamalia
+N|Khulna|Dumuria|Raghunathpur
+N|Khulna|Dumuria|Rongpur
+N|Khulna|Dumuria|Shorafpur
+N|Khulna|Dumuria|Magurkhali
+N|Khulna|Batiaghata|Botiaghata
+N|Khulna|Batiaghata|Amirpur
+N|Khulna|Batiaghata|Gongarampur
+N|Khulna|Batiaghata|Surkhali
+N|Khulna|Batiaghata|Vandarkot
+N|Khulna|Batiaghata|Baliadanga
+N|Khulna|Batiaghata|Jolma
+N|Khulna|Dacope|Dakop
+N|Khulna|Dacope|Bajua
+N|Khulna|Dacope|Kamarkhola
+N|Khulna|Dacope|Tildanga
+N|Khulna|Dacope|Sutarkhali
+N|Khulna|Dacope|Laudoba
+N|Khulna|Dacope|Pankhali
+N|Khulna|Dacope|Banishanta
+N|Khulna|Dacope|Koilashgonj
+N|Khulna|Koyra|Koyra
+N|Khulna|Koyra|Moharajpur
+N|Khulna|Koyra|Moheswaripur
+N|Khulna|Koyra|North Bedkashi
+N|Khulna|Koyra|South Bedkashi
+N|Khulna|Koyra|Amadi
+N|Khulna|Koyra|Bagali
+N|Bagerhat|Fakirhat|Betaga
+N|Bagerhat|Fakirhat|Lakhpur
+N|Bagerhat|Fakirhat|Fakirhat
+N|Bagerhat|Fakirhat|Bahirdia-Mansa
+N|Bagerhat|Fakirhat|Piljanga
+N|Bagerhat|Fakirhat|Naldha-Mouvhog
+N|Bagerhat|Fakirhat|Mulghar
+N|Bagerhat|Fakirhat|Suvhadia
+N|Bagerhat|Bagerhat Sadar|Karapara
+N|Bagerhat|Bagerhat Sadar|Bamorta
+N|Bagerhat|Bagerhat Sadar|Gotapara
+N|Bagerhat|Bagerhat Sadar|Bishnapur
+N|Bagerhat|Bagerhat Sadar|Baruipara
+N|Bagerhat|Bagerhat Sadar|Jatharapur
+N|Bagerhat|Bagerhat Sadar|Shaitgomboj
+N|Bagerhat|Bagerhat Sadar|Khanpur
+N|Bagerhat|Bagerhat Sadar|Rakhalgachi
+N|Bagerhat|Bagerhat Sadar|Dema
+N|Bagerhat|Mollahat|Udoypur
+N|Bagerhat|Mollahat|Chunkhola
+N|Bagerhat|Mollahat|Gangni
+N|Bagerhat|Mollahat|Kulia
+N|Bagerhat|Mollahat|Gaola
+N|Bagerhat|Mollahat|Kodalia
+N|Bagerhat|Mollahat|Atjuri
+N|Bagerhat|Sharankhola|Dhanshagor
+N|Bagerhat|Sharankhola|Khontakata
+N|Bagerhat|Sharankhola|Rayenda
+N|Bagerhat|Sharankhola|Southkhali
+N|Bagerhat|Rampal|Gouramva
+N|Bagerhat|Rampal|Uzzalkur
+N|Bagerhat|Rampal|Baintala
+N|Bagerhat|Rampal|Rampal
+N|Bagerhat|Rampal|Rajnagar
+N|Bagerhat|Rampal|Hurka
+N|Bagerhat|Rampal|Perikhali
+N|Bagerhat|Rampal|Vospatia
+N|Bagerhat|Rampal|Mollikerbar
+N|Bagerhat|Rampal|Bastoli
+N|Bagerhat|Morelganj|Teligati
+N|Bagerhat|Morelganj|Panchakaran
+N|Bagerhat|Morelganj|Putikhali
+N|Bagerhat|Morelganj|Daibagnyahati
+N|Bagerhat|Morelganj|Ramchandrapur
+N|Bagerhat|Morelganj|Chingrakhali
+N|Bagerhat|Morelganj|Jiudhara
+N|Bagerhat|Morelganj|Hoglapasha
+N|Bagerhat|Morelganj|Banagram
+N|Bagerhat|Morelganj|Balaibunia
+N|Bagerhat|Morelganj|Hoglabunia
+N|Bagerhat|Morelganj|Baharbunia
+N|Bagerhat|Morelganj|Morrelganj
+N|Bagerhat|Morelganj|Khaulia
+N|Bagerhat|Morelganj|Nishanbaria
+N|Bagerhat|Morelganj|Baraikhali
+N|Bagerhat|Kachua|Gojalia
+N|Bagerhat|Kachua|Dhopakhali
+N|Bagerhat|Kachua|Moghia
+N|Bagerhat|Kachua|Kachua
+N|Bagerhat|Kachua|Gopalpur
+N|Bagerhat|Kachua|Raripara
+N|Bagerhat|Kachua|Badhal
+N|Bagerhat|Mongla|Burrirdangga
+N|Bagerhat|Mongla|Mithakhali
+N|Bagerhat|Mongla|Sonailtala
+N|Bagerhat|Mongla|Chadpai
+N|Bagerhat|Mongla|Chila
+N|Bagerhat|Mongla|Sundarban
+N|Bagerhat|Chitalmari|Barobaria
+N|Bagerhat|Chitalmari|Kalatala
+N|Bagerhat|Chitalmari|Hizla
+N|Bagerhat|Chitalmari|Shibpur
+N|Bagerhat|Chitalmari|Chitalmari
+N|Bagerhat|Chitalmari|Charbaniri
+N|Bagerhat|Chitalmari|Shantoshpur
+N|Jhenaidah|Jhenaidah Sadar|Sadhuhati
+N|Jhenaidah|Jhenaidah Sadar|Modhuhati
+N|Jhenaidah|Jhenaidah Sadar|Saganna
+N|Jhenaidah|Jhenaidah Sadar|Halidhani
+N|Jhenaidah|Jhenaidah Sadar|Kumrabaria
+N|Jhenaidah|Jhenaidah Sadar|Ganna
+N|Jhenaidah|Jhenaidah Sadar|Maharazpur
+N|Jhenaidah|Jhenaidah Sadar|Paglakanai
+N|Jhenaidah|Jhenaidah Sadar|Porahati
+N|Jhenaidah|Jhenaidah Sadar|Harishongkorpur
+N|Jhenaidah|Jhenaidah Sadar|Padmakar
+N|Jhenaidah|Jhenaidah Sadar|Dogachhi
+N|Jhenaidah|Jhenaidah Sadar|Furshondi
+N|Jhenaidah|Jhenaidah Sadar|Ghorshal
+N|Jhenaidah|Jhenaidah Sadar|Kalicharanpur
+N|Jhenaidah|Jhenaidah Sadar|Surat
+N|Jhenaidah|Jhenaidah Sadar|Naldanga
+N|Jhenaidah|Shailkupa|Tribeni
+N|Jhenaidah|Shailkupa|Mirzapur
+N|Jhenaidah|Shailkupa|Dignagore
+N|Jhenaidah|Shailkupa|Kancherkol
+N|Jhenaidah|Shailkupa|Sarutia
+N|Jhenaidah|Shailkupa|Hakimpur
+N|Jhenaidah|Shailkupa|Dhaloharachandra
+N|Jhenaidah|Shailkupa|Manoharpur
+N|Jhenaidah|Shailkupa|Bogura
+N|Jhenaidah|Shailkupa|Abaipur
+N|Jhenaidah|Shailkupa|Nityanandapur
+N|Jhenaidah|Shailkupa|Umedpur
+N|Jhenaidah|Shailkupa|Dudshar
+N|Jhenaidah|Shailkupa|Fulhari
+N|Jhenaidah|Harinakundu|Bhayna
+N|Jhenaidah|Harinakundu|Joradah
+N|Jhenaidah|Harinakundu|Taherhuda
+N|Jhenaidah|Harinakundu|Daulatpur
+N|Jhenaidah|Harinakundu|Kapashatia
+N|Jhenaidah|Harinakundu|Falsi
+N|Jhenaidah|Harinakundu|Raghunathpur
+N|Jhenaidah|Harinakundu|Chandpur
+N|Jhenaidah|Kaliganj|Sundarpurdurgapur
+N|Jhenaidah|Kaliganj|Jamal
+N|Jhenaidah|Kaliganj|Kola
+N|Jhenaidah|Kaliganj|Niamatpur
+N|Jhenaidah|Kaliganj|Simla-Rokonpur
+N|Jhenaidah|Kaliganj|Trilochanpur
+N|Jhenaidah|Kaliganj|Raygram
+N|Jhenaidah|Kaliganj|Maliat
+N|Jhenaidah|Kaliganj|Barabazar
+N|Jhenaidah|Kaliganj|Kashtabhanga
+N|Jhenaidah|Kaliganj|Rakhalgachhi
+N|Jhenaidah|Kotchandpur|Sabdalpur
+N|Jhenaidah|Kotchandpur|Dora
+N|Jhenaidah|Kotchandpur|Kushna
+N|Jhenaidah|Kotchandpur|Baluhar
+N|Jhenaidah|Kotchandpur|Elangi
+N|Jhenaidah|Maheshpur|Sbk
+N|Jhenaidah|Maheshpur|Fatepur
+N|Jhenaidah|Maheshpur|Panthapara
+N|Jhenaidah|Maheshpur|Swaruppur
+N|Jhenaidah|Maheshpur|Shyamkur
+N|Jhenaidah|Maheshpur|Nepa
+N|Jhenaidah|Maheshpur|Kazirber
+N|Jhenaidah|Maheshpur|Banshbaria
+N|Jhenaidah|Maheshpur|Jadabpur
+N|Jhenaidah|Maheshpur|Natima
+N|Jhenaidah|Maheshpur|Manderbaria
+N|Jhenaidah|Maheshpur|Azampur
+N|Jhalokati|Jhalokathi Sadar|Basanda
+N|Jhalokati|Jhalokathi Sadar|Binoykati
+N|Jhalokati|Jhalokathi Sadar|Gabharamchandrapur
+N|Jhalokati|Jhalokathi Sadar|Keora
+N|Jhalokati|Jhalokathi Sadar|Kirtipasha
+N|Jhalokati|Jhalokathi Sadar|Nabagram
+N|Jhalokati|Jhalokathi Sadar|Nathullabad
+N|Jhalokati|Jhalokathi Sadar|Ponabalia
+N|Jhalokati|Jhalokathi Sadar|Sekherhat
+N|Jhalokati|Jhalokathi Sadar|Gabkhandhansiri
+N|Jhalokati|Kanthalia|Amua
+N|Jhalokati|Kanthalia|Awrabunia
+N|Jhalokati|Kanthalia|Chenchrirampur
+N|Jhalokati|Kanthalia|Kanthalia
+N|Jhalokati|Kanthalia|Patikhalghata
+N|Jhalokati|Kanthalia|Shaulajalia
+N|Jhalokati|Nalchhity|Subidpur
+N|Jhalokati|Nalchhity|Siddhakati
+N|Jhalokati|Nalchhity|Ranapasha
+N|Jhalokati|Nalchhity|Nachanmohal
+N|Jhalokati|Nalchhity|Mollahat
+N|Jhalokati|Nalchhity|Magar
+N|Jhalokati|Nalchhity|Kusanghal
+N|Jhalokati|Nalchhity|Kulkathi
+N|Jhalokati|Nalchhity|Dapdapia
+N|Jhalokati|Nalchhity|Bharabpasha
+N|Jhalokati|Rajapur|Suktagarh
+N|Jhalokati|Rajapur|Saturia
+N|Jhalokati|Rajapur|Mathbari
+N|Jhalokati|Rajapur|Galua
+N|Jhalokati|Rajapur|Baraia
+N|Jhalokati|Rajapur|Rajapur
+N|Patuakhali|Bauphal|Adabaria
+N|Patuakhali|Bauphal|Bauphal
+N|Patuakhali|Bauphal|Daspara
+N|Patuakhali|Bauphal|Kalaiya
+N|Patuakhali|Bauphal|Nawmala
+N|Patuakhali|Bauphal|Najirpur
+N|Patuakhali|Bauphal|Madanpura
+N|Patuakhali|Bauphal|Boga
+N|Patuakhali|Bauphal|Kanakdia
+N|Patuakhali|Bauphal|Shurjamoni
+N|Patuakhali|Bauphal|Keshabpur
+N|Patuakhali|Bauphal|Dhulia
+N|Patuakhali|Bauphal|Kalisuri
+N|Patuakhali|Bauphal|Kachipara
+N|Patuakhali|Patuakhali Sadar|Laukathi
+N|Patuakhali|Patuakhali Sadar|Lohalia
+N|Patuakhali|Patuakhali Sadar|Kamalapur
+N|Patuakhali|Patuakhali Sadar|Jainkathi
+N|Patuakhali|Patuakhali Sadar|Kalikapur
+N|Patuakhali|Patuakhali Sadar|Badarpur
+N|Patuakhali|Patuakhali Sadar|Itbaria
+N|Patuakhali|Patuakhali Sadar|Marichbunia
+N|Patuakhali|Patuakhali Sadar|Auliapur
+N|Patuakhali|Patuakhali Sadar|Chotobighai
+N|Patuakhali|Patuakhali Sadar|Borobighai
+N|Patuakhali|Patuakhali Sadar|Madarbunia
+N|Patuakhali|Dumki|Pangasia
+N|Patuakhali|Dumki|Muradia
+N|Patuakhali|Dumki|Labukhali
+N|Patuakhali|Dumki|Angaria
+N|Patuakhali|Dumki|Sreerampur
+N|Patuakhali|Dashmina|Bashbaria
+N|Patuakhali|Dashmina|Rangopaldi
+N|Patuakhali|Dashmina|Alipur
+N|Patuakhali|Dashmina|Betagi Shankipur
+N|Patuakhali|Dashmina|Dashmina
+N|Patuakhali|Dashmina|Baharampur
+N|Patuakhali|Kalapara|Chakamaia
+N|Patuakhali|Kalapara|Tiakhali
+N|Patuakhali|Kalapara|Lalua
+N|Patuakhali|Kalapara|Dhankhali
+N|Patuakhali|Kalapara|Mithagonj
+N|Patuakhali|Kalapara|Nilgonj
+N|Patuakhali|Kalapara|Dulaser
+N|Patuakhali|Kalapara|Latachapli
+N|Patuakhali|Kalapara|Mahipur
+N|Patuakhali|Kalapara|Dalbugonj
+N|Patuakhali|Kalapara|Baliatali
+N|Patuakhali|Kalapara|Champapur
+N|Patuakhali|Mirzaganj|Madhabkhali
+N|Patuakhali|Mirzaganj|Mirzaganj
+N|Patuakhali|Mirzaganj|Amragachia
+N|Patuakhali|Mirzaganj|Deuli Subidkhali
+N|Patuakhali|Mirzaganj|Kakrabunia
+N|Patuakhali|Mirzaganj|Majidbaria
+N|Patuakhali|Galachipa|Amkhola
+N|Patuakhali|Galachipa|Golkhali
+N|Patuakhali|Galachipa|Galachipa
+N|Patuakhali|Galachipa|Panpatty
+N|Patuakhali|Galachipa|Ratandi Taltali
+N|Patuakhali|Galachipa|Dakua
+N|Patuakhali|Galachipa|Chiknikandi
+N|Patuakhali|Galachipa|Gazalia
+N|Patuakhali|Galachipa|Charkajol
+N|Patuakhali|Galachipa|Charbiswas
+N|Patuakhali|Galachipa|Bakulbaria
+N|Patuakhali|Galachipa|Kalagachhia
+N|Patuakhali|Rangabali|Rangabali
+N|Patuakhali|Rangabali|Barobaisdia
+N|Patuakhali|Rangabali|Chattobaisdia
+N|Patuakhali|Rangabali|Charmontaz
+N|Patuakhali|Rangabali|Chalitabunia
+N|Pirojpur|Pirojpur Sadar|Shikder Mallik
+N|Pirojpur|Pirojpur Sadar|Kodomtala
+N|Pirojpur|Pirojpur Sadar|Durgapur
+N|Pirojpur|Pirojpur Sadar|Kolakhali
+N|Pirojpur|Pirojpur Sadar|Tona
+N|Pirojpur|Pirojpur Sadar|Shariktola
+N|Pirojpur|Pirojpur Sadar|Shankorpasa
+N|Pirojpur|Nazirpur|Mativangga
+N|Pirojpur|Nazirpur|Malikhali
+N|Pirojpur|Nazirpur|Daulbari Dobra
+N|Pirojpur|Nazirpur|Dirgha
+N|Pirojpur|Nazirpur|Kolardoania
+N|Pirojpur|Nazirpur|Sriramkathi
+N|Pirojpur|Nazirpur|Shakhmatia
+N|Pirojpur|Nazirpur|Nazirpur Sadar
+N|Pirojpur|Nazirpur|Shakharikathi
+N|Pirojpur|Kawkhali|Sayna Rogunathpur
+N|Pirojpur|Kawkhali|Amrazuri
+N|Pirojpur|Kawkhali|Kawkhali Sadar
+N|Pirojpur|Kawkhali|Chirapara
+N|Pirojpur|Kawkhali|Shialkhathi
+N|Pirojpur|Indurkani|Balipara
+N|Pirojpur|Indurkani|Pattashi
+N|Pirojpur|Indurkani|Parerhat
+N|Pirojpur|Bhandaria|Vitabaria
+N|Pirojpur|Bhandaria|Nodmulla
+N|Pirojpur|Bhandaria|Telikhali
+N|Pirojpur|Bhandaria|Ekree
+N|Pirojpur|Bhandaria|Dhaoa
+N|Pirojpur|Bhandaria|Vandaria Sadar
+N|Pirojpur|Bhandaria|Gouripur
+N|Pirojpur|Mathbaria|Tuskhali
+N|Pirojpur|Mathbaria|Dhanisafa
+N|Pirojpur|Mathbaria|Mirukhali
+N|Pirojpur|Mathbaria|Tikikata
+N|Pirojpur|Mathbaria|Betmor Rajpara
+N|Pirojpur|Mathbaria|Amragachia
+N|Pirojpur|Mathbaria|Shapleza
+N|Pirojpur|Mathbaria|Daudkhali
+N|Pirojpur|Mathbaria|Mathbaria
+N|Pirojpur|Mathbaria|Baramasua
+N|Pirojpur|Mathbaria|Haltagulishakhali
+N|Pirojpur|Nesarabad (Swarupkathi)|Boldia
+N|Pirojpur|Nesarabad (Swarupkathi)|Sohagdal
+N|Pirojpur|Nesarabad (Swarupkathi)|Atghorkuriana
+N|Pirojpur|Nesarabad (Swarupkathi)|Jolabari
+N|Pirojpur|Nesarabad (Swarupkathi)|Doyhary
+N|Pirojpur|Nesarabad (Swarupkathi)|Guarekha
+N|Pirojpur|Nesarabad (Swarupkathi)|Somudoykathi
+N|Pirojpur|Nesarabad (Swarupkathi)|Sutiakathi
+N|Pirojpur|Nesarabad (Swarupkathi)|Sarengkathi
+N|Pirojpur|Nesarabad (Swarupkathi)|Shorupkathi
+N|Barishal|Barishal Sadar (Kotwali)|Raipasha Karapur
+N|Barishal|Barishal Sadar (Kotwali)|Kashipur
+N|Barishal|Barishal Sadar (Kotwali)|Charbaria
+N|Barishal|Barishal Sadar (Kotwali)|Shyastabad
+N|Barishal|Barishal Sadar (Kotwali)|Charmonai
+N|Barishal|Barishal Sadar (Kotwali)|Zagua
+N|Barishal|Barishal Sadar (Kotwali)|Charcowa
+N|Barishal|Barishal Sadar (Kotwali)|Chandpura
+N|Barishal|Barishal Sadar (Kotwali)|Tungibaria
+N|Barishal|Barishal Sadar (Kotwali)|Chandramohan
+N|Barishal|Bakerganj|Charamaddi
+N|Barishal|Bakerganj|Charade
+N|Barishal|Bakerganj|Darial
+N|Barishal|Bakerganj|Dudhal
+N|Barishal|Bakerganj|Durgapasha
+N|Barishal|Bakerganj|Faridpur
+N|Barishal|Bakerganj|Kabai
+N|Barishal|Bakerganj|Nalua
+N|Barishal|Bakerganj|Kalashkathi
+N|Barishal|Bakerganj|Garuria
+N|Barishal|Bakerganj|Bharpasha
+N|Barishal|Bakerganj|Rangasree
+N|Barishal|Bakerganj|Padreeshibpur
+N|Barishal|Bakerganj|Niamoti
+N|Barishal|Babuganj|Jahangir Nagar
+N|Barishal|Babuganj|Kaderpur
+N|Barishal|Babuganj|Deherhoti
+N|Barishal|Babuganj|Chandpasha
+N|Barishal|Babuganj|Rahamtpur
+N|Barishal|Babuganj|Madhbpasha
+N|Barishal|Ujirpur|Shatla
+N|Barishal|Ujirpur|Harta
+N|Barishal|Ujirpur|Jalla
+N|Barishal|Ujirpur|Otra
+N|Barishal|Ujirpur|Sholok
+N|Barishal|Ujirpur|Barakhota
+N|Barishal|Ujirpur|Bamrail
+N|Barishal|Ujirpur|Shikerpur Wazirpur
+N|Barishal|Ujirpur|Gouthia
+N|Barishal|Banaripara|Bisharkandi
+N|Barishal|Banaripara|Illuhar
+N|Barishal|Banaripara|Sayedkathi
+N|Barishal|Banaripara|Chakhar
+N|Barishal|Banaripara|Saliabakpur
+N|Barishal|Banaripara|Baishari
+N|Barishal|Banaripara|Banaripara
+N|Barishal|Banaripara|Udykhati
+N|Barishal|Gaurnadi|Khanjapur
+N|Barishal|Gaurnadi|Barthi
+N|Barishal|Gaurnadi|Chandshi
+N|Barishal|Gaurnadi|Mahilara
+N|Barishal|Gaurnadi|Nalchira
+N|Barishal|Gaurnadi|Batajore
+N|Barishal|Gaurnadi|Sarikal
+N|Barishal|Agailjhara|Rajihar
+N|Barishal|Agailjhara|Bakal
+N|Barishal|Agailjhara|Bagdha
+N|Barishal|Agailjhara|Goila
+N|Barishal|Agailjhara|Ratnapur
+N|Barishal|Mehendiganj|Andarmanik
+N|Barishal|Mehendiganj|Lata
+N|Barishal|Mehendiganj|Charakkorea
+N|Barishal|Mehendiganj|Ulania
+N|Barishal|Mehendiganj|Mehendigong
+N|Barishal|Mehendiganj|Biddanandapur
+N|Barishal|Mehendiganj|Bhashanchar
+N|Barishal|Mehendiganj|Jangalia
+N|Barishal|Mehendiganj|Alimabad
+N|Barishal|Mehendiganj|Chandpur
+N|Barishal|Mehendiganj|Darirchar Khajuria
+N|Barishal|Mehendiganj|Gobindapur
+N|Barishal|Mehendiganj|Chargopalpur
+N|Barishal|Muladi|Batamara
+N|Barishal|Muladi|Nazirpur
+N|Barishal|Muladi|Safipur
+N|Barishal|Muladi|Gaschua
+N|Barishal|Muladi|Charkalekha
+N|Barishal|Muladi|Muladi
+N|Barishal|Muladi|Kazirchar
+N|Barishal|Hijla|Harinathpur
+N|Barishal|Hijla|Memania
+N|Barishal|Hijla|Guabaria
+N|Barishal|Hijla|Barjalia
+N|Barishal|Hijla|Hizla Gourabdi
+N|Barishal|Hijla|Dhulkhola
+N|Bhola|Bhola Sadar|Razapur
+N|Bhola|Bhola Sadar|Ilisha
+N|Bhola|Bhola Sadar|Westilisa
+N|Bhola|Bhola Sadar|Kachia
+N|Bhola|Bhola Sadar|Bapta
+N|Bhola|Bhola Sadar|Dhania
+N|Bhola|Bhola Sadar|Shibpur
+N|Bhola|Bhola Sadar|Alinagor
+N|Bhola|Bhola Sadar|Charshamya
+N|Bhola|Bhola Sadar|Vhelumia
+N|Bhola|Bhola Sadar|Vheduria
+N|Bhola|Bhola Sadar|North Digholdi
+N|Bhola|Bhola Sadar|South Digholdi
+N|Bhola|Borhanuddin|Boromanika
+N|Bhola|Borhanuddin|Deula
+N|Bhola|Borhanuddin|Kutuba
+N|Bhola|Borhanuddin|Pakshia
+N|Bhola|Borhanuddin|Kachia
+N|Bhola|Charfasson|Osmangonj
+N|Bhola|Charfasson|Aslampur
+N|Bhola|Charfasson|Zinnagor
+N|Bhola|Charfasson|Aminabad
+N|Bhola|Charfasson|Nilkomol
+N|Bhola|Charfasson|Charmadraj
+N|Bhola|Charfasson|Awajpur
+N|Bhola|Charfasson|Awajpur
+N|Bhola|Charfasson|Charkolmi
+N|Bhola|Charfasson|Charmanika
+N|Bhola|Charfasson|Hazarigonj
+N|Bhola|Charfasson|Jahanpur
+N|Bhola|Charfasson|Nurabad
+N|Bhola|Charfasson|Rasulpur
+N|Bhola|Charfasson|Kukrimukri
+N|Bhola|Charfasson|Abubakarpur
+N|Bhola|Charfasson|Abdullahpur
+N|Bhola|Charfasson|Nazrulnagar
+N|Bhola|Charfasson|Mujibnagar
+N|Bhola|Charfasson|Dalchar
+N|Bhola|Daulatkhan|Madanpur
+N|Bhola|Daulatkhan|Madua
+N|Bhola|Daulatkhan|Charpata
+N|Bhola|Daulatkhan|North Joy Nagar
+N|Bhola|Daulatkhan|South Joy Nagar
+N|Bhola|Daulatkhan|Char Khalipa
+N|Bhola|Daulatkhan|Sayedpur
+N|Bhola|Daulatkhan|Hazipur
+N|Bhola|Daulatkhan|Vhovanipur
+N|Bhola|Monpura|Hazirhat
+N|Bhola|Monpura|Monpura
+N|Bhola|Monpura|North Sakuchia
+N|Bhola|Monpura|South Sakuchia
+N|Bhola|Tazumuddin|Chanchra
+N|Bhola|Tazumuddin|Shambupur
+N|Bhola|Tazumuddin|Sonapur
+N|Bhola|Tazumuddin|Chadpur
+N|Bhola|Tazumuddin|Baro Molongchora
+N|Bhola|Lalmohan|Badarpur
+N|Bhola|Lalmohan|Charbhuta
+N|Bhola|Lalmohan|Kalma
+N|Bhola|Lalmohan|Dholigour Nagar
+N|Bhola|Lalmohan|Lalmohan
+N|Bhola|Lalmohan|Lord Hardinge
+N|Bhola|Lalmohan|Ramagonj
+N|Bhola|Lalmohan|Paschim Char Umed
+N|Bhola|Lalmohan|Farajgonj
+N|Barguna|Amtali|Amtali
+N|Barguna|Amtali|Gulishakhali
+N|Barguna|Amtali|Athrogasia
+N|Barguna|Amtali|Kukua
+N|Barguna|Amtali|Haldia
+N|Barguna|Amtali|Chotobogi
+N|Barguna|Amtali|Arpangasia
+N|Barguna|Amtali|Chowra
+N|Barguna|Barguna Sadar|M. Baliatali
+N|Barguna|Barguna Sadar|Noltona
+N|Barguna|Barguna Sadar|Bodorkhali
+N|Barguna|Barguna Sadar|Gowrichanna
+N|Barguna|Barguna Sadar|Fuljhuri
+N|Barguna|Barguna Sadar|Keorabunia
+N|Barguna|Barguna Sadar|Ayla Patakata
+N|Barguna|Barguna Sadar|Burirchor
+N|Barguna|Barguna Sadar|Dhalua
+N|Barguna|Barguna Sadar|Barguna
+N|Barguna|Betagi|Bibichini
+N|Barguna|Betagi|Betagi
+N|Barguna|Betagi|Hosnabad
+N|Barguna|Betagi|Mokamia
+N|Barguna|Betagi|Buramajumder
+N|Barguna|Betagi|Kazirabad
+N|Barguna|Betagi|Sarisamuri
+N|Barguna|Bamna|Bukabunia
+N|Barguna|Bamna|Bamna
+N|Barguna|Bamna|Ramna
+N|Barguna|Bamna|Doutola
+N|Barguna|Patharghata|Raihanpur
+N|Barguna|Patharghata|Nachnapara
+N|Barguna|Patharghata|Charduany
+N|Barguna|Patharghata|Patharghata
+N|Barguna|Patharghata|Kalmegha
+N|Barguna|Patharghata|Kakchira
+N|Barguna|Patharghata|Kathaltali
+N|Barguna|Taltali|Karibaria
+N|Barguna|Taltali|Panchakoralia
+N|Barguna|Taltali|Barabagi
+N|Barguna|Taltali|Chhotabagi
+N|Barguna|Taltali|Nishanbaria
+N|Barguna|Taltali|Sarikkhali
+N|Barguna|Taltali|Sonakata
+N|Sylhet|Osmaninagar|Tazpur
+N|Sylhet|Osmaninagar|Umorpur
+N|Sylhet|Osmaninagar|West Poilanpur
+N|Sylhet|Balaganj|East Poilanpur
+N|Sylhet|Balaganj|Boaljur
+N|Sylhet|Osmaninagar|Burungabazar
+N|Sylhet|Osmaninagar|Goalabazar
+N|Sylhet|Osmaninagar|Doyamir
+N|Sylhet|Osmaninagar|Usmanpur
+N|Sylhet|Balaganj|Dewanbazar
+N|Sylhet|Balaganj|West Gouripur
+N|Sylhet|Balaganj|East Gouripur
+N|Sylhet|Balaganj|Balaganj
+N|Sylhet|Osmaninagar|Sadipur
+N|Sylhet|Beanibazar|Tilpara
+N|Sylhet|Beanibazar|Alinagar
+N|Sylhet|Beanibazar|Charkhai
+N|Sylhet|Beanibazar|Dubag
+N|Sylhet|Beanibazar|Sheola
+N|Sylhet|Beanibazar|Kurarbazar
+N|Sylhet|Beanibazar|Mathiura
+N|Sylhet|Beanibazar|Mullapur
+N|Sylhet|Beanibazar|Muria
+N|Sylhet|Beanibazar|Lauta
+N|Sylhet|Bishwanath|Rampasha
+N|Sylhet|Bishwanath|Lamakazi
+N|Sylhet|Bishwanath|Khajanchi
+N|Sylhet|Bishwanath|Alankari
+N|Sylhet|Bishwanath|Dewkalash
+N|Sylhet|Bishwanath|Bishwanath
+N|Sylhet|Bishwanath|Doshghar
+N|Sylhet|Bishwanath|Daulatpur
+N|Sylhet|Companiganj|Telikhal
+N|Sylhet|Companiganj|Islampur Paschim
+N|Sylhet|Companiganj|Islampur Purba
+N|Sylhet|Companiganj|Isakalas
+N|Sylhet|Companiganj|Uttor Ronikhai
+N|Sylhet|Companiganj|Dakkin Ronikhai
+N|Sylhet|Fenchuganj|Ghilachora
+N|Sylhet|Fenchuganj|Fenchuganj
+N|Sylhet|Fenchuganj|Uttar Kushiara
+N|Sylhet|Fenchuganj|Uttar Fenchuganj
+N|Sylhet|Fenchuganj|Maijgaon
+N|Sylhet|Golapganj|Golapganj
+N|Sylhet|Golapganj|Fulbari
+N|Sylhet|Golapganj|Lakshmipasha
+N|Sylhet|Golapganj|Budhbaribazar
+N|Sylhet|Golapganj|Dhakadakshin
+N|Sylhet|Golapganj|Sharifganj
+N|Sylhet|Golapganj|Uttar Badepasha
+N|Sylhet|Golapganj|Lakshanaband
+N|Sylhet|Golapganj|Bhadeshwar
+N|Sylhet|Golapganj|West Amura
+N|Sylhet|Gowainghat|Fothepur
+N|Sylhet|Gowainghat|Rustampur
+N|Sylhet|Gowainghat|Paschim Jaflong
+N|Sylhet|Gowainghat|Purba Jaflong
+N|Sylhet|Gowainghat|Lengura
+N|Sylhet|Gowainghat|Alirgaon
+N|Sylhet|Gowainghat|Nandirgaon
+N|Sylhet|Gowainghat|Towakul
+N|Sylhet|Gowainghat|Daubari
+N|Sylhet|Jaintapur|Nijpat
+N|Sylhet|Jaintapur|Jaintapur
+N|Sylhet|Jaintapur|Charikatha
+N|Sylhet|Jaintapur|Darbast
+N|Sylhet|Jaintapur|Fatehpur
+N|Sylhet|Jaintapur|Chiknagul
+N|Sylhet|Kanaighat|Rajagonj
+N|Sylhet|Kanaighat|Lakshiprashad Purbo
+N|Sylhet|Kanaighat|Lakshiprashad Pashim
+N|Sylhet|Kanaighat|Digirpar Purbo
+N|Sylhet|Kanaighat|Satbakh
+N|Sylhet|Kanaighat|Barachotul
+N|Sylhet|Kanaighat|Kanaighat
+N|Sylhet|Kanaighat|Dakhin Banigram
+N|Sylhet|Kanaighat|Jinghabari
+N|Sylhet|Sylhet Sadar|Jalalabad
+N|Sylhet|Sylhet Sadar|Hatkhula
+N|Sylhet|Sylhet Sadar|Khadimnagar
+N|Sylhet|Sylhet Sadar|Khadimpara
+N|Sylhet|Sylhet Sadar|Tultikor
+N|Sylhet|Sylhet Sadar|Tukerbazar
+N|Sylhet|Sylhet Sadar|Mugolgaon
+N|Sylhet|Sylhet Sadar|Kandigaon
+N|Sylhet|Zakiganj|Manikpur
+N|Sylhet|Zakiganj|Sultanpur
+N|Sylhet|Zakiganj|Barohal
+N|Sylhet|Zakiganj|Birorsri
+N|Sylhet|Zakiganj|Kajalshah
+N|Sylhet|Zakiganj|Kolachora
+N|Sylhet|Zakiganj|Zakiganj
+N|Sylhet|Zakiganj|Barothakuri
+N|Sylhet|Zakiganj|Kaskanakpur
+N|Sylhet|Dakkhin Surma|Lalabazar
+N|Sylhet|Dakkhin Surma|Moglabazar
+N|Sylhet|Dakkhin Surma|Boroikandi
+N|Sylhet|Dakkhin Surma|Silam
+N|Sylhet|Dakkhin Surma|Daudpur
+N|Sylhet|Dakkhin Surma|Mollargaon
+N|Sylhet|Dakkhin Surma|Kuchai
+N|Sylhet|Dakkhin Surma|Kamalbazar
+N|Sylhet|Dakkhin Surma|Jalalpur
+N|Sylhet|Dakkhin Surma|Tetli
+N|Moulvibazar|Baralekha|Talimpur
+N|Moulvibazar|Baralekha|Borni
+N|Moulvibazar|Baralekha|Dasherbazar
+N|Moulvibazar|Baralekha|Nizbahadurpur
+N|Moulvibazar|Baralekha|Uttar Shahbajpur
+N|Moulvibazar|Baralekha|Dakkhin Shahbajpur
+N|Moulvibazar|Baralekha|Talimpur
+N|Moulvibazar|Baralekha|Baralekha
+N|Moulvibazar|Baralekha|Dakshinbhag Uttar
+N|Moulvibazar|Baralekha|Dakshinbhag Dakkhin
+N|Moulvibazar|Baralekha|Sujanagar
+N|Moulvibazar|Kamalganj|Adampur
+N|Moulvibazar|Kamalganj|Patanushar
+N|Moulvibazar|Kamalganj|Madhabpur
+N|Moulvibazar|Kamalganj|Rahimpur
+N|Moulvibazar|Kamalganj|Shamshernagar
+N|Moulvibazar|Kamalganj|Kamalgonj
+N|Moulvibazar|Kamalganj|Islampur
+N|Moulvibazar|Kamalganj|Munshibazar
+N|Moulvibazar|Kamalganj|Alinagar
+N|Moulvibazar|Kulaura|Baramchal
+N|Moulvibazar|Kulaura|Bhukshimail
+N|Moulvibazar|Kulaura|Joychandi
+N|Moulvibazar|Kulaura|Brammanbazar
+N|Moulvibazar|Kulaura|Kadipur
+N|Moulvibazar|Kulaura|Kulaura
+N|Moulvibazar|Kulaura|Rauthgaon
+N|Moulvibazar|Kulaura|Tilagaon
+N|Moulvibazar|Kulaura|Sharifpur
+N|Moulvibazar|Kulaura|Prithimpassa
+N|Moulvibazar|Kulaura|Kormodha
+N|Moulvibazar|Kulaura|Bhatera
+N|Moulvibazar|Kulaura|Hazipur
+N|Moulvibazar|Moulvibazar Sadar|Amtail
+N|Moulvibazar|Moulvibazar Sadar|Khalilpur
+N|Moulvibazar|Moulvibazar Sadar|Monumukh
+N|Moulvibazar|Moulvibazar Sadar|Kamalpur
+N|Moulvibazar|Moulvibazar Sadar|Apar Kagabala
+N|Moulvibazar|Moulvibazar Sadar|Akhailkura
+N|Moulvibazar|Moulvibazar Sadar|Ekatuna
+N|Moulvibazar|Moulvibazar Sadar|Chadnighat
+N|Moulvibazar|Moulvibazar Sadar|Konokpur
+N|Moulvibazar|Moulvibazar Sadar|Nazirabad
+N|Moulvibazar|Moulvibazar Sadar|Mostafapur
+N|Moulvibazar|Moulvibazar Sadar|Giasnagar
+N|Moulvibazar|Rajnagar|Fotepur
+N|Moulvibazar|Rajnagar|Uttorbhag
+N|Moulvibazar|Rajnagar|Munsibazar
+N|Moulvibazar|Rajnagar|Panchgaon
+N|Moulvibazar|Rajnagar|Rajnagar
+N|Moulvibazar|Rajnagar|Tengra
+N|Moulvibazar|Rajnagar|Kamarchak
+N|Moulvibazar|Rajnagar|Munsurnagar
+N|Moulvibazar|Sreemangal|Mirzapur
+N|Moulvibazar|Sreemangal|Bhunabir
+N|Moulvibazar|Sreemangal|Sreemangal
+N|Moulvibazar|Sreemangal|Sindurkhan
+N|Moulvibazar|Sreemangal|Kalapur
+N|Moulvibazar|Sreemangal|Ashidron
+N|Moulvibazar|Sreemangal|Rajghat
+N|Moulvibazar|Sreemangal|Kalighat
+N|Moulvibazar|Sreemangal|Satgaon
+N|Moulvibazar|Juri|Jafornagar
+N|Moulvibazar|Juri|West Juri
+N|Moulvibazar|Juri|Gualbari
+N|Moulvibazar|Juri|Sagornal
+N|Moulvibazar|Juri|Fultola
+N|Moulvibazar|Juri|Eastjuri
+N|Habiganj|Nabiganj|Barabhakoir Paschim
+N|Habiganj|Nabiganj|Barabhakoir Purba
+N|Habiganj|Nabiganj|Inatganj
+N|Habiganj|Nabiganj|Digholbak
+N|Habiganj|Nabiganj|Aushkandi
+N|Habiganj|Nabiganj|Kurshi
+N|Habiganj|Nabiganj|Kargoan
+N|Habiganj|Nabiganj|Nabiganj Sadar
+N|Habiganj|Nabiganj|Bausha
+N|Habiganj|Nabiganj|Debparra
+N|Habiganj|Nabiganj|Gaznaipur
+N|Habiganj|Nabiganj|Kaliarbhanga
+N|Habiganj|Nabiganj|Paniumda
+N|Habiganj|Bahubal|Snanghat
+N|Habiganj|Bahubal|Putijuri
+N|Habiganj|Bahubal|Satkapon
+N|Habiganj|Bahubal|Bahubal Sadar
+N|Habiganj|Bahubal|Lamatashi
+N|Habiganj|Bahubal|Mirpur
+N|Habiganj|Bahubal|Bhadeshwar
+N|Habiganj|Ajmiriganj|Shibpasha
+N|Habiganj|Ajmiriganj|Kakailsao
+N|Habiganj|Ajmiriganj|Ajmiriganj Sadar
+N|Habiganj|Ajmiriganj|Badolpur
+N|Habiganj|Ajmiriganj|Jolsuka
+N|Habiganj|Baniachong|Baniachong North East
+N|Habiganj|Baniachong|Baniachong North West
+N|Habiganj|Baniachong|Baniachong South East
+N|Habiganj|Baniachong|Baniachong South West
+N|Habiganj|Baniachong|Daulatpur
+N|Habiganj|Baniachong|Khagaura
+N|Habiganj|Baniachong|Baraiuri
+N|Habiganj|Baniachong|Kagapasha
+N|Habiganj|Baniachong|Pukra
+N|Habiganj|Baniachong|Subidpur
+N|Habiganj|Baniachong|Makrampur
+N|Habiganj|Baniachong|Sujatpur
+N|Habiganj|Baniachong|Mandari
+N|Habiganj|Baniachong|Muradpur
+N|Habiganj|Baniachong|Pailarkandi
+N|Habiganj|Lakhai|Lakhai
+N|Habiganj|Lakhai|Murakari
+N|Habiganj|Lakhai|Muriauk
+N|Habiganj|Lakhai|Bamoi
+N|Habiganj|Lakhai|Karab
+N|Habiganj|Lakhai|Bulla
+N|Habiganj|Chunarughat|Gazipur
+N|Habiganj|Chunarughat|Ahammadabad
+N|Habiganj|Chunarughat|Deorgach
+N|Habiganj|Chunarughat|Paikpara
+N|Habiganj|Chunarughat|Shankhala
+N|Habiganj|Chunarughat|Chunarughat
+N|Habiganj|Chunarughat|Ubahata
+N|Habiganj|Chunarughat|Shatiajuri
+N|Habiganj|Chunarughat|Ranigaon
+N|Habiganj|Chunarughat|Mirashi
+N|Habiganj|Habiganj Sadar|Lukra
+N|Habiganj|Habiganj Sadar|Richi
+N|Habiganj|Habiganj Sadar|Teghoria
+N|Habiganj|Habiganj Sadar|Poil
+N|Habiganj|Habiganj Sadar|Gopaya
+N|Habiganj|Habiganj Sadar|Rajiura
+N|Habiganj|Habiganj Sadar|Nurpur
+N|Habiganj|Habiganj Sadar|Shayestaganj
+N|Habiganj|Habiganj Sadar|Nijampur
+N|Habiganj|Habiganj Sadar|Laskerpur
+N|Habiganj|Madhabpur|Dharmaghar
+N|Habiganj|Madhabpur|Choumohani
+N|Habiganj|Madhabpur|Bahara
+N|Habiganj|Madhabpur|Adaoir
+N|Habiganj|Madhabpur|Andiura
+N|Habiganj|Madhabpur|Shahjahanpur
+N|Habiganj|Madhabpur|Jagadishpur
+N|Habiganj|Madhabpur|Bulla
+N|Habiganj|Madhabpur|Noapara
+N|Habiganj|Madhabpur|Chhatiain
+N|Habiganj|Madhabpur|Bagashura
+N|Sunamganj|Sunamganj Sadar|Jahangirnagar
+N|Sunamganj|Sunamganj Sadar|Rangarchar
+N|Sunamganj|Sunamganj Sadar|Aptabnagar
+N|Sunamganj|Sunamganj Sadar|Gourarang
+N|Sunamganj|Sunamganj Sadar|Mollapara
+N|Sunamganj|Sunamganj Sadar|Laxmansree
+N|Sunamganj|Sunamganj Sadar|Kathair
+N|Sunamganj|Sunamganj Sadar|Surma
+N|Sunamganj|Sunamganj Sadar|Mohonpur
+N|Sunamganj|Shantiganj|Shimulbak
+N|Sunamganj|Shantiganj|Paschim Pagla
+N|Sunamganj|Shantiganj|Joykalash
+N|Sunamganj|Shantiganj|Purba Pagla
+N|Sunamganj|Shantiganj|Patharia
+N|Sunamganj|Shantiganj|Purba Birgaon
+N|Sunamganj|Shantiganj|Dargapasha
+N|Sunamganj|Shantiganj|Paschim Birgaon
+N|Sunamganj|Bishwambharpur|Palash
+N|Sunamganj|Bishwambharpur|Solukabad
+N|Sunamganj|Bishwambharpur|Dhanpur
+N|Sunamganj|Bishwambharpur|Badaghat South
+N|Sunamganj|Bishwambharpur|Fatepur
+N|Sunamganj|Chhatak|Islampur
+N|Sunamganj|Chhatak|Noarai
+N|Sunamganj|Chhatak|Chhatak Sadar
+N|Sunamganj|Chhatak|Kalaruka
+N|Sunamganj|Chhatak|Gobindganj-Syedergaon
+N|Sunamganj|Chhatak|Chhaila Afjalabad
+N|Sunamganj|Chhatak|Khurma North
+N|Sunamganj|Chhatak|Khurma South
+N|Sunamganj|Chhatak|Chormohalla
+N|Sunamganj|Chhatak|Jauwabazar
+N|Sunamganj|Chhatak|Singchapair
+N|Sunamganj|Chhatak|Dolarbazar
+N|Sunamganj|Chhatak|Bhatgaon
+N|Sunamganj|Jagannathpur|Kolkolia
+N|Sunamganj|Jagannathpur|Patli
+N|Sunamganj|Jagannathpur|Mirpur
+N|Sunamganj|Jagannathpur|Chilaura Holdipur
+N|Sunamganj|Jagannathpur|Raniganj
+N|Sunamganj|Jagannathpur|Syedpur Shaharpara
+N|Sunamganj|Jagannathpur|Asharkandi
+N|Sunamganj|Jagannathpur|Pailgaon
+N|Sunamganj|Dowarabazar|Banglabazar
+N|Sunamganj|Dowarabazar|Norsingpur
+N|Sunamganj|Dowarabazar|Dowarabazar
+N|Sunamganj|Dowarabazar|Mannargaon
+N|Sunamganj|Dowarabazar|Pandargaon
+N|Sunamganj|Dowarabazar|Dohalia
+N|Sunamganj|Dowarabazar|Laxmipur
+N|Sunamganj|Dowarabazar|Boglabazar
+N|Sunamganj|Dowarabazar|Surma
+N|Sunamganj|Tahirpur|Sreepur North
+N|Sunamganj|Tahirpur|Sreepur South
+N|Sunamganj|Tahirpur|Bordal South
+N|Sunamganj|Tahirpur|Bordal North
+N|Sunamganj|Tahirpur|Badaghat
+N|Sunamganj|Tahirpur|Tahirpur Sadar
+N|Sunamganj|Tahirpur|Balijuri
+N|Sunamganj|Dharmapasha|Bongshikunda North
+N|Sunamganj|Dharmapasha|Bongshikunda South
+N|Sunamganj|Dharmapasha|Chamordani
+N|Sunamganj|Dharmapasha|Madhyanagar
+N|Sunamganj|Dharmapasha|Paikurati
+N|Sunamganj|Dharmapasha|Selbarash
+N|Sunamganj|Dharmapasha|Dharmapasha Sadar
+N|Sunamganj|Dharmapasha|Joyasree
+N|Sunamganj|Dharmapasha|Sukhair Rajapur North
+N|Sunamganj|Dharmapasha|Sukhair Rajapur South
+N|Sunamganj|Jamalganj|Beheli
+N|Sunamganj|Jamalganj|Sachnabazar
+N|Sunamganj|Jamalganj|Bhimkhali
+N|Sunamganj|Jamalganj|Fenerbak
+N|Sunamganj|Jamalganj|Jamalganj Sadar
+N|Sunamganj|Shalla|Atgaon
+N|Sunamganj|Shalla|Habibpur
+N|Sunamganj|Shalla|Bahara
+N|Sunamganj|Shalla|Shalla Sadar
+N|Sunamganj|Derai|Rafinagar
+N|Sunamganj|Derai|Bhatipara
+N|Sunamganj|Derai|Rajanagar
+N|Sunamganj|Derai|Charnarchar
+N|Sunamganj|Derai|Derai Sarmangal
+N|Sunamganj|Derai|Karimpur
+N|Sunamganj|Derai|Jagddol
+N|Sunamganj|Derai|Taral
+N|Sunamganj|Derai|Kulanj
+N|Narsingdi|Belabo|Amlaba
+N|Narsingdi|Belabo|Bajnaba
+N|Narsingdi|Belabo|Belabo
+N|Narsingdi|Belabo|Binnabayd
+N|Narsingdi|Belabo|Charuzilab
+N|Narsingdi|Belabo|Naraynpur
+N|Narsingdi|Belabo|Sallabad
+N|Narsingdi|Belabo|Patuli
+N|Narsingdi|Belabo|Diara
+N|Narsingdi|Manohardi|Barachapa
+N|Narsingdi|Manohardi|Chalakchar
+N|Narsingdi|Manohardi|Charmandalia
+N|Narsingdi|Manohardi|Ekduaria
+N|Narsingdi|Manohardi|Gotashia
+N|Narsingdi|Manohardi|Kanchikata
+N|Narsingdi|Manohardi|Khidirpur
+N|Narsingdi|Manohardi|Shukundi
+N|Narsingdi|Manohardi|Dawlatpur
+N|Narsingdi|Manohardi|Krisnopur
+N|Narsingdi|Manohardi|Labutala
+N|Narsingdi|Manohardi|Chandanbari
+N|Narsingdi|Narsingdi Sadar|Alokbali
+N|Narsingdi|Narsingdi Sadar|Chardighaldi
+N|Narsingdi|Narsingdi Sadar|Chinishpur
+N|Narsingdi|Narsingdi Sadar|Hajipur
+N|Narsingdi|Narsingdi Sadar|Karimpur
+N|Narsingdi|Narsingdi Sadar|Khathalia
+N|Narsingdi|Narsingdi Sadar|Nuralapur
+N|Narsingdi|Narsingdi Sadar|Mahishasura
+N|Narsingdi|Narsingdi Sadar|Meherpara
+N|Narsingdi|Narsingdi Sadar|Nazarpur
+N|Narsingdi|Narsingdi Sadar|Paikarchar
+N|Narsingdi|Narsingdi Sadar|Panchdona
+N|Narsingdi|Narsingdi Sadar|Silmandi
+N|Narsingdi|Narsingdi Sadar|Amdia
+N|Narsingdi|Palash|Danga
+N|Narsingdi|Palash|Charsindur
+N|Narsingdi|Palash|Jinardi
+N|Narsingdi|Palash|Gazaria
+N|Narsingdi|Raipura|Chanpur
+N|Narsingdi|Raipura|Alipura
+N|Narsingdi|Raipura|Amirganj
+N|Narsingdi|Raipura|Adiabad
+N|Narsingdi|Raipura|Banshgari
+N|Narsingdi|Raipura|Chanderkandi
+N|Narsingdi|Raipura|Chararalia
+N|Narsingdi|Raipura|Charmadhua
+N|Narsingdi|Raipura|Charsubuddi
+N|Narsingdi|Raipura|Daukarchar
+N|Narsingdi|Raipura|Hairmara
+N|Narsingdi|Raipura|Maheshpur
+N|Narsingdi|Raipura|Mirzanagar
+N|Narsingdi|Raipura|Mirzarchar
+N|Narsingdi|Raipura|Nilakhya
+N|Narsingdi|Raipura|Palashtali
+N|Narsingdi|Raipura|Paratali
+N|Narsingdi|Raipura|Sreenagar
+N|Narsingdi|Raipura|Roypura
+N|Narsingdi|Raipura|Musapur
+N|Narsingdi|Raipura|Uttar Bakharnagar
+N|Narsingdi|Raipura|Marjal
+N|Narsingdi|Shibpur|Dulalpur
+N|Narsingdi|Shibpur|Joynagar
+N|Narsingdi|Shibpur|Sadharchar
+N|Narsingdi|Shibpur|Masimpur
+N|Narsingdi|Shibpur|Chakradha
+N|Narsingdi|Shibpur|Joshar
+N|Narsingdi|Shibpur|Baghabo
+N|Narsingdi|Shibpur|Ayubpur
+N|Narsingdi|Shibpur|Putia
+N|Gazipur|Kaliganj|Bahadursadi
+N|Gazipur|Kaliganj|Baktarpur
+N|Gazipur|Kaliganj|Jamalpurnew
+N|Gazipur|Kaliganj|Jangalia
+N|Gazipur|Kaliganj|Moktarpur
+N|Gazipur|Kaliganj|Nagari
+N|Gazipur|Kaliganj|Tumulia
+N|Gazipur|Kaliakair|Atabaha
+N|Gazipur|Kaliakair|Boali
+N|Gazipur|Kaliakair|Chapair
+N|Gazipur|Kaliakair|Dhaliora
+N|Gazipur|Kaliakair|Fulbaria
+N|Gazipur|Kaliakair|Madhyapara
+N|Gazipur|Kaliakair|Mouchak
+N|Gazipur|Kaliakair|Sutrapur
+N|Gazipur|Kaliakair|Srifaltali
+N|Gazipur|Kapasia|Barishaba
+N|Gazipur|Kapasia|Ghagotia
+N|Gazipur|Kapasia|Kapasia
+N|Gazipur|Kapasia|Chandpur
+N|Gazipur|Kapasia|Targoan
+N|Gazipur|Kapasia|Karihata
+N|Gazipur|Kapasia|Tokh
+N|Gazipur|Kapasia|Sinhasree
+N|Gazipur|Kapasia|Durgapur
+N|Gazipur|Kapasia|Sonmania
+N|Gazipur|Kapasia|Rayed
+N|Gazipur|Gazipur Sadar|Baria
+N|Gazipur|Gazipur Sadar|Basan
+N|Gazipur|Gazipur Sadar|Gachha
+N|Gazipur|Gazipur Sadar|Kashimpur
+N|Gazipur|Gazipur Sadar|Kayaltia
+N|Gazipur|Gazipur Sadar|Konabari
+N|Gazipur|Gazipur Sadar|Mirzapur
+N|Gazipur|Gazipur Sadar|Pubail
+N|Gazipur|Sreepur|Barmi
+N|Gazipur|Sreepur|Gazipur
+N|Gazipur|Sreepur|Gosinga
+N|Gazipur|Sreepur|Maona
+N|Gazipur|Sreepur|Kaoraid
+N|Gazipur|Sreepur|Prahladpur
+N|Gazipur|Sreepur|Rajabari
+N|Gazipur|Sreepur|Telihati
+N|Shariatpur|Shariatpur Sadar|Binodpur
+N|Shariatpur|Shariatpur Sadar|Tulasar
+N|Shariatpur|Shariatpur Sadar|Palong
+N|Shariatpur|Shariatpur Sadar|Domshar
+N|Shariatpur|Shariatpur Sadar|Rudrakar
+N|Shariatpur|Shariatpur Sadar|Angaria
+N|Shariatpur|Shariatpur Sadar|Chitolia
+N|Shariatpur|Shariatpur Sadar|Mahmudpur
+N|Shariatpur|Shariatpur Sadar|Chikondi
+N|Shariatpur|Shariatpur Sadar|Chandrapur
+N|Shariatpur|Shariatpur Sadar|Shulpara
+N|Shariatpur|Naria|Kedarpur
+N|Shariatpur|Naria|Dingamanik
+N|Shariatpur|Naria|Garishar
+N|Shariatpur|Naria|Nowpara
+N|Shariatpur|Naria|Moktererchar
+N|Shariatpur|Naria|Charatra
+N|Shariatpur|Naria|Rajnagar
+N|Shariatpur|Naria|Japsa
+N|Shariatpur|Naria|Vojeshwar
+N|Shariatpur|Naria|Fategongpur
+N|Shariatpur|Naria|Bijari
+N|Shariatpur|Naria|Vumkhara
+N|Shariatpur|Naria|Nashason
+N|Shariatpur|Zajira|Zajira Sadar
+N|Shariatpur|Zajira|Mulna
+N|Shariatpur|Zajira|Barokandi
+N|Shariatpur|Zajira|Bilaspur
+N|Shariatpur|Zajira|Kundarchar
+N|Shariatpur|Zajira|Palerchar
+N|Shariatpur|Zajira|Purba Nawdoba
+N|Shariatpur|Zajira|Nawdoba
+N|Shariatpur|Zajira|Shenerchar
+N|Shariatpur|Zajira|Bknagar
+N|Shariatpur|Zajira|Barogopalpur
+N|Shariatpur|Zajira|Jaynagor
+N|Shariatpur|Gosairhat|Nager Para
+N|Shariatpur|Gosairhat|Alaolpur
+N|Shariatpur|Gosairhat|Kodalpur
+N|Shariatpur|Gosairhat|Goshairhat
+N|Shariatpur|Gosairhat|Edilpur
+N|Shariatpur|Gosairhat|Nalmuri
+N|Shariatpur|Gosairhat|Samontasar
+N|Shariatpur|Gosairhat|Kuchipatti
+N|Shariatpur|Bhedarganj|Ramvadrapur
+N|Shariatpur|Bhedarganj|Mahisar
+N|Shariatpur|Bhedarganj|Saygaon
+N|Shariatpur|Bhedarganj|Narayanpur
+N|Shariatpur|Bhedarganj|D.M Khali
+N|Shariatpur|Bhedarganj|Charkumaria
+N|Shariatpur|Bhedarganj|Sakhipur
+N|Shariatpur|Bhedarganj|Kachikata
+N|Shariatpur|Bhedarganj|North Tarabunia
+N|Shariatpur|Bhedarganj|Charvaga
+N|Shariatpur|Bhedarganj|Arsinagar
+N|Shariatpur|Bhedarganj|South Tarabunia
+N|Shariatpur|Bhedarganj|Charsensas
+N|Shariatpur|Damudya|Shidulkura
+N|Shariatpur|Damudya|Kaneshar
+N|Shariatpur|Damudya|Purba Damudya
+N|Shariatpur|Damudya|Islampur
+N|Shariatpur|Damudya|Dankati
+N|Shariatpur|Damudya|Sidya
+N|Shariatpur|Damudya|Darulaman
+N|Narayanganj|Araihazar|Satgram
+N|Narayanganj|Araihazar|Duptara
+N|Narayanganj|Araihazar|Brahammandi
+N|Narayanganj|Araihazar|Fatepur
+N|Narayanganj|Araihazar|Bishnandi
+N|Narayanganj|Araihazar|Mahmudpur
+N|Narayanganj|Araihazar|Highjadi
+N|Narayanganj|Araihazar|Uchitpura
+N|Narayanganj|Araihazar|Kalapaharia
+N|Narayanganj|Araihazar|Kagkanda
+N|Narayanganj|Bandar|Musapur
+N|Narayanganj|Bandar|Modonpur
+N|Narayanganj|Bandar|Bandar
+N|Narayanganj|Bandar|Dhamgar
+N|Narayanganj|Bandar|Kolagathia
+N|Narayanganj|Narayanganj Sadar|Alirtek
+N|Narayanganj|Narayanganj Sadar|Kashipur
+N|Narayanganj|Narayanganj Sadar|Kutubpur
+N|Narayanganj|Narayanganj Sadar|Gognagar
+N|Narayanganj|Narayanganj Sadar|Baktaboli
+N|Narayanganj|Narayanganj Sadar|Enayetnagor
+N|Narayanganj|Rupganj|Murapara
+N|Narayanganj|Rupganj|Bhulta
+N|Narayanganj|Rupganj|Golakandail
+N|Narayanganj|Rupganj|Daudpur
+N|Narayanganj|Rupganj|Rupganj
+N|Narayanganj|Rupganj|Kayetpara
+N|Narayanganj|Rupganj|Bholobo
+N|Narayanganj|Sonargaon|Pirojpur
+N|Narayanganj|Sonargaon|Shambhupura
+N|Narayanganj|Sonargaon|Mograpara
+N|Narayanganj|Sonargaon|Baidyerbazar
+N|Narayanganj|Sonargaon|Baradi
+N|Narayanganj|Sonargaon|Noagaon
+N|Narayanganj|Sonargaon|Jampur
+N|Narayanganj|Sonargaon|Sadipur
+N|Narayanganj|Sonargaon|Sonmandi
+N|Narayanganj|Sonargaon|Kanchpur
+N|Tangail|Basail|Basail
+N|Tangail|Basail|Kanchanpur
+N|Tangail|Basail|Habla
+N|Tangail|Basail|Kashil
+N|Tangail|Basail|Fulki
+N|Tangail|Basail|Kauljani
+N|Tangail|Bhuanpur|Arjuna
+N|Tangail|Bhuanpur|Gabshara
+N|Tangail|Bhuanpur|Falda
+N|Tangail|Bhuanpur|Gobindashi
+N|Tangail|Bhuanpur|Aloa
+N|Tangail|Bhuanpur|Nikrail
+N|Tangail|Delduar|Deuli
+N|Tangail|Delduar|Lauhati
+N|Tangail|Delduar|Patharail
+N|Tangail|Delduar|Delduar
+N|Tangail|Delduar|Fazilhati
+N|Tangail|Delduar|Elasin
+N|Tangail|Delduar|Atia
+N|Tangail|Delduar|Dubail
+N|Tangail|Ghatail|Deulabari
+N|Tangail|Ghatail|Ghatail
+N|Tangail|Ghatail|Jamuria
+N|Tangail|Ghatail|Lokerpara
+N|Tangail|Ghatail|Anehola
+N|Tangail|Ghatail|Dighalkandia
+N|Tangail|Ghatail|Digar
+N|Tangail|Ghatail|Deopara
+N|Tangail|Ghatail|Sandhanpur
+N|Tangail|Ghatail|Rasulpur
+N|Tangail|Ghatail|Dhalapara
+N|Tangail|Gopalpur|Hadera
+N|Tangail|Gopalpur|Jhawail
+N|Tangail|Gopalpur|Nagdashimla
+N|Tangail|Gopalpur|Dhopakandi
+N|Tangail|Gopalpur|Alamnagor
+N|Tangail|Gopalpur|Hemnagor
+N|Tangail|Gopalpur|Mirzapur
+N|Tangail|Madhupur|Alokdia
+N|Tangail|Madhupur|Aushnara
+N|Tangail|Madhupur|Aronkhola
+N|Tangail|Madhupur|Sholakuri
+N|Tangail|Madhupur|Golabari
+N|Tangail|Madhupur|Mirjabari
+N|Tangail|Mirzapur|Mahera
+N|Tangail|Mirzapur|Jamurki
+N|Tangail|Mirzapur|Fatepur
+N|Tangail|Mirzapur|Banail
+N|Tangail|Mirzapur|Anaitara
+N|Tangail|Mirzapur|Warshi
+N|Tangail|Mirzapur|Bhatram
+N|Tangail|Mirzapur|Bahuria
+N|Tangail|Mirzapur|Gorai
+N|Tangail|Mirzapur|Ajgana
+N|Tangail|Mirzapur|Tarafpur
+N|Tangail|Mirzapur|Bastail
+N|Tangail|Mirzapur|Baora
+N|Tangail|Mirzapur|Latifpur
+N|Tangail|Nagarpur|Bharra
+N|Tangail|Nagarpur|Sahabathpur
+N|Tangail|Nagarpur|Goyhata
+N|Tangail|Nagarpur|Solimabad
+N|Tangail|Nagarpur|Nagorpur
+N|Tangail|Nagarpur|Mamudnagor
+N|Tangail|Nagarpur|Mokna
+N|Tangail|Nagarpur|Pakutia
+N|Tangail|Nagarpur|Bekrah Atgram
+N|Tangail|Nagarpur|Dhuburia
+N|Tangail|Nagarpur|Bhadra
+N|Tangail|Nagarpur|Doptior
+N|Tangail|Sakhipur|Kakrajan
+N|Tangail|Sakhipur|Gajaria
+N|Tangail|Sakhipur|Jaduppur
+N|Tangail|Sakhipur|Hatibandha
+N|Tangail|Sakhipur|Kalia
+N|Tangail|Sakhipur|Dariapur
+N|Tangail|Sakhipur|Kalmegha
+N|Tangail|Sakhipur|Baharatoil
+N|Tangail|Tangail Sadar|Mogra
+N|Tangail|Tangail Sadar|Gala
+N|Tangail|Tangail Sadar|Gharinda
+N|Tangail|Tangail Sadar|Karatia
+N|Tangail|Tangail Sadar|Silimpur
+N|Tangail|Tangail Sadar|Porabari
+N|Tangail|Tangail Sadar|Dyenna
+N|Tangail|Tangail Sadar|Baghil
+N|Tangail|Tangail Sadar|Kakua
+N|Tangail|Tangail Sadar|Hugra
+N|Tangail|Tangail Sadar|Katuli
+N|Tangail|Tangail Sadar|Mahamudnagar
+N|Tangail|Kalihati|Durgapur
+N|Tangail|Kalihati|Birbashinda
+N|Tangail|Kalihati|Narandia
+N|Tangail|Kalihati|Shahadebpur
+N|Tangail|Kalihati|Kokdahara
+N|Tangail|Kalihati|Balla
+N|Tangail|Kalihati|Salla
+N|Tangail|Kalihati|Nagbari
+N|Tangail|Kalihati|Bangra
+N|Tangail|Kalihati|Paikora
+N|Tangail|Kalihati|Dashokia
+N|Tangail|Kalihati|Parkhi
+N|Tangail|Kalihati|Gohaliabari
+N|Tangail|Dhanbari|Dhopakhali
+N|Tangail|Dhanbari|Paiska
+N|Tangail|Dhanbari|Mushuddi
+N|Tangail|Dhanbari|Bolibodrow
+N|Tangail|Dhanbari|Birtara
+N|Tangail|Dhanbari|Baniajan
+N|Tangail|Dhanbari|Jadunathpur
+N|Kishoreganj|Itna|Chawganga
+N|Kishoreganj|Itna|Joysiddi
+N|Kishoreganj|Itna|Alonjori
+N|Kishoreganj|Itna|Badla
+N|Kishoreganj|Itna|Boribari
+N|Kishoreganj|Itna|Itna
+N|Kishoreganj|Itna|Mriga
+N|Kishoreganj|Itna|Dhonpur
+N|Kishoreganj|Itna|Raytoti
+N|Kishoreganj|Katiadi|Banagram
+N|Kishoreganj|Katiadi|Shahasram Dhuldia
+N|Kishoreganj|Katiadi|Kargaon
+N|Kishoreganj|Katiadi|Chandpur
+N|Kishoreganj|Katiadi|Mumurdia
+N|Kishoreganj|Katiadi|Acmita
+N|Kishoreganj|Katiadi|Mosua
+N|Kishoreganj|Katiadi|Lohajuree
+N|Kishoreganj|Katiadi|Jalalpur
+N|Kishoreganj|Bhairab|Sadekpur
+N|Kishoreganj|Bhairab|Aganagar
+N|Kishoreganj|Bhairab|Shimulkandi
+N|Kishoreganj|Bhairab|Gajaria
+N|Kishoreganj|Bhairab|Kalika Prashad
+N|Kishoreganj|Bhairab|Sreenagar
+N|Kishoreganj|Bhairab|Shibpur
+N|Kishoreganj|Tarail|Taljanga
+N|Kishoreganj|Tarail|Rauti
+N|Kishoreganj|Tarail|Dhola
+N|Kishoreganj|Tarail|Jawar
+N|Kishoreganj|Tarail|Damiha
+N|Kishoreganj|Tarail|Digdair
+N|Kishoreganj|Tarail|Tarail-Sachail
+N|Kishoreganj|Hossainpur|Jinari
+N|Kishoreganj|Hossainpur|Gobindapur
+N|Kishoreganj|Hossainpur|Sidhla
+N|Kishoreganj|Hossainpur|Araibaria
+N|Kishoreganj|Hossainpur|Sahedal
+N|Kishoreganj|Hossainpur|Pumdi
+N|Kishoreganj|Pakundia|Jangalia
+N|Kishoreganj|Pakundia|Hosendi
+N|Kishoreganj|Pakundia|Narandi
+N|Kishoreganj|Pakundia|Shukhia
+N|Kishoreganj|Pakundia|Patuavabga
+N|Kishoreganj|Pakundia|Chandipasha
+N|Kishoreganj|Pakundia|Charfaradi
+N|Kishoreganj|Pakundia|Burudia
+N|Kishoreganj|Pakundia|Egarasindur
+N|Kishoreganj|Pakundia|Pakundia
+N|Kishoreganj|Kuliarchar|Ramdi
+N|Kishoreganj|Kuliarchar|Osmanpur
+N|Kishoreganj|Kuliarchar|Chhaysuti
+N|Kishoreganj|Kuliarchar|Salua
+N|Kishoreganj|Kuliarchar|Gobaria Abdullahpur
+N|Kishoreganj|Kuliarchar|Faridpur
+N|Kishoreganj|Kishoreganj Sadar|Rashidabad
+N|Kishoreganj|Kishoreganj Sadar|Latibabad
+N|Kishoreganj|Kishoreganj Sadar|Maizkhapan
+N|Kishoreganj|Kishoreganj Sadar|Mohinanda
+N|Kishoreganj|Kishoreganj Sadar|Joshodal
+N|Kishoreganj|Kishoreganj Sadar|Bowlai
+N|Kishoreganj|Kishoreganj Sadar|Binnati
+N|Kishoreganj|Kishoreganj Sadar|Maria
+N|Kishoreganj|Kishoreganj Sadar|Chowddoshata
+N|Kishoreganj|Kishoreganj Sadar|Karshakarial
+N|Kishoreganj|Kishoreganj Sadar|Danapatuli
+N|Kishoreganj|Karimganj|Kadirjangal
+N|Kishoreganj|Karimganj|Gujadia
+N|Kishoreganj|Karimganj|Kiraton
+N|Kishoreganj|Karimganj|Barogharia
+N|Kishoreganj|Karimganj|Niamatpur
+N|Kishoreganj|Karimganj|Dehunda
+N|Kishoreganj|Karimganj|Sutarpara
+N|Kishoreganj|Karimganj|Gunodhar
+N|Kishoreganj|Karimganj|Joyka
+N|Kishoreganj|Karimganj|Zafrabad
+N|Kishoreganj|Karimganj|Noabad
+N|Kishoreganj|Bajitpur|Kailag
+N|Kishoreganj|Bajitpur|Pirijpur
+N|Kishoreganj|Bajitpur|Gazirchar
+N|Kishoreganj|Bajitpur|Hilochia
+N|Kishoreganj|Bajitpur|Maijchar9
+N|Kishoreganj|Bajitpur|Homypur
+N|Kishoreganj|Bajitpur|Halimpur
+N|Kishoreganj|Bajitpur|Sararchar
+N|Kishoreganj|Bajitpur|Dilalpur
+N|Kishoreganj|Bajitpur|Dighirpar
+N|Kishoreganj|Bajitpur|Boliardi
+N|Kishoreganj|Austagram|Dewghar
+N|Kishoreganj|Austagram|Kastul
+N|Kishoreganj|Austagram|Austagram Sadar
+N|Kishoreganj|Austagram|Bangalpara
+N|Kishoreganj|Austagram|Kalma
+N|Kishoreganj|Austagram|Adampur
+N|Kishoreganj|Austagram|Khyerpur-Abdullahpur
+N|Kishoreganj|Austagram|Purba Austagram
+N|Kishoreganj|Mithamain|Gopdighi
+N|Kishoreganj|Mithamain|Mithamoin
+N|Kishoreganj|Mithamain|Dhaki
+N|Kishoreganj|Mithamain|Ghagra
+N|Kishoreganj|Mithamain|Keoarjore
+N|Kishoreganj|Mithamain|Katkhal
+N|Kishoreganj|Mithamain|Bairati
+N|Kishoreganj|Nikli|Chatirchar
+N|Kishoreganj|Nikli|Guroi
+N|Kishoreganj|Nikli|Jaraitala
+N|Kishoreganj|Nikli|Nikli Sadar
+N|Kishoreganj|Nikli|Karpasa
+N|Kishoreganj|Nikli|Dampara
+N|Kishoreganj|Nikli|Singpur
+N|Manikganj|Harirampur|Balla
+N|Manikganj|Harirampur|Gala
+N|Manikganj|Harirampur|Chala
+N|Manikganj|Harirampur|Blara
+N|Manikganj|Harirampur|Harukandi
+N|Manikganj|Harirampur|Baira
+N|Manikganj|Harirampur|Ramkrishnapur
+N|Manikganj|Harirampur|Gopinathpur
+N|Manikganj|Harirampur|Kanchanpur
+N|Manikganj|Harirampur|Lacharagonj
+N|Manikganj|Harirampur|Sutalorie
+N|Manikganj|Harirampur|Dhulsura
+N|Manikganj|Harirampur|Azimnagar
+N|Manikganj|Saturia|Baried
+N|Manikganj|Saturia|Dighulia
+N|Manikganj|Saturia|Baliyati
+N|Manikganj|Saturia|Dargram
+N|Manikganj|Saturia|Tilli
+N|Manikganj|Saturia|Hargaj
+N|Manikganj|Saturia|Saturia
+N|Manikganj|Saturia|Dhankora
+N|Manikganj|Saturia|Fukurhati
+N|Manikganj|Manikganj Sadar|Betila-Mitara
+N|Manikganj|Manikganj Sadar|Jagir
+N|Manikganj|Manikganj Sadar|Atigram
+N|Manikganj|Manikganj Sadar|Dighi
+N|Manikganj|Manikganj Sadar|Putile
+N|Manikganj|Manikganj Sadar|Hatipara
+N|Manikganj|Manikganj Sadar|Vararia
+N|Manikganj|Manikganj Sadar|Nbogram
+N|Manikganj|Manikganj Sadar|Garpara
+N|Manikganj|Manikganj Sadar|Krishnapur
+N|Manikganj|Ghior|Paila
+N|Manikganj|Ghior|Shingzuri
+N|Manikganj|Ghior|Baliyakhora
+N|Manikganj|Ghior|Gior
+N|Manikganj|Ghior|Bartia
+N|Manikganj|Ghior|Baniazuri
+N|Manikganj|Ghior|Nalee
+N|Manikganj|Shibalay|Teota
+N|Manikganj|Shibalay|Utholi
+N|Manikganj|Shibalay|Shibaloy
+N|Manikganj|Shibalay|Ulayel
+N|Manikganj|Shibalay|Aruoa
+N|Manikganj|Shibalay|Mohadebpur
+N|Manikganj|Shibalay|Shimulia
+N|Manikganj|Daulatpur|Charkataree
+N|Manikganj|Daulatpur|Bachamara
+N|Manikganj|Daulatpur|Baghutia
+N|Manikganj|Daulatpur|Zionpur
+N|Manikganj|Daulatpur|Khalshi
+N|Manikganj|Daulatpur|Chakmirpur
+N|Manikganj|Daulatpur|Klia
+N|Manikganj|Daulatpur|Dhamswar
+N|Manikganj|Singair|Buyra
+N|Manikganj|Singair|Talebpur
+N|Manikganj|Singair|Singiar
+N|Manikganj|Singair|Baldhara
+N|Manikganj|Singair|Zamsha
+N|Manikganj|Singair|Charigram
+N|Manikganj|Singair|Shayesta
+N|Manikganj|Singair|Joymonto
+N|Manikganj|Singair|Dhalla
+N|Manikganj|Singair|Jamirta
+N|Manikganj|Singair|Chandhar
+N|Dhaka|Savar|Savar
+N|Dhaka|Savar|Birulia
+N|Dhaka|Savar|Dhamsona
+N|Dhaka|Savar|Shimulia
+N|Dhaka|Savar|Ashulia
+N|Dhaka|Savar|Yearpur
+N|Dhaka|Savar|Vakurta
+N|Dhaka|Savar|Pathalia
+N|Dhaka|Savar|Bongaon
+N|Dhaka|Savar|Kaundia
+N|Dhaka|Savar|Tetuljhora
+N|Dhaka|Savar|Aminbazar
+N|Dhaka|Dhamrai|Chauhat
+N|Dhaka|Dhamrai|Amta
+N|Dhaka|Dhamrai|Balia
+N|Dhaka|Dhamrai|Jadabpur
+N|Dhaka|Dhamrai|Baisakanda
+N|Dhaka|Dhamrai|Kushura
+N|Dhaka|Dhamrai|Gangutia
+N|Dhaka|Dhamrai|Sanora
+N|Dhaka|Dhamrai|Sutipara
+N|Dhaka|Dhamrai|Sombhag
+N|Dhaka|Dhamrai|Vararia
+N|Dhaka|Dhamrai|Dhamrai
+N|Dhaka|Dhamrai|Kulla
+N|Dhaka|Dhamrai|Rowail
+N|Dhaka|Dhamrai|Suapur
+N|Dhaka|Dhamrai|Nannar
+N|Dhaka|Keraniganj|Hazratpur
+N|Dhaka|Keraniganj|Kalatia
+N|Dhaka|Keraniganj|Taranagar
+N|Dhaka|Keraniganj|Sakta
+N|Dhaka|Keraniganj|Ruhitpur
+N|Dhaka|Keraniganj|Basta
+N|Dhaka|Keraniganj|Kalindi
+N|Dhaka|Keraniganj|Zinzira
+N|Dhaka|Keraniganj|Suvadda
+N|Dhaka|Keraniganj|Taghoria
+N|Dhaka|Keraniganj|Konda
+N|Dhaka|Keraniganj|Aganagar
+N|Dhaka|Nawabganj|Shikaripara
+N|Dhaka|Nawabganj|Joykrishnapur
+N|Dhaka|Nawabganj|Baruakhali
+N|Dhaka|Nawabganj|Nayansree
+N|Dhaka|Nawabganj|Sholla
+N|Dhaka|Nawabganj|Jantrail
+N|Dhaka|Nawabganj|Bandura
+N|Dhaka|Nawabganj|Kalakopa
+N|Dhaka|Nawabganj|Bakshanagar
+N|Dhaka|Nawabganj|Barrah
+N|Dhaka|Nawabganj|Kailail
+N|Dhaka|Nawabganj|Agla
+N|Dhaka|Nawabganj|Galimpur
+N|Dhaka|Nawabganj|Churain
+N|Dhaka|Dohar|Nayabari
+N|Dhaka|Dohar|Kusumhathi
+N|Dhaka|Dohar|Raipara
+N|Dhaka|Dohar|Sutarpara
+N|Dhaka|Dohar|Narisha
+N|Dhaka|Dohar|Muksudpur
+N|Dhaka|Dohar|Mahmudpur
+N|Dhaka|Dohar|Bilaspur
+N|Munshiganj|Munshiganj Sadar|Rampal
+N|Munshiganj|Munshiganj Sadar|Panchashar
+N|Munshiganj|Munshiganj Sadar|Bajrajogini
+N|Munshiganj|Munshiganj Sadar|Mohakali
+N|Munshiganj|Munshiganj Sadar|Charkewar
+N|Munshiganj|Munshiganj Sadar|Mollakandi
+N|Munshiganj|Munshiganj Sadar|Adhara
+N|Munshiganj|Munshiganj Sadar|Shiloy
+N|Munshiganj|Munshiganj Sadar|Banglabazar
+N|Munshiganj|Sreenagar|Baraikhali
+N|Munshiganj|Sreenagar|Hashara
+N|Munshiganj|Sreenagar|Birtara
+N|Munshiganj|Sreenagar|Shologhor
+N|Munshiganj|Sreenagar|Sreenagar
+N|Munshiganj|Sreenagar|Patabhog
+N|Munshiganj|Sreenagar|Shamshiddi
+N|Munshiganj|Sreenagar|Kolapara
+N|Munshiganj|Sreenagar|Vaggakol
+N|Munshiganj|Sreenagar|Bagra
+N|Munshiganj|Sreenagar|Rarikhal
+N|Munshiganj|Sreenagar|Kukutia
+N|Munshiganj|Sreenagar|Atpara
+N|Munshiganj|Sreenagar|Tantor
+N|Munshiganj|Sirajdikhan|Chitracoat
+N|Munshiganj|Sirajdikhan|Sekhornagar
+N|Munshiganj|Sirajdikhan|Rajanagar
+N|Munshiganj|Sirajdikhan|Keyain
+N|Munshiganj|Sirajdikhan|Basail
+N|Munshiganj|Sirajdikhan|Baluchar
+N|Munshiganj|Sirajdikhan|Latabdi
+N|Munshiganj|Sirajdikhan|Rasunia
+N|Munshiganj|Sirajdikhan|Ichhapura
+N|Munshiganj|Sirajdikhan|Bairagadi
+N|Munshiganj|Sirajdikhan|Malkhanagar
+N|Munshiganj|Sirajdikhan|Madhypara
+N|Munshiganj|Sirajdikhan|Kola
+N|Munshiganj|Sirajdikhan|Joyinshar
+N|Munshiganj|Louhajang|Medinimandal
+N|Munshiganj|Louhajang|Kumarbhog
+N|Munshiganj|Louhajang|Haldia
+N|Munshiganj|Louhajang|Kanaksar
+N|Munshiganj|Louhajang|Lohajang-Teotia
+N|Munshiganj|Louhajang|Bejgaon
+N|Munshiganj|Louhajang|Baultoli
+N|Munshiganj|Louhajang|Khidirpara
+N|Munshiganj|Louhajang|Gaodia
+N|Munshiganj|Louhajang|Kalma
+N|Munshiganj|Gazaria|Gajaria
+N|Munshiganj|Gazaria|Baushia
+N|Munshiganj|Gazaria|Vaberchar
+N|Munshiganj|Gazaria|Baluakandi
+N|Munshiganj|Gazaria|Tengarchar
+N|Munshiganj|Gazaria|Hosendee
+N|Munshiganj|Gazaria|Guagachia
+N|Munshiganj|Gazaria|Imampur
+N|Munshiganj|Tongibari|Betka
+N|Munshiganj|Tongibari|Abdullapur
+N|Munshiganj|Tongibari|Sonarong Tongibari
+N|Munshiganj|Tongibari|Autshahi
+N|Munshiganj|Tongibari|Arial Baligaon
+N|Munshiganj|Tongibari|Dhipur
+N|Munshiganj|Tongibari|Kathadia Shimolia
+N|Munshiganj|Tongibari|Joslong
+N|Munshiganj|Tongibari|Panchgaon
+N|Munshiganj|Tongibari|Kamarkhara
+N|Munshiganj|Tongibari|Hasailbanari
+N|Munshiganj|Tongibari|Dighirpar
+N|Rajbari|Rajbari Sadar|Mijanpur
+N|Rajbari|Rajbari Sadar|Borat
+N|Rajbari|Rajbari Sadar|Chandoni
+N|Rajbari|Rajbari Sadar|Khangonj
+N|Rajbari|Rajbari Sadar|Banibaha
+N|Rajbari|Rajbari Sadar|Dadshee
+N|Rajbari|Rajbari Sadar|Mulghar
+N|Rajbari|Rajbari Sadar|Basantapur
+N|Rajbari|Rajbari Sadar|Khankhanapur
+N|Rajbari|Rajbari Sadar|Alipur
+N|Rajbari|Rajbari Sadar|Ramkantapur
+N|Rajbari|Rajbari Sadar|Shahidwahabpur
+N|Rajbari|Rajbari Sadar|Panchuria
+N|Rajbari|Rajbari Sadar|Sultanpur
+N|Rajbari|Goalanda|Doulatdia
+N|Rajbari|Goalanda|Debugram
+N|Rajbari|Goalanda|Uzancar
+N|Rajbari|Goalanda|Chotovakla
+N|Rajbari|Pangsha|Bahadurpur
+N|Rajbari|Pangsha|Habashpur
+N|Rajbari|Pangsha|Jashai
+N|Rajbari|Pangsha|Babupara
+N|Rajbari|Pangsha|Mourat
+N|Rajbari|Pangsha|Patta
+N|Rajbari|Pangsha|Sarisha
+N|Rajbari|Pangsha|Kalimahar
+N|Rajbari|Pangsha|Kasbamajhail
+N|Rajbari|Pangsha|Machhpara
+N|Rajbari|Baliakandi|Islampur
+N|Rajbari|Baliakandi|Baharpur
+N|Rajbari|Baliakandi|Nawabpur
+N|Rajbari|Baliakandi|Narua
+N|Rajbari|Baliakandi|Baliakandi
+N|Rajbari|Baliakandi|Janjal
+N|Rajbari|Baliakandi|Jamalpur
+N|Rajbari|Kalukhali|Kalukhali
+N|Rajbari|Kalukhali|Ratandia
+N|Rajbari|Kalukhali|Kalikapur
+N|Rajbari|Kalukhali|Boalia
+N|Rajbari|Kalukhali|Majbari
+N|Rajbari|Kalukhali|Madapur
+N|Rajbari|Kalukhali|Shawrail
+N|Rajbari|Kalukhali|Mrigi
+N|Madaripur|Madaripur Sadar|Sirkhara
+N|Madaripur|Madaripur Sadar|Bahadurpur
+N|Madaripur|Madaripur Sadar|Kunia
+N|Madaripur|Madaripur Sadar|Peyarpur
+N|Madaripur|Madaripur Sadar|Kandua
+N|Madaripur|Madaripur Sadar|Mastofapur
+N|Madaripur|Madaripur Sadar|Dudkhali
+N|Madaripur|Madaripur Sadar|Kalikapur
+N|Madaripur|Madaripur Sadar|Chilarchar
+N|Madaripur|Madaripur Sadar|Panchkhola
+N|Madaripur|Madaripur Sadar|Ghatmajhi
+N|Madaripur|Madaripur Sadar|Jhaoudi
+N|Madaripur|Madaripur Sadar|Khoajpur
+N|Madaripur|Madaripur Sadar|Rasti
+N|Madaripur|Madaripur Sadar|Dhurail
+N|Madaripur|Shibchar|Shibchar
+N|Madaripur|Shibchar|Ditiyakhando
+N|Madaripur|Shibchar|Nilokhe
+N|Madaripur|Shibchar|Bandarkhola
+N|Madaripur|Shibchar|Charjanazat
+N|Madaripur|Shibchar|Madbarerchar
+N|Madaripur|Shibchar|Panchar
+N|Madaripur|Shibchar|Sannasirchar
+N|Madaripur|Shibchar|Kathalbari
+N|Madaripur|Shibchar|Kutubpur
+N|Madaripur|Shibchar|Kadirpur
+N|Madaripur|Shibchar|Vhandarikandi
+N|Madaripur|Shibchar|Bahertala South
+N|Madaripur|Shibchar|Baheratala North
+N|Madaripur|Shibchar|Baskandi
+N|Madaripur|Shibchar|Umedpur
+N|Madaripur|Shibchar|Vhadrasion
+N|Madaripur|Shibchar|Shiruail
+N|Madaripur|Shibchar|Dattapara
+N|Madaripur|Kalkini|Alinagar
+N|Madaripur|Kalkini|Baligram
+N|Madaripur|Kalkini|Basgari
+N|Madaripur|Kalkini|Chardoulatkhan
+N|Madaripur|Kalkini|Dashar
+N|Madaripur|Kalkini|Enayetnagor
+N|Madaripur|Kalkini|Gopalpur
+N|Madaripur|Kalkini|Koyaria
+N|Madaripur|Kalkini|Kazibakai
+N|Madaripur|Kalkini|Laxmipur
+N|Madaripur|Kalkini|Nabogram
+N|Madaripur|Kalkini|Ramjanpur
+N|Madaripur|Kalkini|Shahebrampur
+N|Madaripur|Kalkini|Shikarmongol
+N|Madaripur|Rajoir|Haridasdi-Mahendrodi
+N|Madaripur|Rajoir|Kadambari
+N|Madaripur|Rajoir|Bajitpur
+N|Madaripur|Rajoir|Amgram
+N|Madaripur|Rajoir|Rajoir
+N|Madaripur|Rajoir|Khaliya
+N|Madaripur|Rajoir|Ishibpur
+N|Madaripur|Rajoir|Badarpasa
+N|Madaripur|Rajoir|Kabirajpur
+N|Madaripur|Rajoir|Hosenpur
+N|Madaripur|Rajoir|Paikpara
+N|Gopalganj|Gopalganj Sadar|Jalalabad
+N|Gopalganj|Gopalganj Sadar|Shuktail
+N|Gopalganj|Gopalganj Sadar|Chandradighalia
+N|Gopalganj|Gopalganj Sadar|Gopinathpur
+N|Gopalganj|Gopalganj Sadar|Paikkandi
+N|Gopalganj|Gopalganj Sadar|Urfi
+N|Gopalganj|Gopalganj Sadar|Lotifpur
+N|Gopalganj|Gopalganj Sadar|Satpar
+N|Gopalganj|Gopalganj Sadar|Sahapur
+N|Gopalganj|Gopalganj Sadar|Horidaspur
+N|Gopalganj|Gopalganj Sadar|Ulpur
+N|Gopalganj|Gopalganj Sadar|Nizra
+N|Gopalganj|Gopalganj Sadar|Karpara
+N|Gopalganj|Gopalganj Sadar|Durgapur
+N|Gopalganj|Gopalganj Sadar|Kajulia
+N|Gopalganj|Gopalganj Sadar|Majhigati
+N|Gopalganj|Gopalganj Sadar|Roghunathpur
+N|Gopalganj|Gopalganj Sadar|Gobra
+N|Gopalganj|Gopalganj Sadar|Borashi
+N|Gopalganj|Gopalganj Sadar|Kati
+N|Gopalganj|Gopalganj Sadar|Boultali
+N|Gopalganj|Kashiani|Kashiani
+N|Gopalganj|Kashiani|Hatiara
+N|Gopalganj|Kashiani|Fukura
+N|Gopalganj|Kashiani|Rajpat
+N|Gopalganj|Kashiani|Bethuri
+N|Gopalganj|Kashiani|Nijamkandi
+N|Gopalganj|Kashiani|Sajail
+N|Gopalganj|Kashiani|Mamudpur
+N|Gopalganj|Kashiani|Maheshpur
+N|Gopalganj|Kashiani|Orakandia
+N|Gopalganj|Kashiani|Parulia
+N|Gopalganj|Kashiani|Ratail
+N|Gopalganj|Kashiani|Puisur
+N|Gopalganj|Kashiani|Singa
+N|Gopalganj|Tungipara|Kushli
+N|Gopalganj|Tungipara|Gopalpur
+N|Gopalganj|Tungipara|Patgati
+N|Gopalganj|Tungipara|Borni
+N|Gopalganj|Tungipara|Dumaria
+N|Gopalganj|Kotalipara|Sadullapur
+N|Gopalganj|Kotalipara|Ramshil
+N|Gopalganj|Kotalipara|Bandhabari
+N|Gopalganj|Kotalipara|Kolabari
+N|Gopalganj|Kotalipara|Kushla
+N|Gopalganj|Kotalipara|Amtoli
+N|Gopalganj|Kotalipara|Pinjuri
+N|Gopalganj|Kotalipara|Ghaghor
+N|Gopalganj|Kotalipara|Radhaganj
+N|Gopalganj|Kotalipara|Hiron
+N|Gopalganj|Kotalipara|Kandi
+N|Gopalganj|Muksudpur|Ujani
+N|Gopalganj|Muksudpur|Nanikhir
+N|Gopalganj|Muksudpur|Dignagar
+N|Gopalganj|Muksudpur|Poshargati
+N|Gopalganj|Muksudpur|Gobindopur
+N|Gopalganj|Muksudpur|Khandarpara
+N|Gopalganj|Muksudpur|Bohugram
+N|Gopalganj|Muksudpur|Banshbaria
+N|Gopalganj|Muksudpur|Vabrashur
+N|Gopalganj|Muksudpur|Moharajpur
+N|Gopalganj|Muksudpur|Batikamari
+N|Gopalganj|Muksudpur|Jalirpar
+N|Gopalganj|Muksudpur|Raghdi
+N|Gopalganj|Muksudpur|Gohala
+N|Gopalganj|Muksudpur|Mochna
+N|Gopalganj|Muksudpur|Kashalia
+N|Faridpur|Faridpur Sadar|Ishangopalpur
+N|Faridpur|Faridpur Sadar|Charmadbdia
+N|Faridpur|Faridpur Sadar|Aliabad
+N|Faridpur|Faridpur Sadar|Uttarchannel
+N|Faridpur|Faridpur Sadar|Decreerchar
+N|Faridpur|Faridpur Sadar|Majchar
+N|Faridpur|Faridpur Sadar|Krishnanagar
+N|Faridpur|Faridpur Sadar|Ambikapur
+N|Faridpur|Faridpur Sadar|Kanaipur
+N|Faridpur|Faridpur Sadar|Kaijuri
+N|Faridpur|Faridpur Sadar|Greda
+N|Faridpur|Alfadanga|Buraich
+N|Faridpur|Alfadanga|Alfadanga
+N|Faridpur|Alfadanga|Tagarbanda
+N|Faridpur|Alfadanga|Bana
+N|Faridpur|Alfadanga|Panchuria
+N|Faridpur|Alfadanga|Gopalpur
+N|Faridpur|Boalmari|Boalmari
+N|Faridpur|Boalmari|Dadpur
+N|Faridpur|Boalmari|Chatul
+N|Faridpur|Boalmari|Ghoshpur
+N|Faridpur|Boalmari|Gunbaha
+N|Faridpur|Boalmari|Chandpur
+N|Faridpur|Boalmari|Parameshwardi
+N|Faridpur|Boalmari|Satair
+N|Faridpur|Boalmari|Rupapat
+N|Faridpur|Boalmari|Shekhar
+N|Faridpur|Boalmari|Moyna
+N|Faridpur|Sadarpur|Char Bisnopur
+N|Faridpur|Sadarpur|Akoter Char
+N|Faridpur|Sadarpur|Char Nasirpur
+N|Faridpur|Sadarpur|Narikel Bariya
+N|Faridpur|Sadarpur|Bhashanchar
+N|Faridpur|Sadarpur|Krishnapur
+N|Faridpur|Sadarpur|Sadarpur
+N|Faridpur|Sadarpur|Char Manair
+N|Faridpur|Sadarpur|Dhaukhali
+N|Faridpur|Nagarkanda|Charjashordi
+N|Faridpur|Nagarkanda|Purapara
+N|Faridpur|Nagarkanda|Laskardia
+N|Faridpur|Nagarkanda|Ramnagar
+N|Faridpur|Nagarkanda|Kaichail
+N|Faridpur|Nagarkanda|Talma
+N|Faridpur|Nagarkanda|Fulsuti
+N|Faridpur|Nagarkanda|Dangi
+N|Faridpur|Nagarkanda|Kodalia Shohidnagar
+N|Faridpur|Bhanga|Gharua
+N|Faridpur|Bhanga|Nurullagonj
+N|Faridpur|Bhanga|Manikdha
+N|Faridpur|Bhanga|Kawlibera
+N|Faridpur|Bhanga|Nasirabad
+N|Faridpur|Bhanga|Tujerpur
+N|Faridpur|Bhanga|Algi
+N|Faridpur|Bhanga|Chumurdi
+N|Faridpur|Bhanga|Kalamridha
+N|Faridpur|Bhanga|Azimnagor
+N|Faridpur|Bhanga|Chandra
+N|Faridpur|Bhanga|Hamirdi
+N|Faridpur|Char Bhadrasan|Gazirtek
+N|Faridpur|Char Bhadrasan|Char Bhadrasan
+N|Faridpur|Char Bhadrasan|Char Harirampur
+N|Faridpur|Char Bhadrasan|Char Jahukanda
+N|Faridpur|Madhukhali|Madhukhali
+N|Faridpur|Madhukhali|Jahapur
+N|Faridpur|Madhukhali|Gazna
+N|Faridpur|Madhukhali|Megchami
+N|Faridpur|Madhukhali|Raipur
+N|Faridpur|Madhukhali|Bagat
+N|Faridpur|Madhukhali|Dumain
+N|Faridpur|Madhukhali|Nowpara
+N|Faridpur|Madhukhali|Kamarkhali
+N|Faridpur|Saltha|Bhawal
+N|Faridpur|Saltha|Atghar
+N|Faridpur|Saltha|Mazadia
+N|Faridpur|Saltha|Ballabhdi
+N|Faridpur|Saltha|Gatti
+N|Faridpur|Saltha|Jadunandi
+N|Faridpur|Saltha|Ramkantapur
+N|Faridpur|Saltha|Sonapur
+N|Panchagarh|Panchagarh Sadar|Panchagarh Sadar
+N|Panchagarh|Panchagarh Sadar|Satmara
+N|Panchagarh|Panchagarh Sadar|Amarkhana
+N|Panchagarh|Panchagarh Sadar|Haribhasa
+N|Panchagarh|Panchagarh Sadar|Chaklahat
+N|Panchagarh|Panchagarh Sadar|Hafizabad
+N|Panchagarh|Panchagarh Sadar|Kamat Kajol Dighi
+N|Panchagarh|Panchagarh Sadar|Dhakkamara
+N|Panchagarh|Panchagarh Sadar|Magura
+N|Panchagarh|Panchagarh Sadar|Garinabari
+N|Panchagarh|Debiganj|Chilahati
+N|Panchagarh|Debiganj|Shaldanga
+N|Panchagarh|Debiganj|Debiganj Sadar
+N|Panchagarh|Debiganj|Pamuli
+N|Panchagarh|Debiganj|Sundardighi
+N|Panchagarh|Debiganj|Sonahar Mollikadaha
+N|Panchagarh|Debiganj|Tepriganj
+N|Panchagarh|Debiganj|Dandopal
+N|Panchagarh|Debiganj|Debiduba
+N|Panchagarh|Debiganj|Chengthi Hazra Danga
+N|Panchagarh|Boda|Jholaishal Shiri
+N|Panchagarh|Boda|Moidandighi
+N|Panchagarh|Boda|Banghari
+N|Panchagarh|Boda|Kajoldighi Kaligonj
+N|Panchagarh|Boda|Boroshoshi
+N|Panchagarh|Boda|Chandanbari
+N|Panchagarh|Boda|Marea Bamonhat
+N|Panchagarh|Boda|Boda
+N|Panchagarh|Boda|Sakoa
+N|Panchagarh|Boda|Pachpir
+N|Panchagarh|Atowari|Mirgapur
+N|Panchagarh|Atowari|Radhanagar
+N|Panchagarh|Atowari|Toria
+N|Panchagarh|Atowari|Balarampur
+N|Panchagarh|Atowari|Alowakhowa
+N|Panchagarh|Atowari|Dhamor
+N|Panchagarh|Tentulia|Banglabandha
+N|Panchagarh|Tentulia|Bhojoanpur
+N|Panchagarh|Tentulia|Bhojoanpur
+N|Panchagarh|Tentulia|Buraburi
+N|Panchagarh|Tentulia|Debnagar
+N|Panchagarh|Tentulia|Salbahan
+N|Panchagarh|Tentulia|Tentulia
+N|Panchagarh|Tentulia|Timaihat
+N|Dinajpur|Nababganj|Joypur
+N|Dinajpur|Nababganj|Binodnagar
+N|Dinajpur|Nababganj|Golapgonj
+N|Dinajpur|Nababganj|Shalkhuria
+N|Dinajpur|Nababganj|Putimara
+N|Dinajpur|Nababganj|Bhaduria
+N|Dinajpur|Nababganj|Daudpur
+N|Dinajpur|Nababganj|Mahmudpur
+N|Dinajpur|Nababganj|Kushdaha
+N|Dinajpur|Birganj|Shibrampur
+N|Dinajpur|Birganj|Polashbari
+N|Dinajpur|Birganj|Shatagram
+N|Dinajpur|Birganj|Paltapur
+N|Dinajpur|Birganj|Sujalpur
+N|Dinajpur|Birganj|Nijpara
+N|Dinajpur|Birganj|Mohammadpur
+N|Dinajpur|Birganj|Bhognagar
+N|Dinajpur|Birganj|Sator
+N|Dinajpur|Birganj|Mohonpur
+N|Dinajpur|Birganj|Moricha
+N|Dinajpur|Ghoraghat|Bulakipur
+N|Dinajpur|Ghoraghat|Palsha
+N|Dinajpur|Ghoraghat|Singra
+N|Dinajpur|Ghoraghat|Ghoraghat
+N|Dinajpur|Birampur|Mukundopur
+N|Dinajpur|Birampur|Katla
+N|Dinajpur|Birampur|Khanpur
+N|Dinajpur|Birampur|Dior
+N|Dinajpur|Birampur|Binail
+N|Dinajpur|Birampur|Jatbani
+N|Dinajpur|Birampur|Poliproyagpur
+N|Dinajpur|Parbatipur|Belaichandi
+N|Dinajpur|Parbatipur|Monmothopur
+N|Dinajpur|Parbatipur|Rampur
+N|Dinajpur|Parbatipur|Polashbari
+N|Dinajpur|Parbatipur|Chandipur
+N|Dinajpur|Parbatipur|Mominpur
+N|Dinajpur|Parbatipur|Mostofapur
+N|Dinajpur|Parbatipur|Habra
+N|Dinajpur|Parbatipur|Hamidpur
+N|Dinajpur|Parbatipur|Harirampur
+N|Dinajpur|Bochaganj|Nafanagar
+N|Dinajpur|Bochaganj|Eshania
+N|Dinajpur|Bochaganj|Atgaon
+N|Dinajpur|Bochaganj|Shatail
+N|Dinajpur|Bochaganj|Rongaon
+N|Dinajpur|Bochaganj|Murshidhat
+N|Dinajpur|Kaharole|Dabor
+N|Dinajpur|Kaharole|Rasulpur
+N|Dinajpur|Kaharole|Mukundapur
+N|Dinajpur|Kaharole|Targao
+N|Dinajpur|Kaharole|Ramchandrapur
+N|Dinajpur|Kaharole|Sundarpur
+N|Dinajpur|Fulbari|Aloary
+N|Dinajpur|Fulbari|Aladipur
+N|Dinajpur|Fulbari|Kagihal
+N|Dinajpur|Fulbari|Bethdighi
+N|Dinajpur|Fulbari|Khairbari
+N|Dinajpur|Fulbari|Daulatpur
+N|Dinajpur|Fulbari|Shibnagor
+N|Dinajpur|Dinajpur Sadar|Chealgazi
+N|Dinajpur|Dinajpur Sadar|Sundorbon
+N|Dinajpur|Dinajpur Sadar|Fazilpur
+N|Dinajpur|Dinajpur Sadar|Shekpura
+N|Dinajpur|Dinajpur Sadar|Shashora
+N|Dinajpur|Dinajpur Sadar|Auliapur
+N|Dinajpur|Dinajpur Sadar|Uthrail
+N|Dinajpur|Dinajpur Sadar|Sankarpur
+N|Dinajpur|Dinajpur Sadar|Askorpur
+N|Dinajpur|Dinajpur Sadar|Kamalpur
+N|Dinajpur|Hakimpur|Alihat
+N|Dinajpur|Hakimpur|Khattamadobpara
+N|Dinajpur|Hakimpur|Boalder
+N|Dinajpur|Khansama|Alokjhari
+N|Dinajpur|Khansama|Bherbheri
+N|Dinajpur|Khansama|Angarpara
+N|Dinajpur|Khansama|Goaldihi
+N|Dinajpur|Khansama|Bhabki
+N|Dinajpur|Khansama|Khamarpara
+N|Dinajpur|Birol|Azimpur
+N|Dinajpur|Birol|Farakkabad
+N|Dinajpur|Birol|Dhamoir
+N|Dinajpur|Birol|Shohorgram
+N|Dinajpur|Birol|Birol
+N|Dinajpur|Birol|Bhandra
+N|Dinajpur|Birol|Bijora
+N|Dinajpur|Birol|Dharmapur
+N|Dinajpur|Birol|Mongalpur
+N|Dinajpur|Birol|Ranipukur
+N|Dinajpur|Birol|Rajarampur
+N|Dinajpur|Chirirbandar|Nashratpur
+N|Dinajpur|Chirirbandar|Satnala
+N|Dinajpur|Chirirbandar|Fatejangpur
+N|Dinajpur|Chirirbandar|Isobpur
+N|Dinajpur|Chirirbandar|Abdulpur
+N|Dinajpur|Chirirbandar|Amarpur
+N|Dinajpur|Chirirbandar|Auliapukur
+N|Dinajpur|Chirirbandar|Saitara
+N|Dinajpur|Chirirbandar|Viail
+N|Dinajpur|Chirirbandar|Punotti
+N|Dinajpur|Chirirbandar|Tetulia
+N|Dinajpur|Chirirbandar|Alokdihi
+N|Lalmonirhat|Lalmonirhat Sadar|Rajpur
+N|Lalmonirhat|Lalmonirhat Sadar|Harati
+N|Lalmonirhat|Lalmonirhat Sadar|Mogolhat
+N|Lalmonirhat|Lalmonirhat Sadar|Gokunda
+N|Lalmonirhat|Lalmonirhat Sadar|Barobari
+N|Lalmonirhat|Lalmonirhat Sadar|Kulaghat
+N|Lalmonirhat|Lalmonirhat Sadar|Mohendranagar
+N|Lalmonirhat|Lalmonirhat Sadar|Khuniagachh
+N|Lalmonirhat|Lalmonirhat Sadar|Panchagram
+N|Lalmonirhat|Kaliganj|Bhotmari
+N|Lalmonirhat|Kaliganj|Modati
+N|Lalmonirhat|Kaliganj|Dologram
+N|Lalmonirhat|Kaliganj|Tushbhandar
+N|Lalmonirhat|Kaliganj|Goral
+N|Lalmonirhat|Kaliganj|Chondropur
+N|Lalmonirhat|Kaliganj|Cholbola
+N|Lalmonirhat|Kaliganj|Kakina
+N|Lalmonirhat|Hatibandha|Barokhata
+N|Lalmonirhat|Hatibandha|Goddimari
+N|Lalmonirhat|Hatibandha|Singimari
+N|Lalmonirhat|Hatibandha|Tongvhanga
+N|Lalmonirhat|Hatibandha|Sindurna
+N|Lalmonirhat|Hatibandha|Paticapara
+N|Lalmonirhat|Hatibandha|Nowdabas
+N|Lalmonirhat|Hatibandha|Gotamari
+N|Lalmonirhat|Hatibandha|Vhelaguri
+N|Lalmonirhat|Hatibandha|Shaniajan
+N|Lalmonirhat|Hatibandha|Fakirpara
+N|Lalmonirhat|Hatibandha|Dawabari
+N|Lalmonirhat|Patgram|Sreerampur
+N|Lalmonirhat|Patgram|Patgram
+N|Lalmonirhat|Patgram|Jagatber
+N|Lalmonirhat|Patgram|Kuchlibari
+N|Lalmonirhat|Patgram|Jongra
+N|Lalmonirhat|Patgram|Baura
+N|Lalmonirhat|Patgram|Dahagram
+N|Lalmonirhat|Patgram|Burimari
+N|Lalmonirhat|Aditmari|Bhelabari
+N|Lalmonirhat|Aditmari|Bhadai
+N|Lalmonirhat|Aditmari|Kamlabari
+N|Lalmonirhat|Aditmari|Durgapur
+N|Lalmonirhat|Aditmari|Sarpukur
+N|Lalmonirhat|Aditmari|Saptibari
+N|Lalmonirhat|Aditmari|Palashi
+N|Lalmonirhat|Aditmari|Mohishkhocha
+N|Nilphamari|Saidpur|Kamarpukur
+N|Nilphamari|Saidpur|Kasiram Belpukur
+N|Nilphamari|Saidpur|Bangalipur
+N|Nilphamari|Saidpur|Botlagari
+N|Nilphamari|Saidpur|Khata Madhupur
+N|Nilphamari|Domar|Gomnati
+N|Nilphamari|Domar|Bhogdaburi
+N|Nilphamari|Domar|Ketkibari
+N|Nilphamari|Domar|Jorabari
+N|Nilphamari|Domar|Bamunia
+N|Nilphamari|Domar|Panga Motukpur
+N|Nilphamari|Domar|Boragari
+N|Nilphamari|Domar|Domar
+N|Nilphamari|Domar|Sonaray
+N|Nilphamari|Domar|Harinchara
+N|Nilphamari|Dimla|Paschim Chhatnay
+N|Nilphamari|Dimla|Balapara
+N|Nilphamari|Dimla|Dimla Sadar
+N|Nilphamari|Dimla|Khogakharibari
+N|Nilphamari|Dimla|Gayabari
+N|Nilphamari|Dimla|Noutara
+N|Nilphamari|Dimla|Khalisha Chapani
+N|Nilphamari|Dimla|Jhunagach Chapani
+N|Nilphamari|Dimla|Tepa Khribari
+N|Nilphamari|Dimla|Purba Chhatnay
+N|Nilphamari|Jaldhaka|Douabari
+N|Nilphamari|Jaldhaka|Golmunda
+N|Nilphamari|Jaldhaka|Balagram
+N|Nilphamari|Jaldhaka|Golna
+N|Nilphamari|Jaldhaka|Dharmapal
+N|Nilphamari|Jaldhaka|Simulbari
+N|Nilphamari|Jaldhaka|Mirganj
+N|Nilphamari|Jaldhaka|Kathali
+N|Nilphamari|Jaldhaka|Khutamara
+N|Nilphamari|Jaldhaka|Shaulmari
+N|Nilphamari|Jaldhaka|Kaimari
+N|Nilphamari|Kishoreganj|Barabhita
+N|Nilphamari|Kishoreganj|Putimari
+N|Nilphamari|Kishoreganj|Nitai
+N|Nilphamari|Kishoreganj|Bahagili
+N|Nilphamari|Kishoreganj|Chandkhana
+N|Nilphamari|Kishoreganj|Kishoreganj
+N|Nilphamari|Kishoreganj|Ranachandi
+N|Nilphamari|Kishoreganj|Garagram
+N|Nilphamari|Kishoreganj|Magura
+N|Nilphamari|Nilphamari Sadar|Chaora Bargacha
+N|Nilphamari|Nilphamari Sadar|Gorgram
+N|Nilphamari|Nilphamari Sadar|Khoksabari
+N|Nilphamari|Nilphamari Sadar|Palasbari
+N|Nilphamari|Nilphamari Sadar|Ramnagar
+N|Nilphamari|Nilphamari Sadar|Kachukata
+N|Nilphamari|Nilphamari Sadar|Panchapukur
+N|Nilphamari|Nilphamari Sadar|Itakhola
+N|Nilphamari|Nilphamari Sadar|Kundapukur
+N|Nilphamari|Nilphamari Sadar|Sonaray
+N|Nilphamari|Nilphamari Sadar|Songalsi
+N|Nilphamari|Nilphamari Sadar|Charaikhola
+N|Nilphamari|Nilphamari Sadar|Chapra Sarnjami
+N|Nilphamari|Nilphamari Sadar|Lakshmicha
+N|Nilphamari|Nilphamari Sadar|Tupamari
+N|Gaibandha|Sadullapur|Rasulpur
+N|Gaibandha|Sadullapur|Noldanga
+N|Gaibandha|Sadullapur|Damodorpur
+N|Gaibandha|Sadullapur|Jamalpur
+N|Gaibandha|Sadullapur|Faridpur
+N|Gaibandha|Sadullapur|Dhaperhat
+N|Gaibandha|Sadullapur|Idilpur
+N|Gaibandha|Sadullapur|Vatgram
+N|Gaibandha|Sadullapur|Bongram
+N|Gaibandha|Sadullapur|Kamarpara
+N|Gaibandha|Sadullapur|Khodkomor
+N|Gaibandha|Gaibandha Sadar|Laxmipur
+N|Gaibandha|Gaibandha Sadar|Malibari
+N|Gaibandha|Gaibandha Sadar|Kuptola
+N|Gaibandha|Gaibandha Sadar|Shahapara
+N|Gaibandha|Gaibandha Sadar|Ballamjhar
+N|Gaibandha|Gaibandha Sadar|Ramchandrapur
+N|Gaibandha|Gaibandha Sadar|Badiakhali
+N|Gaibandha|Gaibandha Sadar|Boali
+N|Gaibandha|Gaibandha Sadar|Ghagoa
+N|Gaibandha|Gaibandha Sadar|Gidari
+N|Gaibandha|Gaibandha Sadar|Kholahati
+N|Gaibandha|Gaibandha Sadar|Mollarchar
+N|Gaibandha|Gaibandha Sadar|Kamarjani
+N|Gaibandha|Palashbari|Kishoregari
+N|Gaibandha|Palashbari|Hosenpur
+N|Gaibandha|Palashbari|Palashbari
+N|Gaibandha|Palashbari|Barisal
+N|Gaibandha|Palashbari|Mohdipur
+N|Gaibandha|Palashbari|Betkapa
+N|Gaibandha|Palashbari|Pobnapur
+N|Gaibandha|Palashbari|Monohorpur
+N|Gaibandha|Palashbari|Harinathpur
+N|Gaibandha|Saghata|Padumsahar
+N|Gaibandha|Saghata|Varotkhali
+N|Gaibandha|Saghata|Saghata
+N|Gaibandha|Saghata|Muktinagar
+N|Gaibandha|Saghata|Kachua
+N|Gaibandha|Saghata|Ghuridah
+N|Gaibandha|Saghata|Holdia
+N|Gaibandha|Saghata|Jumarbari
+N|Gaibandha|Saghata|Kamalerpara
+N|Gaibandha|Saghata|Bonarpara
+N|Gaibandha|Gobindaganj|Kamdia
+N|Gaibandha|Gobindaganj|Katabari
+N|Gaibandha|Gobindaganj|Shakhahar
+N|Gaibandha|Gobindaganj|Rajahar
+N|Gaibandha|Gobindaganj|Sapmara
+N|Gaibandha|Gobindaganj|Dorbosto
+N|Gaibandha|Gobindaganj|Talukkanupur
+N|Gaibandha|Gobindaganj|Nakai
+N|Gaibandha|Gobindaganj|Harirampur
+N|Gaibandha|Gobindaganj|Rakhalburuj
+N|Gaibandha|Gobindaganj|Phulbari
+N|Gaibandha|Gobindaganj|Gumaniganj
+N|Gaibandha|Gobindaganj|Kamardoho
+N|Gaibandha|Gobindaganj|Kochasahar
+N|Gaibandha|Gobindaganj|Shibpur
+N|Gaibandha|Gobindaganj|Mahimaganj
+N|Gaibandha|Gobindaganj|Shalmara
+N|Gaibandha|Sundarganj|Bamondanga
+N|Gaibandha|Sundarganj|Sonaroy
+N|Gaibandha|Sundarganj|Tarapur
+N|Gaibandha|Sundarganj|Belka
+N|Gaibandha|Sundarganj|Dohbond
+N|Gaibandha|Sundarganj|Sorbanondo
+N|Gaibandha|Sundarganj|Ramjibon
+N|Gaibandha|Sundarganj|Dhopadanga
+N|Gaibandha|Sundarganj|Chaporhati
+N|Gaibandha|Sundarganj|Shantiram
+N|Gaibandha|Sundarganj|Konchibari
+N|Gaibandha|Sundarganj|Sreepur
+N|Gaibandha|Sundarganj|Chandipur
+N|Gaibandha|Sundarganj|Kapasia
+N|Gaibandha|Sundarganj|Haripur
+N|Gaibandha|Fulchhari|Kanchipara
+N|Gaibandha|Fulchhari|Uria
+N|Gaibandha|Fulchhari|Udakhali
+N|Gaibandha|Fulchhari|Gazaria
+N|Gaibandha|Fulchhari|Phulchari
+N|Gaibandha|Fulchhari|Erendabari
+N|Gaibandha|Fulchhari|Fazlupur
+N|Thakurgaon|Ruhia|Ruhea
+N|Thakurgaon|Ruhia|Akhanagar
+N|Thakurgaon|Thakurgaon Sadar|Ahcha
+N|Thakurgaon|Bhulli|Baragaon
+N|Thakurgaon|Bhulli|Balia
+N|Thakurgaon|Bhulli|Auliapur
+N|Thakurgaon|Thakurgaon Sadar|Chilarang
+N|Thakurgaon|Thakurgaon Sadar|Rahimanpur
+N|Thakurgaon|Thakurgaon Sadar|Roypur
+N|Thakurgaon|Thakurgaon Sadar|Jamalpur
+N|Thakurgaon|Thakurgaon Sadar|Mohammadpur
+N|Thakurgaon|Thakurgaon Sadar|Salandar
+N|Thakurgaon|Thakurgaon Sadar|Gareya
+N|Thakurgaon|Ruhia|Rajagaon
+N|Thakurgaon|Bhulli|Debipur
+N|Thakurgaon|Thakurgaon Sadar|Nargun
+N|Thakurgaon|Thakurgaon Sadar|Jagannathpur
+N|Thakurgaon|Bhulli|Sukhanpukhari
+N|Thakurgaon|Thakurgaon Sadar|Begunbari
+N|Thakurgaon|Ruhia|Ruhia Pashchim
+N|Thakurgaon|Ruhia|Dholarhat
+N|Thakurgaon|Pirganj|Bhomradaha
+N|Thakurgaon|Pirganj|Kosharaniganj
+N|Thakurgaon|Pirganj|Khangaon
+N|Thakurgaon|Pirganj|Saidpur
+N|Thakurgaon|Pirganj|Pirganj
+N|Thakurgaon|Pirganj|Hajipur
+N|Thakurgaon|Pirganj|Daulatpur
+N|Thakurgaon|Pirganj|Sengaon
+N|Thakurgaon|Pirganj|Jabarhat
+N|Thakurgaon|Pirganj|Bairchuna
+N|Thakurgaon|Ranishankail|Dhormogarh
+N|Thakurgaon|Ranishankail|Nekmorod
+N|Thakurgaon|Ranishankail|Hosengaon
+N|Thakurgaon|Ranishankail|Lehemba
+N|Thakurgaon|Ranishankail|Bachor
+N|Thakurgaon|Ranishankail|Kashipur
+N|Thakurgaon|Ranishankail|Ratore
+N|Thakurgaon|Ranishankail|Nonduar
+N|Thakurgaon|Haripur|Gedura
+N|Thakurgaon|Haripur|Amgaon
+N|Thakurgaon|Haripur|Bakua
+N|Thakurgaon|Haripur|Dangipara
+N|Thakurgaon|Haripur|Haripur
+N|Thakurgaon|Haripur|Bhaturia
+N|Thakurgaon|Baliadangi|Paria
+N|Thakurgaon|Baliadangi|Charol
+N|Thakurgaon|Baliadangi|Dhontola
+N|Thakurgaon|Baliadangi|Boropalashbari
+N|Thakurgaon|Baliadangi|Duosuo
+N|Thakurgaon|Baliadangi|Vanor
+N|Thakurgaon|Baliadangi|Amjankhore
+N|Thakurgaon|Baliadangi|Borobari
+N|Rangpur|Rangpur Sadar|Mominpur
+N|Rangpur|Rangpur Sadar|Horidebpur
+N|Rangpur|Rangpur Sadar|Uttam
+N|Rangpur|Rangpur Sadar|Porshuram
+N|Rangpur|Rangpur Sadar|Topodhan
+N|Rangpur|Rangpur Sadar|Satgara
+N|Rangpur|Rangpur Sadar|Rajendrapur
+N|Rangpur|Rangpur Sadar|Sadwapuskoroni
+N|Rangpur|Rangpur Sadar|Chandanpat
+N|Rangpur|Rangpur Sadar|Dorshona
+N|Rangpur|Rangpur Sadar|Tampat
+N|Rangpur|Gangachara|Betgari
+N|Rangpur|Gangachara|Kholeya
+N|Rangpur|Gangachara|Borobil
+N|Rangpur|Gangachara|Kolcondo
+N|Rangpur|Gangachara|Gongachora
+N|Rangpur|Gangachara|Gojoghonta
+N|Rangpur|Gangachara|Morneya
+N|Rangpur|Gangachara|Alambiditor
+N|Rangpur|Gangachara|Lakkhitari
+N|Rangpur|Gangachara|Nohali
+N|Rangpur|Taraganj|Kurshatara
+N|Rangpur|Taraganj|Alampur
+N|Rangpur|Taraganj|Soyar
+N|Rangpur|Taraganj|Ikorchali
+N|Rangpur|Taraganj|Hariarkuthi
+N|Rangpur|Badarganj|Radhanagar
+N|Rangpur|Badarganj|Gopinathpur
+N|Rangpur|Badarganj|Modhupur
+N|Rangpur|Badarganj|Kutubpur
+N|Rangpur|Badarganj|Bishnapur
+N|Rangpur|Badarganj|Kalupara
+N|Rangpur|Badarganj|Lohanipara
+N|Rangpur|Badarganj|Gopalpur
+N|Rangpur|Badarganj|Damodorpur
+N|Rangpur|Badarganj|Ramnathpurupb
+N|Rangpur|Mithapukur|Khoragach
+N|Rangpur|Mithapukur|Ranipukur
+N|Rangpur|Mithapukur|Payrabond
+N|Rangpur|Mithapukur|Vangni
+N|Rangpur|Mithapukur|Balarhat
+N|Rangpur|Mithapukur|Kafrikhal
+N|Rangpur|Mithapukur|Latibpur
+N|Rangpur|Mithapukur|Chengmari
+N|Rangpur|Mithapukur|Moyenpur
+N|Rangpur|Mithapukur|Baluya Masimpur
+N|Rangpur|Mithapukur|Borobala
+N|Rangpur|Mithapukur|Mirzapur
+N|Rangpur|Mithapukur|Imadpur
+N|Rangpur|Mithapukur|Milonpur
+N|Rangpur|Mithapukur|Mgopalpur
+N|Rangpur|Mithapukur|Durgapur
+N|Rangpur|Mithapukur|Boro Hazratpur
+N|Rangpur|Pirganj|Chattracol
+N|Rangpur|Pirganj|Vendabari
+N|Rangpur|Pirganj|Borodargah
+N|Rangpur|Pirganj|Kumedpur
+N|Rangpur|Pirganj|Modankhali
+N|Rangpur|Pirganj|Tukuria
+N|Rangpur|Pirganj|Boro Alampur
+N|Rangpur|Pirganj|Raypur
+N|Rangpur|Pirganj|Pirgonj
+N|Rangpur|Pirganj|Shanerhat
+N|Rangpur|Pirganj|Mithipur
+N|Rangpur|Pirganj|Ramnathpur
+N|Rangpur|Pirganj|Chattra
+N|Rangpur|Pirganj|Kabilpur
+N|Rangpur|Pirganj|Pachgachi
+N|Rangpur|Kaunia|Sarai
+N|Rangpur|Kaunia|Balapara
+N|Rangpur|Kaunia|Shahidbag
+N|Rangpur|Kaunia|Haragach
+N|Rangpur|Kaunia|Tepamodhupur
+N|Rangpur|Kaunia|Kurshaupk
+N|Rangpur|Pirgachha|Kollyani
+N|Rangpur|Pirgachha|Parul
+N|Rangpur|Pirgachha|Itakumari
+N|Rangpur|Pirgachha|Saula
+N|Rangpur|Pirgachha|Kandi
+N|Rangpur|Pirgachha|Pirgacha
+N|Rangpur|Pirgachha|Annodanagar
+N|Rangpur|Pirgachha|Tambulpur
+N|Rangpur|Pirgachha|Koikuri
+N|Kurigram|Kurigram Sadar|Holokhana
+N|Kurigram|Kurigram Sadar|Ghogadhoh
+N|Kurigram|Kurigram Sadar|Belgacha
+N|Kurigram|Kurigram Sadar|Mogolbasa
+N|Kurigram|Kurigram Sadar|Panchgachi
+N|Kurigram|Kurigram Sadar|Jatrapur
+N|Kurigram|Kurigram Sadar|Kanthalbari
+N|Kurigram|Kurigram Sadar|Bhogdanga
+N|Kurigram|Nageshwari|Ramkhana
+N|Kurigram|Nageshwari|Raigonj
+N|Kurigram|Nageshwari|Bamondanga
+N|Kurigram|Nageshwari|Berubari
+N|Kurigram|Nageshwari|Sontaspur
+N|Kurigram|Nageshwari|Hasnabad
+N|Kurigram|Nageshwari|Newyashi
+N|Kurigram|Nageshwari|Bhitorbond
+N|Kurigram|Nageshwari|Kaligonj
+N|Kurigram|Nageshwari|Noonkhawa
+N|Kurigram|Nageshwari|Narayanpur
+N|Kurigram|Nageshwari|Kedar
+N|Kurigram|Nageshwari|Kachakata
+N|Kurigram|Nageshwari|Bollobherkhas
+N|Kurigram|Bhurungamari|Pathordubi
+N|Kurigram|Bhurungamari|Shilkhuri
+N|Kurigram|Bhurungamari|Tilai
+N|Kurigram|Bhurungamari|Paikarchara
+N|Kurigram|Bhurungamari|Bhurungamari
+N|Kurigram|Bhurungamari|Joymonirhat
+N|Kurigram|Bhurungamari|Andharirjhar
+N|Kurigram|Bhurungamari|Char-Bhurungamari
+N|Kurigram|Bhurungamari|Bangasonahat
+N|Kurigram|Bhurungamari|Boldia
+N|Kurigram|Phulbari|Nawdanga
+N|Kurigram|Phulbari|Shimulbari
+N|Kurigram|Phulbari|Phulbari
+N|Kurigram|Phulbari|Baravita
+N|Kurigram|Phulbari|Bhangamor
+N|Kurigram|Phulbari|Kashipur
+N|Kurigram|Rajarhat|Chinai
+N|Kurigram|Rajarhat|Rajarhat
+N|Kurigram|Rajarhat|Nazimkhan
+N|Kurigram|Rajarhat|Gharialdanga
+N|Kurigram|Rajarhat|Chakirpashar
+N|Kurigram|Rajarhat|Biddanondo
+N|Kurigram|Rajarhat|Umarmajid
+N|Kurigram|Ulipur|Daldalia
+N|Kurigram|Ulipur|Durgapur
+N|Kurigram|Ulipur|Pandul
+N|Kurigram|Ulipur|Buraburi
+N|Kurigram|Ulipur|Dharanibari
+N|Kurigram|Ulipur|Dhamsreni
+N|Kurigram|Ulipur|Gunaigas
+N|Kurigram|Ulipur|Bazra
+N|Kurigram|Ulipur|Tobockpur
+N|Kurigram|Ulipur|Hatia
+N|Kurigram|Ulipur|Begumgonj
+N|Kurigram|Ulipur|Shahabiar Alga
+N|Kurigram|Ulipur|Thetrai
+N|Kurigram|Chilmari|Ranigonj
+N|Kurigram|Chilmari|Nayarhat
+N|Kurigram|Chilmari|Thanahat
+N|Kurigram|Chilmari|Ramna
+N|Kurigram|Chilmari|Chilmari
+N|Kurigram|Chilmari|Austomirchar
+N|Kurigram|Roumari|Dadevanga
+N|Kurigram|Roumari|Shoulemari
+N|Kurigram|Roumari|Bondober
+N|Kurigram|Roumari|Rowmari
+N|Kurigram|Roumari|Jadurchar
+N|Kurigram|Rajibpur|Rajibpur
+N|Kurigram|Rajibpur|Kodalkati
+N|Kurigram|Rajibpur|Mohongonj
+N|Sherpur|Sherpur Sadar|Kamararchor
+N|Sherpur|Sherpur Sadar|Chorsherpur
+N|Sherpur|Sherpur Sadar|Bajitkhila
+N|Sherpur|Sherpur Sadar|Gajir Khamar
+N|Sherpur|Sherpur Sadar|Dhola
+N|Sherpur|Sherpur Sadar|Pakuriya
+N|Sherpur|Sherpur Sadar|Vatshala
+N|Sherpur|Sherpur Sadar|Losmonpur
+N|Sherpur|Sherpur Sadar|Rouha
+N|Sherpur|Sherpur Sadar|Kamariya
+N|Sherpur|Sherpur Sadar|Chor Mochoriya
+N|Sherpur|Sherpur Sadar|Chorpokhimari
+N|Sherpur|Sherpur Sadar|Betmari Ghughurakandi
+N|Sherpur|Sherpur Sadar|Balairchar
+N|Sherpur|Nalitabari|Puraga
+N|Sherpur|Nalitabari|Nonni
+N|Sherpur|Nalitabari|Morichpuran
+N|Sherpur|Nalitabari|Rajnogor
+N|Sherpur|Nalitabari|Nayabil
+N|Sherpur|Nalitabari|Ramchondrokura
+N|Sherpur|Nalitabari|Kakorkandhi
+N|Sherpur|Nalitabari|Nalitabari
+N|Sherpur|Nalitabari|Juganiya
+N|Sherpur|Nalitabari|Bagber
+N|Sherpur|Nalitabari|Koloshpar
+N|Sherpur|Nalitabari|Rupnarayankura
+N|Sherpur|Sreebardi|Ranishimul
+N|Sherpur|Sreebardi|Singabaruna
+N|Sherpur|Sreebardi|Kakilakura
+N|Sherpur|Sreebardi|Tatihati
+N|Sherpur|Sreebardi|Gosaipur
+N|Sherpur|Sreebardi|Sreebordi
+N|Sherpur|Sreebardi|Bhelua
+N|Sherpur|Sreebardi|Kharia Kazirchar
+N|Sherpur|Sreebardi|Kurikahonia
+N|Sherpur|Sreebardi|Garjaripa
+N|Sherpur|Nakla|Gonopoddi
+N|Sherpur|Nakla|Nokla
+N|Sherpur|Nakla|Urpha
+N|Sherpur|Nakla|Gourdwar
+N|Sherpur|Nakla|Baneshwardi
+N|Sherpur|Nakla|Pathakata
+N|Sherpur|Nakla|Talki
+N|Sherpur|Nakla|Choraustadhar
+N|Sherpur|Nakla|Chandrakona
+N|Sherpur|Jhenaigati|Kansa
+N|Sherpur|Jhenaigati|Dansail
+N|Sherpur|Jhenaigati|Nolkura
+N|Sherpur|Jhenaigati|Gouripur
+N|Sherpur|Jhenaigati|Jhenaigati
+N|Sherpur|Jhenaigati|Hatibandha
+N|Sherpur|Jhenaigati|Malijhikanda
+N|Mymensingh|Fulbaria|Deukhola
+N|Mymensingh|Fulbaria|Naogaon
+N|Mymensingh|Fulbaria|Putijana
+N|Mymensingh|Fulbaria|Kushmail
+N|Mymensingh|Fulbaria|Fulbaria
+N|Mymensingh|Fulbaria|Bakta
+N|Mymensingh|Fulbaria|Rangamatia
+N|Mymensingh|Fulbaria|Enayetpur
+N|Mymensingh|Fulbaria|Kaladaha
+N|Mymensingh|Fulbaria|Radhakanai
+N|Mymensingh|Fulbaria|Asimpatuli
+N|Mymensingh|Fulbaria|Vobanipur
+N|Mymensingh|Fulbaria|Balian
+N|Mymensingh|Trishal|Dhanikhola
+N|Mymensingh|Trishal|Bailor
+N|Mymensingh|Trishal|Kanthal
+N|Mymensingh|Trishal|Kanihari
+N|Mymensingh|Trishal|Trishal
+N|Mymensingh|Trishal|Harirampur
+N|Mymensingh|Trishal|Sakhua
+N|Mymensingh|Trishal|Balipara
+N|Mymensingh|Trishal|Mokshapur
+N|Mymensingh|Trishal|Mathbari
+N|Mymensingh|Trishal|Amirabari
+N|Mymensingh|Trishal|Rampur
+N|Mymensingh|Bhaluka|Uthura
+N|Mymensingh|Bhaluka|Meduari
+N|Mymensingh|Bhaluka|Varadoba
+N|Mymensingh|Bhaluka|Dhitpur
+N|Mymensingh|Bhaluka|Dakatia
+N|Mymensingh|Bhaluka|Birunia
+N|Mymensingh|Bhaluka|Bhaluka
+N|Mymensingh|Bhaluka|Mallikbari
+N|Mymensingh|Bhaluka|Kachina
+N|Mymensingh|Bhaluka|Habirbari
+N|Mymensingh|Bhaluka|Rajoi
+N|Mymensingh|Muktagachha|Dulla
+N|Mymensingh|Muktagachha|Borogram
+N|Mymensingh|Muktagachha|Tarati
+N|Mymensingh|Muktagachha|Kumargata
+N|Mymensingh|Muktagachha|Basati
+N|Mymensingh|Muktagachha|Mankon
+N|Mymensingh|Muktagachha|Ghoga
+N|Mymensingh|Muktagachha|Daogaon
+N|Mymensingh|Muktagachha|Kashimpur
+N|Mymensingh|Muktagachha|Kheruajani
+N|Mymensingh|Mymensingh Sadar|Austadhar
+N|Mymensingh|Mymensingh Sadar|Bororchar
+N|Mymensingh|Mymensingh Sadar|Dapunia
+N|Mymensingh|Mymensingh Sadar|Aqua
+N|Mymensingh|Mymensingh Sadar|Khagdohor
+N|Mymensingh|Mymensingh Sadar|Charnilaxmia
+N|Mymensingh|Mymensingh Sadar|Kushtia
+N|Mymensingh|Mymensingh Sadar|Paranganj
+N|Mymensingh|Mymensingh Sadar|Sirta
+N|Mymensingh|Mymensingh Sadar|Char Ishwardia
+N|Mymensingh|Mymensingh Sadar|Ghagra
+N|Mymensingh|Mymensingh Sadar|Vabokhali
+N|Mymensingh|Mymensingh Sadar|Boyra
+N|Mymensingh|Dhobaura|Dakshin Maijpara
+N|Mymensingh|Dhobaura|Gamaritola
+N|Mymensingh|Dhobaura|Dhobaura
+N|Mymensingh|Dhobaura|Porakandulia
+N|Mymensingh|Dhobaura|Goatala
+N|Mymensingh|Dhobaura|Ghoshgaon
+N|Mymensingh|Dhobaura|Baghber
+N|Mymensingh|Fulpur|Rambhadrapur
+N|Mymensingh|Fulpur|Sondhara
+N|Mymensingh|Fulpur|Vaitkandi
+N|Mymensingh|Fulpur|Singheshwar
+N|Mymensingh|Fulpur|Phulpur
+N|Mymensingh|Tarakanda|Banihala
+N|Mymensingh|Tarakanda|Biska
+N|Mymensingh|Fulpur|Baola
+N|Mymensingh|Fulpur|Payari
+N|Mymensingh|Fulpur|Balia
+N|Mymensingh|Fulpur|Rahimganj
+N|Mymensingh|Tarakanda|Balikha
+N|Mymensingh|Tarakanda|Kakni
+N|Mymensingh|Tarakanda|Dhakua
+N|Mymensingh|Fulpur|Rupasi
+N|Mymensingh|Tarakanda|Tarakanda
+N|Mymensingh|Tarakanda|Galagaon
+N|Mymensingh|Tarakanda|Kamargaon
+N|Mymensingh|Tarakanda|Kamaria
+N|Mymensingh|Tarakanda|Rampur
+N|Mymensingh|Haluaghat|Bhubankura
+N|Mymensingh|Haluaghat|Jugli
+N|Mymensingh|Haluaghat|Kaichapur
+N|Mymensingh|Haluaghat|Haluaghat
+N|Mymensingh|Haluaghat|Gazirbhita
+N|Mymensingh|Haluaghat|Bildora
+N|Mymensingh|Haluaghat|Sakuai
+N|Mymensingh|Haluaghat|Narail
+N|Mymensingh|Haluaghat|Dhara
+N|Mymensingh|Haluaghat|Dhurail
+N|Mymensingh|Haluaghat|Amtoil
+N|Mymensingh|Haluaghat|Swadeshi
+N|Mymensingh|Gouripur|Sahanati
+N|Mymensingh|Gouripur|Achintapur
+N|Mymensingh|Gouripur|Mailakanda
+N|Mymensingh|Gouripur|Bokainagar
+N|Mymensingh|Gouripur|Gouripur
+N|Mymensingh|Gouripur|Maoha
+N|Mymensingh|Gouripur|Ramgopalpur
+N|Mymensingh|Gouripur|Douhakhola
+N|Mymensingh|Gouripur|Bhangnamari
+N|Mymensingh|Gouripur|Sidhla
+N|Mymensingh|Gafargaon|Rasulpur
+N|Mymensingh|Gafargaon|Barobaria
+N|Mymensingh|Gafargaon|Charalgi
+N|Mymensingh|Gafargaon|Saltia
+N|Mymensingh|Gafargaon|Raona
+N|Mymensingh|Gafargaon|Longair
+N|Mymensingh|Gafargaon|Paithol
+N|Mymensingh|Gafargaon|Gafargaon
+N|Mymensingh|Gafargaon|Josora
+N|Mymensingh|Gafargaon|Moshakhali
+N|Mymensingh|Gafargaon|Panchbagh
+N|Mymensingh|Gafargaon|Usthi
+N|Mymensingh|Gafargaon|Dotterbazar
+N|Mymensingh|Gafargaon|Niguari
+N|Mymensingh|Gafargaon|Tangabo
+N|Mymensingh|Ishwarganj|Iswarganj
+N|Mymensingh|Ishwarganj|Sarisha
+N|Mymensingh|Ishwarganj|Sohagi
+N|Mymensingh|Ishwarganj|Atharabari
+N|Mymensingh|Ishwarganj|Rajibpur
+N|Mymensingh|Ishwarganj|Maijbagh
+N|Mymensingh|Ishwarganj|Magtula
+N|Mymensingh|Ishwarganj|Jatia
+N|Mymensingh|Ishwarganj|Uchakhila
+N|Mymensingh|Ishwarganj|Tarundia
+N|Mymensingh|Ishwarganj|Barahit
+N|Mymensingh|Nandail|Batagoir
+N|Mymensingh|Nandail|Nandail
+N|Mymensingh|Nandail|Chandipasha
+N|Mymensingh|Nandail|Gangail
+N|Mymensingh|Nandail|Rajgati
+N|Mymensingh|Nandail|Muajjempur
+N|Mymensingh|Nandail|Sherpur
+N|Mymensingh|Nandail|Singroil
+N|Mymensingh|Nandail|Achargaon
+N|Mymensingh|Nandail|Mushulli
+N|Mymensingh|Nandail|Kharua
+N|Mymensingh|Nandail|Jahangirpur
+N|Jamalpur|Jamalpur Sadar|Kendua
+N|Jamalpur|Jamalpur Sadar|Sharifpur
+N|Jamalpur|Jamalpur Sadar|Laxirchar
+N|Jamalpur|Jamalpur Sadar|Tolshirchar
+N|Jamalpur|Jamalpur Sadar|Itail
+N|Jamalpur|Jamalpur Sadar|Narundi
+N|Jamalpur|Jamalpur Sadar|Ghorada
+N|Jamalpur|Jamalpur Sadar|Bashchara
+N|Jamalpur|Jamalpur Sadar|Ranagacha
+N|Jamalpur|Jamalpur Sadar|Sheepur
+N|Jamalpur|Jamalpur Sadar|Shahbajpur
+N|Jamalpur|Jamalpur Sadar|Titpalla
+N|Jamalpur|Jamalpur Sadar|Mesta
+N|Jamalpur|Jamalpur Sadar|Digpait
+N|Jamalpur|Jamalpur Sadar|Rashidpur
+N|Jamalpur|Melandaha|Durmot
+N|Jamalpur|Melandaha|Kulia
+N|Jamalpur|Melandaha|Mahmudpur
+N|Jamalpur|Melandaha|Nangla
+N|Jamalpur|Melandaha|Nayanagar
+N|Jamalpur|Melandaha|Adra
+N|Jamalpur|Melandaha|Charbani Pakuria
+N|Jamalpur|Melandaha|Fulkucha
+N|Jamalpur|Melandaha|Ghuserpara
+N|Jamalpur|Melandaha|Jhaugara
+N|Jamalpur|Melandaha|Shuampur
+N|Jamalpur|Islampur|Kulkandi
+N|Jamalpur|Islampur|Belghacha
+N|Jamalpur|Islampur|Chinaduli
+N|Jamalpur|Islampur|Shapdari
+N|Jamalpur|Islampur|Noarpara
+N|Jamalpur|Islampur|Islampur
+N|Jamalpur|Islampur|Partharshi
+N|Jamalpur|Islampur|Palabandha
+N|Jamalpur|Islampur|Gualerchar
+N|Jamalpur|Islampur|Gaibandha
+N|Jamalpur|Islampur|Charputimari
+N|Jamalpur|Islampur|Chargualini
+N|Jamalpur|Dewanganj|Dungdhara
+N|Jamalpur|Dewanganj|Char Amkhawa
+N|Jamalpur|Dewanganj|Parram Rampur
+N|Jamalpur|Dewanganj|Hatibanga
+N|Jamalpur|Dewanganj|Bahadurabad
+N|Jamalpur|Dewanganj|Chikajani
+N|Jamalpur|Dewanganj|Chukaibari
+N|Jamalpur|Dewanganj|Dewangonj
+N|Jamalpur|Sarishabari|Satpoa
+N|Jamalpur|Sarishabari|Pogaldigha
+N|Jamalpur|Sarishabari|Doail
+N|Jamalpur|Sarishabari|Aona
+N|Jamalpur|Sarishabari|Pingna
+N|Jamalpur|Sarishabari|Bhatara
+N|Jamalpur|Sarishabari|Kamrabad
+N|Jamalpur|Sarishabari|Mahadan
+N|Jamalpur|Madarganj|Char Pakerdah
+N|Jamalpur|Madarganj|Karaichara
+N|Jamalpur|Madarganj|Gunaritala
+N|Jamalpur|Madarganj|Balijuri
+N|Jamalpur|Madarganj|Jorekhali
+N|Jamalpur|Madarganj|Adarvita
+N|Jamalpur|Madarganj|Sidhuli
+N|Jamalpur|Bakshiganj|Danua
+N|Jamalpur|Bakshiganj|Bagarchar
+N|Jamalpur|Bakshiganj|Battajore
+N|Jamalpur|Bakshiganj|Shadurpara
+N|Jamalpur|Bakshiganj|Bakshigonj
+N|Jamalpur|Bakshiganj|Nilakhia
+N|Jamalpur|Bakshiganj|Merurchar
+N|Netrakona|Barhatta|Asma
+N|Netrakona|Barhatta|Chhiram
+N|Netrakona|Barhatta|Baushi
+N|Netrakona|Barhatta|Barhatta
+N|Netrakona|Barhatta|Raypur
+N|Netrakona|Barhatta|Sahata
+N|Netrakona|Barhatta|Singdha
+N|Netrakona|Durgapur|Durgapur
+N|Netrakona|Durgapur|Kakoirgora
+N|Netrakona|Durgapur|Kullagora
+N|Netrakona|Durgapur|Chandigarh
+N|Netrakona|Durgapur|Birisiri
+N|Netrakona|Durgapur|Bakaljora
+N|Netrakona|Durgapur|Gawkandia
+N|Netrakona|Kendua|Asujia
+N|Netrakona|Kendua|Dalpa
+N|Netrakona|Kendua|Goraduba
+N|Netrakona|Kendua|Gonda
+N|Netrakona|Kendua|Sandikona
+N|Netrakona|Kendua|Maska
+N|Netrakona|Kendua|Bolaishimul
+N|Netrakona|Kendua|Noapara
+N|Netrakona|Kendua|Kandiura
+N|Netrakona|Kendua|Chirang
+N|Netrakona|Kendua|Roailbari Amtala
+N|Netrakona|Kendua|Paikura
+N|Netrakona|Kendua|Muzafarpur
+N|Netrakona|Atpara|Shormushia
+N|Netrakona|Atpara|Shunoi
+N|Netrakona|Atpara|Lunesshor
+N|Netrakona|Atpara|Baniyajan
+N|Netrakona|Atpara|Teligati
+N|Netrakona|Atpara|Duoj
+N|Netrakona|Atpara|Sukhari
+N|Netrakona|Madan|Fathepur
+N|Netrakona|Madan|Nayekpur
+N|Netrakona|Madan|Teosree
+N|Netrakona|Madan|Magan
+N|Netrakona|Madan|Gobindasree
+N|Netrakona|Madan|Madan
+N|Netrakona|Madan|Chandgaw
+N|Netrakona|Madan|Kytail
+N|Netrakona|Khaliajuri|Krishnapur
+N|Netrakona|Khaliajuri|Nogor
+N|Netrakona|Khaliajuri|Chakua
+N|Netrakona|Khaliajuri|Khaliajuri
+N|Netrakona|Khaliajuri|Mendipur
+N|Netrakona|Khaliajuri|Gazipur
+N|Netrakona|Kalmakanda|Koilati
+N|Netrakona|Kalmakanda|Najirpur
+N|Netrakona|Kalmakanda|Pogla
+N|Netrakona|Kalmakanda|Kolmakanda
+N|Netrakona|Kalmakanda|Rongchati
+N|Netrakona|Kalmakanda|Lengura
+N|Netrakona|Kalmakanda|Borokhapon
+N|Netrakona|Kalmakanda|Kharnoi
+N|Netrakona|Mohanganj|Borokashia Birampur
+N|Netrakona|Mohanganj|Borotoli Banihari
+N|Netrakona|Mohanganj|Tetulia
+N|Netrakona|Mohanganj|Maghan Siadar
+N|Netrakona|Mohanganj|Somaj Sohildeo
+N|Netrakona|Mohanganj|Suair
+N|Netrakona|Mohanganj|Gaglajur
+N|Netrakona|Purbadhala|Khalishaur
+N|Netrakona|Purbadhala|Ghagra
+N|Netrakona|Purbadhala|Jaria
+N|Netrakona|Purbadhala|Narandia
+N|Netrakona|Purbadhala|Bishkakuni
+N|Netrakona|Purbadhala|Bairaty
+N|Netrakona|Purbadhala|Hogla
+N|Netrakona|Purbadhala|Gohalakanda
+N|Netrakona|Purbadhala|Dhalamulgaon
+N|Netrakona|Purbadhala|Agia
+N|Netrakona|Purbadhala|Purbadhala
+N|Netrakona|Netrakona Sadar|Chollisha
+N|Netrakona|Netrakona Sadar|Kailati
+N|Netrakona|Netrakona Sadar|Dokkhin Bishiura
+N|Netrakona|Netrakona Sadar|Modonpur
+N|Netrakona|Netrakona Sadar|Amtola
+N|Netrakona|Netrakona Sadar|Lokkhiganj
+N|Netrakona|Netrakona Sadar|Singher Bangla
+N|Netrakona|Netrakona Sadar|Thakurakona
+N|Netrakona|Netrakona Sadar|Mougati
+N|Netrakona|Netrakona Sadar|Rouha
+N|Netrakona|Netrakona Sadar|Medni
+N|Netrakona|Netrakona Sadar|Kaliara Babragati
+N|Thakurgaon|Ruhia|Senua
